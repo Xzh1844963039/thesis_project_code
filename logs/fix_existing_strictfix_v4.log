@@ -1,0 +1,4 @@
+nohup: 忽略输入
+`torch_dtype` is deprecated! Use `dtype` instead!
+[fix-existing] total=5000 todo=4995 done=5
+Fix existing COT (strict):   0%|          | 0/4995 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.

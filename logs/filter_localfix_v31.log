@@ -1,0 +1,5 @@
+nohup: 忽略输入
+input_total = 5000
+output_total = 4998
+removed_total = 2
+removed_breakdown = {'missing_final_signal_only_count': 2924, 'not_step_like_and_no_final_signal': 1, 'bad_text_pattern': 1}

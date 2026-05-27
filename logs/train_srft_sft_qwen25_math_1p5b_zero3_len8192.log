@@ -1,0 +1,303 @@
+nohup: 忽略输入
+WARNING:__main__:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[2026-04-01 03:21:51,079] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-01 03:21:51,107] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-01 03:21:51,116] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-01 03:21:51,154] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-01 03:21:51,155] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-01 03:21:51,159] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-01 03:21:52,441] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-01 03:21:52,458] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-01 03:21:52,614] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-01 03:21:52,614] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2026-04-01 03:21:52,630] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-01 03:21:52,672] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-01 03:21:52,756] [INFO] [comm.py:637:init_distributed] cdb=None
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/deepspeed.py:24: FutureWarning: transformers.deepspeed module is deprecated and will be removed in a future version. Please import deepspeed modules directly from transformers.integrations
+  warnings.warn(
+[RANK 0] Gradient accumulation steps mismatch: GradientAccumulationPlugin has 21, DeepSpeed config has 1. Using DeepSpeed's value.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank0]:     main()
+[rank0]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank0]:     trainer.train()
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank0]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank0]:     result = self._prepare_deepspeed(*args)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank0]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank0]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank0]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank0]:     return self.jit_load(verbose)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank0]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank0]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank0]:     assert_no_cuda_mismatch(self.name)
+[rank0]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank0]:     raise CUDAMismatchException(
+[rank0]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank3]:     main()
+[rank3]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank3]:     trainer.train()
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank3]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank3]:     result = self._prepare_deepspeed(*args)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank3]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank3]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank3]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank3]:     return self.jit_load(verbose)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank3]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank3]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank3]:     assert_no_cuda_mismatch(self.name)
+[rank3]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank3]:     raise CUDAMismatchException(
+[rank3]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank2]:     main()
+[rank2]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank2]:     trainer.train()
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank2]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank2]:     result = self._prepare_deepspeed(*args)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank2]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank2]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank2]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank2]:     return self.jit_load(verbose)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank2]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank2]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank2]:     assert_no_cuda_mismatch(self.name)
+[rank2]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank2]:     raise CUDAMismatchException(
+[rank2]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank4]:     main()
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank4]:     trainer.train()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank4]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank4]:     result = self._prepare_deepspeed(*args)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank4]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank4]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank4]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank4]:     return self.jit_load(verbose)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank4]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank4]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank4]:     assert_no_cuda_mismatch(self.name)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank4]:     raise CUDAMismatchException(
+[rank4]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank5]:     main()
+[rank5]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank5]:     trainer.train()
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank5]:     return inner_training_loop(
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank5]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank5]:     result = self._prepare_deepspeed(*args)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank5]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank5]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank5]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank5]:     return self.jit_load(verbose)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank5]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank5]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank5]:     assert_no_cuda_mismatch(self.name)
+[rank5]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank5]:     raise CUDAMismatchException(
+[rank5]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 140, in <module>
+[rank1]:     main()
+[rank1]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ds.py", line 134, in main
+[rank1]:     trainer.train()
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank1]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1548, in prepare
+[rank1]:     result = self._prepare_deepspeed(*args)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2362, in _prepare_deepspeed
+[rank1]:     optimizer = map_pytorch_optim_to_deepspeed(optimizer)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 97, in map_pytorch_optim_to_deepspeed
+[rank1]:     return optimizer_class(optimizer.param_groups, **defaults)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 94, in __init__
+[rank1]:     self.ds_opt_adam = CPUAdamBuilder().load()
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 529, in load
+[rank1]:     return self.jit_load(verbose)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 561, in jit_load
+[rank1]:     cxx_args = self.strip_empty_entries(self.cxx_args())
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 840, in cxx_args
+[rank1]:     CUDA_ENABLE = self.is_cuda_enable()
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 419, in is_cuda_enable
+[rank1]:     assert_no_cuda_mismatch(self.name)
+[rank1]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/op_builder/builder.py", line 102, in assert_no_cuda_mismatch
+[rank1]:     raise CUDAMismatchException(
+[rank1]: deepspeed.ops.op_builder.builder.CUDAMismatchException: >- DeepSpeed Op Builder: Installed CUDA version 12.8 does not match the version torch was compiled with 12.1, unable to compile cuda/cpp extensions without a matching cuda version.
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7f31837e1480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7f976807d480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7fd87f365480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7f582b425480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7f00c6f21480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+Exception ignored in: <function DeepSpeedCPUAdam.__del__ at 0x7fd836249480>
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/adam/cpu_adam.py", line 102, in __del__
+    self.ds_opt_adam.destroy_adam(self.opt_id)
+AttributeError: 'DeepSpeedCPUAdam' object has no attribute 'ds_opt_adam'
+W0401 03:21:59.186000 139733508424320 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 1251707 closing signal SIGTERM
+W0401 03:21:59.186000 139733508424320 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 1251708 closing signal SIGTERM
+W0401 03:21:59.186000 139733508424320 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 1251712 closing signal SIGTERM
+E0401 03:21:59.815000 139733508424320 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 2 (pid: 1251709) of binary: /data1/xzh/miniconda3/envs/rlvr_eval/bin/python
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 883, in <module>
+    main()
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/data1/xzh/gap_repro/train_srft_sft_full_ds.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-01_03:21:59
+  host      : user
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1251710)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-01_03:21:59
+  host      : user
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 1251711)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-01_03:21:59
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1251709)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

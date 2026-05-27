@@ -1,0 +1,219 @@
+nohup: 忽略输入
+W0401 02:46:12.239000 140482686214784 torch/distributed/run.py:757] 
+W0401 02:46:12.239000 140482686214784 torch/distributed/run.py:757] *****************************************
+W0401 02:46:12.239000 140482686214784 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0401 02:46:12.239000 140482686214784 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 103, in main
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3704, in from_pretrained
+    config = cls._autoset_attn_implementation(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1481, in _autoset_attn_implementation
+    cls._check_and_enable_flash_attn_2(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 1583, in _check_and_enable_flash_attn_2
+    raise ImportError(f"{preface} the package flash_attn seems to be not installed. {install_message}")
+ImportError: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 163, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 109, in main
+    raise RuntimeError(
+RuntimeError: 加载模型失败。当前指定了 attn_implementation=flash_attention_2，这通常说明环境里 flash-attn 未正确安装，或者当前 transformers / CUDA / torch 组合不兼容。
+如果你只是想先验证能不能跑，可以把参数改成：--attn_implementation sdpa
+
+原始错误：ImportError('FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.')
+E0401 02:46:17.256000 140482686214784 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 1248249) of binary: /data1/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1248250)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1248251)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1248252)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 1248253)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 5 (local_rank: 5)
+  exitcode  : 1 (pid: 1248254)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-01_02:46:17
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1248249)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

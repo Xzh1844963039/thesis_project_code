@@ -1,0 +1,14 @@
+nohup: 忽略输入
+Loaded rows: 20
+Already done: 0
+Pending: 20
+num_workers=1
+teacher_model=gpt-4o-mini
+fallback_model=gpt-4.1-mini
+student_model_path=/data1/xzh/models/Qwen2.5-Math-1.5B
+Local step fix v7 balanced:   0%|          | 0/20 [00:00<?, ?it/s]Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+Local step fix v7 balanced:   5%|▌         | 1/20 [00:29<09:22, 29.63s/it]Local step fix v7 balanced:  10%|█         | 2/20 [01:00<09:11, 30.65s/it]Local step fix v7 balanced:  15%|█▌        | 3/20 [01:26<08:03, 28.45s/it]Local step fix v7 balanced:  20%|██        | 4/20 [01:54<07:32, 28.28s/it]Local step fix v7 balanced:  25%|██▌       | 5/20 [02:33<08:00, 32.03s/it]Local step fix v7 balanced:  30%|███       | 6/20 [03:00<07:06, 30.44s/it]Local step fix v7 balanced:  35%|███▌      | 7/20 [03:28<06:23, 29.53s/it]Local step fix v7 balanced:  40%|████      | 8/20 [03:58<05:56, 29.69s/it]Local step fix v7 balanced:  45%|████▌     | 9/20 [04:20<05:00, 27.34s/it]Local step fix v7 balanced:  50%|█████     | 10/20 [04:47<04:30, 27.06s/it]Local step fix v7 balanced:  55%|█████▌    | 11/20 [04:56<03:15, 21.77s/it]Local step fix v7 balanced:  60%|██████    | 12/20 [05:10<02:35, 19.38s/it]Local step fix v7 balanced:  65%|██████▌   | 13/20 [05:26<02:07, 18.20s/it]Local step fix v7 balanced:  70%|███████   | 14/20 [05:51<02:00, 20.16s/it]Local step fix v7 balanced:  75%|███████▌  | 15/20 [06:17<01:50, 22.16s/it]Local step fix v7 balanced:  80%|████████  | 16/20 [06:37<01:25, 21.39s/it]Local step fix v7 balanced:  85%|████████▌ | 17/20 [07:03<01:08, 22.79s/it]Local step fix v7 balanced:  90%|█████████ | 18/20 [07:31<00:48, 24.39s/it]Local step fix v7 balanced:  95%|█████████▌| 19/20 [07:49<00:22, 22.57s/it]Local step fix v7 balanced: 100%|██████████| 20/20 [08:16<00:00, 23.84s/it]Local step fix v7 balanced: 100%|██████████| 20/20 [08:16<00:00, 24.84s/it]
+changed=8/20 (0.4000)
+candidate_types= {'keep': 12, 'step_split': 6, 'local_correct': 1, 'pivot_highlight': 1}
+Done. Saved to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v7_balanced_qwen25_math_1p5b_smoke100.jsonl

@@ -1,0 +1,229 @@
+nohup: ignoring input
+W0430 16:24:55.144000 139722989208192 torch/distributed/run.py:757] 
+W0430 16:24:55.144000 139722989208192 torch/distributed/run.py:757] *****************************************
+W0430 16:24:55.144000 139722989208192 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0430 16:24:55.144000 139722989208192 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:11,  3.76s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:12,  4.28s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:12,  4.04s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:13,  4.38s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:12,  4.27s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:06,  3.46s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.73s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.69s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.61s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.54s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:10<00:03,  3.43s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.68s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:10<00:03,  3.57s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.65s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.74s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.34s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.48s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.48s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.45s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.53s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.44s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.56s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.44s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.57s/it]
+tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 7/5000 [00:02<26:28,  3.14 examples/s]tokenizing (num_proc=8):   1%|          | 60/5000 [00:02<02:25, 33.90 examples/s]tokenizing (num_proc=8):   6%|▋         | 316/5000 [00:02<00:20, 225.09 examples/s]tokenizing (num_proc=8):  11%|█         | 558/5000 [00:02<00:10, 439.27 examples/s]tokenizing (num_proc=8):  17%|█▋        | 863/5000 [00:02<00:05, 754.89 examples/s]tokenizing (num_proc=8):  25%|██▍       | 1228/5000 [00:02<00:03, 1181.38 examples/s]tokenizing (num_proc=8):  33%|███▎      | 1639/5000 [00:02<00:01, 1684.12 examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:02<25:28,  3.27 examples/s]tokenizing (num_proc=8):   0%|          | 7/5000 [00:02<29:20,  2.84 examples/s]tokenizing (num_proc=8):  41%|████      | 2046/5000 [00:03<00:01, 2154.05 examples/s]tokenizing (num_proc=8):  48%|████▊     | 2397/5000 [00:03<00:01, 2436.48 examples/s]tokenizing (num_proc=8):   1%|          | 62/5000 [00:02<02:38, 31.06 examples/s]tokenizing (num_proc=8):   3%|▎         | 132/5000 [00:02<01:12, 67.25 examples/s]tokenizing (num_proc=8):  56%|█████▌    | 2804/5000 [00:03<00:00, 2820.14 examples/s]tokenizing (num_proc=8):   5%|▌         | 266/5000 [00:02<00:27, 170.25 examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   6%|▋         | 324/5000 [00:02<00:24, 194.15 examples/s]tokenizing (num_proc=8):  64%|██████▍   | 3211/5000 [00:03<00:00, 3113.54 examples/s]tokenizing (num_proc=8):   8%|▊         | 386/5000 [00:02<00:17, 262.93 examples/s]tokenizing (num_proc=8):  15%|█▍        | 743/5000 [00:02<00:07, 549.14 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3606/5000 [00:03<00:00, 3323.55 examples/s]tokenizing (num_proc=8):  16%|█▌        | 786/5000 [00:02<00:06, 661.98 examples/s]tokenizing (num_proc=8):  21%|██        | 1026/5000 [00:02<00:04, 805.00 examples/s]tokenizing (num_proc=8):  80%|████████  | 4000/5000 [00:03<00:00, 3362.33 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1087/5000 [00:03<00:04, 977.18 examples/s]tokenizing (num_proc=8):  28%|██▊       | 1375/5000 [00:03<00:03, 1172.32 examples/s]tokenizing (num_proc=8):  87%|████████▋ | 4373/5000 [00:03<00:00, 3278.15 examples/s]tokenizing (num_proc=8):  29%|██▉       | 1453/5000 [00:03<00:02, 1404.92 examples/s]tokenizing (num_proc=8):  35%|███▌      | 1768/5000 [00:03<00:01, 1616.83 examples/s]tokenizing (num_proc=8):  37%|███▋      | 1841/5000 [00:03<00:01, 1858.79 examples/s]tokenizing (num_proc=8):  43%|████▎     | 2143/5000 [00:03<00:01, 1960.85 examples/s]tokenizing (num_proc=8):  95%|█████████▍| 4737/5000 [00:03<00:00, 2636.25 examples/s]tokenizing (num_proc=8):  44%|████▍     | 2209/5000 [00:03<00:01, 2235.84 examples/s]tokenizing (num_proc=8):  51%|█████     | 2548/5000 [00:03<00:01, 2381.60 examples/s]tokenizing (num_proc=8):  52%|█████▏    | 2609/5000 [00:03<00:00, 2619.79 examples/s]tokenizing (num_proc=8):  59%|█████▉    | 2938/5000 [00:03<00:00, 2724.32 examples/s]tokenizing (num_proc=8):  60%|█████▉    | 2995/5000 [00:03<00:00, 2909.36 examples/s]tokenizing (num_proc=8):  67%|██████▋   | 3337/5000 [00:03<00:00, 3026.83 examples/s]tokenizing (num_proc=8):  68%|██████▊   | 3386/5000 [00:03<00:00, 3153.81 examples/s]tokenizing (num_proc=8):  75%|███████▍  | 3746/5000 [00:03<00:00, 3265.41 examples/s]tokenizing (num_proc=8):  75%|███████▌  | 3752/5000 [00:03<00:00, 3276.36 examples/s]tokenizing (num_proc=8):  83%|████████▎ | 4138/5000 [00:03<00:00, 3193.03 examples/s]tokenizing (num_proc=8):  82%|████████▏ | 4117/5000 [00:03<00:00, 3331.89 examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:02<25:15,  3.29 examples/s]tokenizing (num_proc=8):  90%|█████████ | 4504/5000 [00:04<00:00, 2843.89 examples/s]tokenizing (num_proc=8):  90%|████████▉ | 4492/5000 [00:04<00:00, 3008.52 examples/s]tokenizing (num_proc=8):   1%|▏         | 64/5000 [00:02<02:30, 32.80 examples/s]tokenizing (num_proc=8):  97%|█████████▋| 4832/5000 [00:04<00:00, 2349.41 examples/s]tokenizing (num_proc=8):  96%|█████████▋| 4816/5000 [00:04<00:00, 2512.31 examples/s]tokenizing (num_proc=8):   5%|▍         | 241/5000 [00:02<00:32, 148.32 examples/s]tokenizing (num_proc=8):  12%|█▏        | 610/5000 [00:02<00:09, 457.77 examples/s]tokenizing (num_proc=8):  18%|█▊        | 877/5000 [00:02<00:05, 700.11 examples/s]tokenizing (num_proc=8):  24%|██▎       | 1183/5000 [00:03<00:03, 1019.64 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 962.02 examples/s] 
+tokenizing (num_proc=8):  31%|███▏      | 1573/5000 [00:03<00:02, 1484.79 examples/s]tokenizing (num_proc=8):  40%|███▉      | 1976/5000 [00:03<00:01, 1956.05 examples/s]tokenizing (num_proc=8):  47%|████▋     | 2369/5000 [00:03<00:01, 2358.50 examples/s]tokenizing (num_proc=8):  55%|█████▌    | 2771/5000 [00:03<00:00, 2697.17 examples/s]tokenizing (num_proc=8):  63%|██████▎   | 3173/5000 [00:03<00:00, 3013.72 examples/s]tokenizing (num_proc=8):  71%|███████▏  | 3565/5000 [00:03<00:00, 3235.77 examples/s]tokenizing (num_proc=8):  79%|███████▉  | 3940/5000 [00:03<00:00, 3272.80 examples/s]tokenizing (num_proc=8):   0%|          | 5/5000 [00:02<44:04,  1.89 examples/s]tokenizing (num_proc=8):  86%|████████▋ | 4319/5000 [00:03<00:00, 3154.45 examples/s]tokenizing (num_proc=8):   1%|          | 53/5000 [00:02<03:09, 26.11 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 894.00 examples/s] 
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 894.51 examples/s] 
+tokenizing (num_proc=8):  94%|█████████▎| 4681/5000 [00:04<00:00, 2686.08 examples/s]tokenizing (num_proc=8):   7%|▋         | 345/5000 [00:02<00:22, 209.20 examples/s]tokenizing (num_proc=8):  16%|█▌        | 803/5000 [00:03<00:07, 560.04 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1110/5000 [00:03<00:04, 819.71 examples/s]tokenizing (num_proc=8):  30%|██▉       | 1488/5000 [00:03<00:02, 1199.55 examples/s]tokenizing (num_proc=8):  38%|███▊      | 1884/5000 [00:03<00:01, 1618.58 examples/s]tokenizing (num_proc=8):  45%|████▌     | 2272/5000 [00:03<00:01, 2022.54 examples/s]tokenizing (num_proc=8): 100%|█████████▉| 4994/5000 [00:04<00:00, 1268.92 examples/s]tokenizing (num_proc=8):  53%|█████▎    | 2671/5000 [00:03<00:00, 2415.91 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 3080/5000 [00:03<00:00, 2781.17 examples/s]tokenizing (num_proc=8):  70%|██████▉   | 3475/5000 [00:03<00:00, 3048.05 examples/s]tokenizing (num_proc=8):  77%|███████▋  | 3869/5000 [00:03<00:00, 3250.85 examples/s]tokenizing (num_proc=8):  85%|████████▌ | 4256/5000 [00:04<00:00, 3067.55 examples/s]tokenizing (num_proc=8):  92%|█████████▏| 4613/5000 [00:04<00:00, 2761.27 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 899.69 examples/s] 
+tokenizing (num_proc=8):  98%|█████████▊| 4923/5000 [00:04<00:00, 2102.35 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 869.69 examples/s] 
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:26:12,817] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:26:13,485] [INFO] [comm.py:637:init_distributed] cdb=None
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:26:13,741] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:26:13,901] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank1]:     main()
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank1]:     trainer.train()
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2030, in _inner_training_loop
+[rank1]:     self.optimizer, self.lr_scheduler = deepspeed_init(self, num_training_steps=max_steps)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 393, in deepspeed_init
+[rank1]:     hf_deepspeed_config.trainer_config_finalize(args, model, num_training_steps)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 265, in trainer_config_finalize
+[rank1]:     raise ValueError(
+[rank1]: ValueError: Please correct the following DeepSpeed config values that mismatch TrainingArguments values:
+[rank1]: - ds gradient_accumulation_steps=12 vs hf gradient_accumulation_steps=16
+[rank1]: The easiest method is to set these DeepSpeed config values to 'auto'.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:26:14,381] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-30 16:26:14,381] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+Detected kernel version 5.4.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[2026-04-30 16:26:14,559] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank0]:     main()
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank0]:     trainer.train()
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2030, in _inner_training_loop
+[rank0]:     self.optimizer, self.lr_scheduler = deepspeed_init(self, num_training_steps=max_steps)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 393, in deepspeed_init
+[rank0]:     hf_deepspeed_config.trainer_config_finalize(args, model, num_training_steps)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 265, in trainer_config_finalize
+[rank0]:     raise ValueError(
+[rank0]: ValueError: Please correct the following DeepSpeed config values that mismatch TrainingArguments values:
+[rank0]: - ds gradient_accumulation_steps=12 vs hf gradient_accumulation_steps=16
+[rank0]: The easiest method is to set these DeepSpeed config values to 'auto'.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank4]:     main()
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank4]:     trainer.train()
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2030, in _inner_training_loop
+[rank4]:     self.optimizer, self.lr_scheduler = deepspeed_init(self, num_training_steps=max_steps)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 393, in deepspeed_init
+[rank4]:     hf_deepspeed_config.trainer_config_finalize(args, model, num_training_steps)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 265, in trainer_config_finalize
+[rank4]:     raise ValueError(
+[rank4]: ValueError: Please correct the following DeepSpeed config values that mismatch TrainingArguments values:
+[rank4]: - ds gradient_accumulation_steps=12 vs hf gradient_accumulation_steps=16
+[rank4]: The easiest method is to set these DeepSpeed config values to 'auto'.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:26:15,433] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:26:16,071] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank2]:     main()
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank2]:     trainer.train()
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2030, in _inner_training_loop
+[rank2]:     self.optimizer, self.lr_scheduler = deepspeed_init(self, num_training_steps=max_steps)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 393, in deepspeed_init
+[rank2]:     hf_deepspeed_config.trainer_config_finalize(args, model, num_training_steps)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 265, in trainer_config_finalize
+[rank2]:     raise ValueError(
+[rank2]: ValueError: Please correct the following DeepSpeed config values that mismatch TrainingArguments values:
+[rank2]: - ds gradient_accumulation_steps=12 vs hf gradient_accumulation_steps=16
+[rank2]: The easiest method is to set these DeepSpeed config values to 'auto'.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:26:16,691] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:26:17,337] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank3]:     trainer.train()
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2030, in _inner_training_loop
+[rank3]:     self.optimizer, self.lr_scheduler = deepspeed_init(self, num_training_steps=max_steps)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 393, in deepspeed_init
+[rank3]:     hf_deepspeed_config.trainer_config_finalize(args, model, num_training_steps)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 265, in trainer_config_finalize
+[rank3]:     raise ValueError(
+[rank3]: ValueError: Please correct the following DeepSpeed config values that mismatch TrainingArguments values:
+[rank3]: - ds gradient_accumulation_steps=12 vs hf gradient_accumulation_steps=16
+[rank3]: The easiest method is to set these DeepSpeed config values to 'auto'.
+E0430 16:26:20.242000 139722989208192 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 1497493) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-30_16:26:20
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1497494)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-30_16:26:20
+  host      : ubuntu49
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 1497495)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-30_16:26:20
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1497496)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-04-30_16:26:20
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 1497497)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-30_16:26:20
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1497493)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

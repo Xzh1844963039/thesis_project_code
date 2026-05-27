@@ -1,0 +1,47 @@
+nohup: ignoring input
+[INFO] Loaded rows: 30
+[INFO] Already done: 0
+[INFO] Pending: 30
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v90b_method_balanced_fixed.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 method-balanced-fixed:   0%|          | 0/30 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.6948413192543941
+v10 method-balanced-fixed:   3%|▎         | 1/30 [00:37<17:59, 37.23s/it][ONE] sid=fixed5000_00001_orig_3591 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 method-balanced-fixed:   7%|▋         | 2/30 [01:12<16:56, 36.30s/it][ONE] sid=fixed5000_00002_orig_29325 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  10%|█         | 3/30 [01:42<15:01, 33.38s/it][ONE] sid=fixed5000_00003_orig_15918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  13%|█▎        | 4/30 [02:03<12:18, 28.40s/it][ONE] sid=fixed5000_00004_orig_38942 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 method-balanced-fixed:  17%|█▋        | 5/30 [02:28<11:15, 27.04s/it][ONE] sid=fixed5000_00005_orig_6599 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  20%|██        | 6/30 [02:59<11:22, 28.45s/it][ONE] sid=fixed5000_00006_orig_11738 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  23%|██▎       | 7/30 [03:33<11:34, 30.19s/it][ONE] sid=fixed5000_00007_orig_31620 changed=True type=bridge_insert reason=best_main_candidate tcand=4 main=1 backup=0 Q=0.6258350155100869
+v10 method-balanced-fixed:  27%|██▋       | 8/30 [04:06<11:23, 31.05s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=20 main=9 backup=0 Q=0.86303125
+v10 method-balanced-fixed:  30%|███       | 9/30 [04:53<12:42, 36.31s/it][ONE] sid=fixed5000_00009_orig_2369 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 method-balanced-fixed:  33%|███▎      | 10/30 [05:26<11:40, 35.01s/it][ONE] sid=fixed5000_00010_orig_37478 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  37%|███▋      | 11/30 [05:54<10:25, 32.90s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  40%|████      | 12/30 [06:25<09:43, 32.40s/it][ONE] sid=fixed5000_00012_orig_34780 changed=True type=step_split reason=best_main_candidate tcand=4 main=1 backup=0 Q=0.47707076534576537
+v10 method-balanced-fixed:  43%|████▎     | 13/30 [06:55<08:58, 31.65s/it][ONE] sid=fixed5000_00013_orig_3257 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  47%|████▋     | 14/30 [07:32<08:51, 33.22s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 method-balanced-fixed:  50%|█████     | 15/30 [08:03<08:07, 32.52s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=16 main=11 backup=0 Q=0.8310114737807722
+v10 method-balanced-fixed:  53%|█████▎    | 16/30 [08:48<08:30, 36.45s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=4 backup=0 Q=0.8413584957645177
+v10 method-balanced-fixed:  57%|█████▋    | 17/30 [09:33<08:25, 38.87s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  60%|██████    | 18/30 [10:07<07:30, 37.50s/it][ONE] sid=fixed5000_00018_orig_30572 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  63%|██████▎   | 19/30 [10:52<07:17, 39.77s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 method-balanced-fixed:  67%|██████▋   | 20/30 [11:28<06:25, 38.52s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  70%|███████   | 21/30 [11:59<05:26, 36.29s/it][ONE] sid=fixed5000_00021_orig_23160 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  73%|███████▎  | 22/30 [12:29<04:36, 34.61s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  77%|███████▋  | 23/30 [13:04<04:01, 34.52s/it][ONE] sid=fixed5000_00023_orig_29781 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=4 backup=0 Q=0.6747303366701564
+v10 method-balanced-fixed:  80%|████████  | 24/30 [13:38<03:26, 34.50s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 method-balanced-fixed:  83%|████████▎ | 25/30 [14:05<02:41, 32.22s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=7 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  87%|████████▋ | 26/30 [14:42<02:14, 33.61s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 method-balanced-fixed:  90%|█████████ | 27/30 [15:16<01:41, 33.80s/it][ONE] sid=fixed5000_00027_orig_8003 changed=True type=step_split reason=best_main_candidate tcand=12 main=2 backup=0 Q=0.5495681008426039
+v10 method-balanced-fixed:  93%|█████████▎| 28/30 [15:53<01:09, 34.84s/it][ONE] sid=fixed5000_00028_orig_4171 changed=True type=step_split reason=best_main_candidate tcand=16 main=3 backup=0 Q=0.6989882070653612
+v10 method-balanced-fixed:  97%|█████████▋| 29/30 [16:25<00:33, 33.97s/it][ONE] sid=fixed5000_00029_orig_34333 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=5 backup=0 Q=0.7061656314352226
+[INFO] flushed 5 rows
+v10 method-balanced-fixed: 100%|██████████| 30/30 [17:03<00:00, 34.92s/it]v10 method-balanced-fixed: 100%|██████████| 30/30 [17:03<00:00, 34.10s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v90b_method_balanced_fixed.jsonl

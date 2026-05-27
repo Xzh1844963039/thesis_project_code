@@ -1,0 +1,157 @@
+nohup: ignoring input
+W0423 12:59:56.493000 140002438460032 torch/distributed/run.py:757] 
+W0423 12:59:56.493000 140002438460032 torch/distributed/run.py:757] *****************************************
+W0423 12:59:56.493000 140002438460032 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0423 12:59:56.493000 140002438460032 torch/distributed/run.py:757] *****************************************
+[2026-04-23 12:59:59,684] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,721] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,722] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,765] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,802] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,802] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-23 12:59:59,804] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+building prompt-completion dataset (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]building prompt-completion dataset (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]building prompt-completion dataset (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]building prompt-completion dataset (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]building prompt-completion dataset (num_proc=8):  12%|█▎        | 625/5000 [00:00<00:03, 1456.46 examples/s]building prompt-completion dataset (num_proc=8):  12%|█▎        | 625/5000 [00:00<00:02, 1475.79 examples/s]Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+building prompt-completion dataset (num_proc=8): 100%|██████████| 5000/5000 [00:00<00:00, 7754.00 examples/s]
+building prompt-completion dataset (num_proc=8):  12%|█▏        | 601/5000 [00:00<00:04, 969.91 examples/s]Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+building prompt-completion dataset (num_proc=8): 100%|██████████| 5000/5000 [00:00<00:00, 7627.83 examples/s]
+Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+building prompt-completion dataset (num_proc=8):  12%|█▎        | 625/5000 [00:00<00:04, 959.58 examples/s]building prompt-completion dataset (num_proc=8): 100%|██████████| 5000/5000 [00:00<00:00, 5422.06 examples/s]
+Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+building prompt-completion dataset (num_proc=8): 100%|██████████| 5000/5000 [00:00<00:00, 5254.53 examples/s]
+Traceback (most recent call last):
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 141, in <module>
+    main()
+  File "/data/xzh/gap_repro/train_srft_sft_trl_full.py", line 105, in main
+    sft_args = SFTConfig(
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_length'
+E0423 13:00:21.528000 140002438460032 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 3331969) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_trl_full.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 3331970)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3331971)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3331972)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 3331973)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 5 (local_rank: 5)
+  exitcode  : 1 (pid: 3331974)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 3331975)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-23_13:00:21
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3331969)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,7 @@
+nohup: 忽略输入
+Loaded rows: 5000
+Already done: 5000
+Pending: 0
+num_workers=16
+Local step fix v3: 0it [00:00, ?it/s]Local step fix v3: 0it [00:00, ?it/s]
+Done. Saved to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v3.jsonl

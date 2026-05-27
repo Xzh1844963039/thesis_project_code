@@ -1,0 +1,196 @@
+Project folder check time: Wed 27 May 2026 05:15:47 PM CST
+
+Server IP:
+10.20.98.49
+
+Project path:
+/data/xzh/thesis_project_code
+
+Original project root:
+/data/xzh/gap_repro
+
+Total size:
+20G	/data/xzh/thesis_project_code
+
+Subfolder sizes:
+86M	/data/xzh/thesis_project_code/code
+48K	/data/xzh/thesis_project_code/configs
+2.4G	/data/xzh/thesis_project_code/data
+4.0K	/data/xzh/thesis_project_code/docs
+40M	/data/xzh/thesis_project_code/logs
+18G	/data/xzh/thesis_project_code/models
+4.0K	/data/xzh/thesis_project_code/README.md
+112K	/data/xzh/thesis_project_code/scripts
+
+Model checkpoint sizes:
+2.9G	/data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-1.5B
+15G	/data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-7B
+
+File counts:
+code: 698
+scripts: 22
+data: 118
+configs: 6
+logs: 406
+models: 25
+docs: 1
+
+Config files:
+total 44K
+-rw-rw-r-- 1 xzh xzh 6.9K May 27 17:05 environment_bfcl_eval.yml
+-rw-rw-r-- 1 xzh xzh 4.9K May 27 17:05 environment_rlvr_eval.yml
+-rw-rw-r-- 1 xzh xzh 3.0K May 27 17:05 environment_xlam_train.yml
+-rw-rw-r-- 1 xzh xzh 5.0K May 27 17:05 environment.yml
+-rw-rw-r-- 1 xzh xzh 5.7K May 27 17:05 requirements.txt
+-rw-rw-r-- 1 xzh xzh 4.3K May 27 17:05 system_info.txt
+
+Model path file:
+Base models copied into this project folder:
+
+- Qwen2.5-Math-1.5B:
+  /data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-1.5B
+
+- Qwen2.5-Math-7B:
+  /data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-7B
+
+Original base model paths:
+
+- Qwen2.5-Math-1.5B:
+  /data/xzh/models/Qwen2.5-Math-1.5B
+
+- Qwen2.5-Math-7B:
+  /data/xzh/models/Qwen2.5-Math-7B
+
+Project root:
+- /data/xzh/gap_repro
+
+Main output directory:
+- /data/xzh/gap_repro/out/
+
+Representative trained / merged model outputs are stored under:
+- /data/xzh/gap_repro/out/
+
+Note:
+The two base models used in the thesis, Qwen2.5-Math-1.5B and Qwen2.5-Math-7B, have been copied into this project folder under models/checkpoints/. Other trained checkpoints and large intermediate outputs are not fully copied here due to storage size, but their original output directory is recorded above.
+
+Top files:
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v90b_method_balanced_fixed.py
+/data/xzh/thesis_project_code/code/eval_math_benchmark_chat_qwen25_official_vllm.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v9_span_preserve_student_signal_v4_precision.py
+/data/xzh/thesis_project_code/code/train_srft_sft.py
+/data/xzh/thesis_project_code/code/train_srft_sft_full_ds.py
+/data/xzh/thesis_project_code/code/fix_cot_from_existing_parallel.py
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/pyproject.toml
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/.readthedocs.yaml
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/Notice.txt
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/setup.py
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/.style.yapf
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/.gitignore
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/README.md
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/LICENSE
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/rlvr.slurm
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/requirements.txt
+/data/xzh/thesis_project_code/code/One-Shot-RLVR/requirements_train.txt
+/data/xzh/thesis_project_code/code/inspect_fixed5000_questions.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v9_span_preserve_student_signal_v5_highprecision.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v13_fullsft_oriented_student_signal.py
+/data/xzh/thesis_project_code/code/train_xlam_qlora.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v99_final_quality.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v97_active_retarget.py
+/data/xzh/thesis_project_code/code/clean_srft_train_data_v2.py
+/data/xzh/thesis_project_code/code/filter_fixcot_quality_v1.py
+/data/xzh/thesis_project_code/code/run_gapaware_fix_existing_fast.py
+/data/xzh/thesis_project_code/code/merge_lora_model.py
+/data/xzh/thesis_project_code/code/train_srft_sft_1p5b_focus.py
+/data/xzh/thesis_project_code/code/eval_math_benchmark_chat_acc.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware_benchmark_chat.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v15_template_constrained_student_signal.py
+/data/xzh/thesis_project_code/code/train_student_sft_lora_chat.py
+/data/xzh/thesis_project_code/code/train_qlora_dora_completion.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v90_method_balanced.py
+/data/xzh/thesis_project_code/code/train_student_sft_lora.py
+/data/xzh/thesis_project_code/code/filter_localfix_v31.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v7_smoke_repaired_v2.py
+/data/xzh/thesis_project_code/code/patch_srft_prompt.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v87_final_strict_bridge.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v96_active_rescue.py
+/data/xzh/thesis_project_code/code/train_srft_sft_packed_eos_zero3_init_7b_v3.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v93_active_minimal.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v12_student_signal_local_constrained_rewrite.py
+/data/xzh/thesis_project_code/code/clean_srft_train_data_v1.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v9_span_preserve_student_signal_v2_final.py
+/data/xzh/thesis_project_code/code/eval_math500_base_fewshot_vllm.py
+/data/xzh/thesis_project_code/code/generate_cot_from_fixed_questions_parallel.py
+/data/xzh/thesis_project_code/code/split_fixed5000_questions.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v6_active_stable.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v4.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v35.py
+/data/xzh/thesis_project_code/code/eval_math_benchmark_chat_qwen25_official.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v3_safeplus.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_softgate.py
+/data/xzh/thesis_project_code/code/regenerate_bad_cot.py
+/data/xzh/thesis_project_code/code/llm_api.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_bridge_safe_v3.py
+/data/xzh/thesis_project_code/code/train_srft_sft_fsdp.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v11_2_fullsft_generation_oriented.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v3.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v11_fullsft_generation_oriented.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v86_final_candidate.py
+/data/xzh/thesis_project_code/code/check_cot_quality.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_bridge_safe.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v9_student_signal_candidate_gate.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v91_method_balanced_semantic_safe.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware_benchmark_chat_solverv3.py
+/data/xzh/thesis_project_code/code/train_srft_sft_packed_eos_zero3_init_7b.py
+/data/xzh/thesis_project_code/code/train_srft_sft_full_ddp.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware_filtered_chat.py
+/data/xzh/thesis_project_code/code/convert_xlam_to_text.py
+/data/xzh/thesis_project_code/code/train_srft_sft_packed_eos.py
+/data/xzh/thesis_project_code/code/viz_gapaware.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v3_safeplus2.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_gate.py
+/data/xzh/thesis_project_code/code/sample_fixed5000_clean_questions.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v16_1_fullsft_oriented_student_signal_api_fixed.py
+/data/xzh/thesis_project_code/code/eval_gapaware_reasoning_answer_acc_qwen25_official.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v98_final_postfilter.py
+/data/xzh/thesis_project_code/code/filter_clean_cot.py
+/data/xzh/thesis_project_code/code/eval_math500_base_vllm.py
+/data/xzh/thesis_project_code/code/eval_gsm8k_answer_acc.py
+/data/xzh/thesis_project_code/code/generate_cot_from_fixed5000_openai_resume.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v9_bridge_precision.py
+/data/xzh/thesis_project_code/code/compare_fix_versions.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v7_rich_student.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v94_active_repair.py
+/data/xzh/thesis_project_code/code/dedup_fixcot_solverfix_v5.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_solver_local_v5.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_bridge_safe_v2.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v14_fullsft_patch_oriented_student_signal.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v16_fullsft_oriented_student_signal_api_fixed.py
+/data/xzh/thesis_project_code/code/refix_bad_fixcot_v1.py
+/data/xzh/thesis_project_code/code/analyze_math500_errors.py
+/data/xzh/thesis_project_code/code/merge_split_cot_bad_outputs.py
+/data/xzh/thesis_project_code/code/make_short_cot_dataset.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v9b_bridge_precision_fixed.py
+/data/xzh/thesis_project_code/code/compare.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_preserve.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v95_active_repair_quality.py
+/data/xzh/thesis_project_code/code/train_srft_sft_packed.py
+/data/xzh/thesis_project_code/code/analyze_math500_errors_v2.py
+/data/xzh/thesis_project_code/code/train_srft_sft_lora.py
+/data/xzh/thesis_project_code/code/merge_split_cot_outputs.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v6_studentlite.py
+/data/xzh/thesis_project_code/code/train_srft_sft_trl_full.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix.py
+/data/xzh/thesis_project_code/code/generate_cot_from_fixed5000_openai.py
+/data/xzh/thesis_project_code/code/run_gapaware_fix_existing_strict.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware_compact_cot.py
+/data/xzh/thesis_project_code/code/sample_fixed_questions.py
+/data/xzh/thesis_project_code/code/make_sft_from_gapaware_chat.py
+/data/xzh/thesis_project_code/code/train_qlora_dora_completion_gemma4.py
+/data/xzh/thesis_project_code/code/train_srft_sft_7b_qlora.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v2.py
+/data/xzh/thesis_project_code/code/train_srft_sft_orig_best.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v8_student_signal_minfix_bridge_safe_v4.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v9_student_editor_verifier.py
+/data/xzh/thesis_project_code/code/fix_existing_cot_local_step_v10_gapaware_controller_v85_balanced_fix.py

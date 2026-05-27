@@ -1,0 +1,137 @@
+nohup: 忽略输入
+W0420 00:44:37.596000 139966980293248 torch/distributed/run.py:757] 
+W0420 00:44:37.596000 139966980293248 torch/distributed/run.py:757] *****************************************
+W0420 00:44:37.596000 139966980293248 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0420 00:44:37.596000 139966980293248 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  7.15it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  6.25it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  6.61it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  6.30it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.61it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.62it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.65it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.85it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.55it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.77it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.84it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.79it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  4.80it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  4.93it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.06it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.93it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.89it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.78it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.94it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.81it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  4.67it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.32it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.77it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  5.05it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.84it/s]
+[2026-04-20 00:44:44,886] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-20 00:44:45,025] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[2026-04-20 00:44:45,053] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+[2026-04-20 00:44:45,226] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[2026-04-20 00:44:45,263] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py:1539: UserWarning: Upcasted low precision parameters in Qwen2ForCausalLM because mixed precision turned on in FSDP. Affects: model.embed_tokens.weight, model.norm.weight, lm_head.weight.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py:1539: UserWarning: Upcasted low precision parameters in Qwen2DecoderLayer because mixed precision turned on in FSDP. Affects: self_attn.q_proj.weight, self_attn.q_proj.bias, self_attn.k_proj.weight, self_attn.k_proj.bias, self_attn.v_proj.weight, self_attn.v_proj.bias, self_attn.o_proj.weight, mlp.gate_proj.weight, mlp.up_proj.weight, mlp.down_proj.weight, input_layernorm.weight, post_attention_layernorm.weight.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py:1545: UserWarning: FSDP upcast of low precision parameters may affect the precision of model checkpoints.
+  warnings.warn(
+  0%|          | 0/93 [00:00<?, ?it/s][rank4]: Traceback (most recent call last):
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_fsdp.py", line 162, in <module>
+[rank4]:     main()
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_fsdp.py", line 155, in main
+[rank4]:     trainer.train()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2268, in _inner_training_loop
+[rank4]:     tr_loss_step = self.training_step(model, inputs)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 3324, in training_step
+[rank4]:     self.accelerator.backward(loss, **kwargs)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 2134, in backward
+[rank4]:     loss.backward(**kwargs)
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+[rank4]:     torch.autograd.backward(
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+[rank4]:     _engine_run_backward(
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+[rank4]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/fsdp/_runtime_utils.py", line 660, in _pre_backward_hook
+[rank4]:     _unshard(
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/fsdp/_runtime_utils.py", line 299, in _unshard
+[rank4]:     handle.unshard()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/fsdp/_flat_param.py", line 1307, in unshard
+[rank4]:     unsharded_flat_param = self._alloc_padded_unsharded_flat_param()
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/fsdp/_flat_param.py", line 1334, in _alloc_padded_unsharded_flat_param
+[rank4]:     _alloc_storage(unsharded_flat_param, flat_param._padded_unsharded_size)  # type: ignore[attr-defined]
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/utils.py", line 168, in _alloc_storage
+[rank4]:     tensor._typed_storage()._resize_(size.numel())
+[rank4]:   File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/storage.py", line 972, in _resize_
+[rank4]:     self._untyped_storage.resize_(size * self._element_size())
+[rank4]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 446.00 MiB. GPU  has a total capacity of 23.53 GiB of which 363.62 MiB is free. Including non-PyTorch memory, this process has 23.16 GiB memory in use. Of the allocated memory 19.82 GiB is allocated by PyTorch, and 2.77 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+W0420 00:45:52.684000 139966980293248 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 2095352 closing signal SIGTERM
+W0420 00:45:52.685000 139966980293248 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 2095353 closing signal SIGTERM
+W0420 00:45:52.686000 139966980293248 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 2095354 closing signal SIGTERM
+W0420 00:45:52.687000 139966980293248 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 2095355 closing signal SIGTERM
+E0420 00:45:53.655000 139966980293248 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 4 (pid: 2095356) of binary: /data1/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_fsdp.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-20_00:45:52
+  host      : user
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 2095356)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,83 @@
+nohup: ignoring input
+[INFO] Loaded rows: 60
+[INFO] Already done: 0
+[INFO] Pending: 60
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed60_gpt4omini_cot_v10_gapaware_controller_v86_final_candidate.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 final-candidate:   0%|          | 0/60 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=True type=bridge_insert reason=best_main_candidate tcand=8 main=1 backup=0 Q=0.627841319254394
+v10 final-candidate:   2%|▏         | 1/60 [00:41<40:42, 41.40s/it][ONE] sid=fixed5000_00001_orig_3591 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:   3%|▎         | 2/60 [01:24<41:08, 42.56s/it][ONE] sid=fixed5000_00002_orig_29325 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:   5%|▌         | 3/60 [01:56<35:45, 37.64s/it][ONE] sid=fixed5000_00003_orig_15918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:   7%|▋         | 4/60 [02:24<31:22, 33.61s/it][ONE] sid=fixed5000_00004_orig_38942 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:   8%|▊         | 5/60 [03:07<34:03, 37.15s/it][ONE] sid=fixed5000_00005_orig_6599 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:  10%|█         | 6/60 [03:54<36:21, 40.39s/it][ONE] sid=fixed5000_00006_orig_11738 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  12%|█▏        | 7/60 [04:29<34:16, 38.81s/it][ONE] sid=fixed5000_00007_orig_31620 changed=True type=bridge_insert reason=best_main_candidate tcand=4 main=1 backup=0 Q=0.5588350155100869
+v10 final-candidate:  13%|█▎        | 8/60 [05:11<34:29, 39.80s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=local_clarification reason=best_main_candidate tcand=20 main=9 backup=0 Q=0.8508504398826979
+v10 final-candidate:  15%|█▌        | 9/60 [06:00<36:22, 42.80s/it][ONE] sid=fixed5000_00009_orig_2369 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  17%|█▋        | 10/60 [06:47<36:44, 44.09s/it][ONE] sid=fixed5000_00010_orig_37478 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  18%|█▊        | 11/60 [07:19<32:58, 40.38s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  20%|██        | 12/60 [07:52<30:28, 38.10s/it][ONE] sid=fixed5000_00012_orig_34780 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  22%|██▏       | 13/60 [08:33<30:23, 38.80s/it][ONE] sid=fixed5000_00013_orig_3257 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  23%|██▎       | 14/60 [09:19<31:23, 40.95s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  25%|██▌       | 15/60 [09:50<28:37, 38.17s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=local_clarification reason=best_main_candidate tcand=16 main=12 backup=0 Q=0.8460114737807722
+v10 final-candidate:  27%|██▋       | 16/60 [10:42<31:04, 42.37s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=local_clarification reason=best_main_candidate tcand=12 main=4 backup=0 Q=0.7703865335754218
+v10 final-candidate:  28%|██▊       | 17/60 [11:32<31:49, 44.40s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  30%|███       | 18/60 [12:18<31:33, 45.08s/it][ONE] sid=fixed5000_00018_orig_30572 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  32%|███▏      | 19/60 [12:52<28:26, 41.62s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  33%|███▎      | 20/60 [13:26<26:19, 39.49s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  35%|███▌      | 21/60 [13:57<23:52, 36.73s/it][ONE] sid=fixed5000_00021_orig_23160 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-candidate:  37%|███▋      | 22/60 [14:27<22:00, 34.76s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  38%|███▊      | 23/60 [15:02<21:29, 34.84s/it][ONE] sid=fixed5000_00023_orig_29781 changed=True type=step_split reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.5264891395154553
+v10 final-candidate:  40%|████      | 24/60 [15:38<21:11, 35.33s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  42%|████▏     | 25/60 [16:09<19:44, 33.83s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:  43%|████▎     | 26/60 [16:45<19:37, 34.64s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:  45%|████▌     | 27/60 [17:22<19:24, 35.29s/it][ONE] sid=fixed5000_00027_orig_8003 changed=True type=step_split reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.6655890245109145
+v10 final-candidate:  47%|████▋     | 28/60 [18:03<19:46, 37.08s/it][ONE] sid=fixed5000_00028_orig_4171 changed=True type=local_clarification reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.7343077023514004
+v10 final-candidate:  48%|████▊     | 29/60 [18:47<20:14, 39.18s/it][ONE] sid=fixed5000_00029_orig_34333 changed=True type=bridge_insert reason=best_main_candidate tcand=8 main=4 backup=0 Q=0.6287073804470802
+[INFO] flushed 5 rows
+v10 final-candidate:  50%|█████     | 30/60 [19:30<20:05, 40.18s/it][ONE] sid=fixed5000_00030_orig_43918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:  52%|█████▏    | 31/60 [20:09<19:14, 39.82s/it][ONE] sid=fixed5000_00031_orig_40257 changed=True type=step_split reason=best_main_candidate tcand=20 main=4 backup=0 Q=0.8144615312167544
+v10 final-candidate:  53%|█████▎    | 32/60 [20:57<19:43, 42.25s/it][ONE] sid=fixed5000_00032_orig_2795 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.6114583434579838
+v10 final-candidate:  55%|█████▌    | 33/60 [21:35<18:29, 41.09s/it][ONE] sid=fixed5000_00033_orig_4107 changed=True type=bridge_insert reason=best_main_candidate tcand=15 main=1 backup=0 Q=0.6168064069816944
+v10 final-candidate:  57%|█████▋    | 34/60 [22:15<17:37, 40.66s/it][ONE] sid=fixed5000_00034_orig_18124 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  58%|█████▊    | 35/60 [22:52<16:32, 39.71s/it][ONE] sid=fixed5000_00035_orig_30312 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  60%|██████    | 36/60 [23:32<15:56, 39.86s/it][ONE] sid=fixed5000_00036_orig_40328 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  62%|██████▏   | 37/60 [24:07<14:36, 38.11s/it][ONE] sid=fixed5000_00037_orig_3050 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  63%|██████▎   | 38/60 [24:53<14:52, 40.57s/it][ONE] sid=fixed5000_00038_orig_39747 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  65%|██████▌   | 39/60 [25:34<14:17, 40.83s/it][ONE] sid=fixed5000_00039_orig_25018 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  67%|██████▋   | 40/60 [26:15<13:34, 40.74s/it][ONE] sid=fixed5000_00040_orig_17505 changed=True type=bridge_insert reason=best_main_candidate tcand=8 main=2 backup=0 Q=0.5709668774981566
+v10 final-candidate:  68%|██████▊   | 41/60 [27:02<13:30, 42.64s/it][ONE] sid=fixed5000_00041_orig_7859 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.5214007235949153
+v10 final-candidate:  70%|███████   | 42/60 [27:46<12:53, 42.98s/it][ONE] sid=fixed5000_00042_orig_19911 changed=True type=step_split reason=best_main_candidate tcand=16 main=3 backup=0 Q=0.6139400907131721
+v10 final-candidate:  72%|███████▏  | 43/60 [28:21<11:33, 40.79s/it][ONE] sid=fixed5000_00043_orig_8329 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  73%|███████▎  | 44/60 [29:08<11:20, 42.55s/it][ONE] sid=fixed5000_00044_orig_37297 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  75%|███████▌  | 45/60 [30:01<11:25, 45.71s/it][ONE] sid=fixed5000_00045_orig_14981 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=4 main=3 backup=0 Q=0.6336979506178037
+v10 final-candidate:  77%|███████▋  | 46/60 [31:03<11:49, 50.68s/it][ONE] sid=fixed5000_00046_orig_3706 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=20 main=5 backup=0 Q=0.764228330646818
+v10 final-candidate:  78%|███████▊  | 47/60 [31:43<10:14, 47.24s/it][ONE] sid=fixed5000_00047_orig_20020 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.6054162863692475
+v10 final-candidate:  80%|████████  | 48/60 [32:14<08:28, 42.41s/it][ONE] sid=fixed5000_00048_orig_14165 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.6362458523567166
+v10 final-candidate:  82%|████████▏ | 49/60 [32:59<07:55, 43.21s/it][ONE] sid=fixed5000_00049_orig_16638 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  83%|████████▎ | 50/60 [33:36<06:55, 41.57s/it][ONE] sid=fixed5000_00050_orig_11239 changed=True type=bridge_insert reason=best_main_candidate tcand=16 main=1 backup=0 Q=0.6364739365989366
+v10 final-candidate:  85%|████████▌ | 51/60 [34:11<05:55, 39.48s/it][ONE] sid=fixed5000_00051_orig_31738 changed=True type=bridge_insert reason=best_main_candidate tcand=8 main=2 backup=0 Q=0.5858128136778479
+v10 final-candidate:  87%|████████▋ | 52/60 [34:53<05:21, 40.24s/it][ONE] sid=fixed5000_00052_orig_632 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  88%|████████▊ | 53/60 [35:35<04:45, 40.72s/it][ONE] sid=fixed5000_00053_orig_10943 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  90%|█████████ | 54/60 [36:16<04:04, 40.83s/it][ONE] sid=fixed5000_00054_orig_10817 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate:  92%|█████████▏| 55/60 [37:04<03:34, 42.93s/it][ONE] sid=fixed5000_00055_orig_18668 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-candidate:  93%|█████████▎| 56/60 [37:48<02:53, 43.39s/it][ONE] sid=fixed5000_00056_orig_8784 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-candidate:  95%|█████████▌| 57/60 [38:49<02:25, 48.55s/it][ONE] sid=fixed5000_00057_orig_3347 changed=True type=local_clarification reason=best_main_candidate tcand=7 main=4 backup=0 Q=0.6758826486694377
+v10 final-candidate:  97%|█████████▋| 58/60 [39:34<01:34, 47.37s/it][ONE] sid=fixed5000_00058_orig_5152 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-candidate:  98%|█████████▊| 59/60 [40:30<00:50, 50.03s/it][ONE] sid=fixed5000_00059_orig_37972 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-candidate: 100%|██████████| 60/60 [41:40<00:00, 56.04s/it]v10 final-candidate: 100%|██████████| 60/60 [41:40<00:00, 41.67s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_fixed60_gpt4omini_cot_v10_gapaware_controller_v86_final_candidate.jsonl

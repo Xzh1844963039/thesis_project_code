@@ -1,0 +1,9 @@
+nohup: ignoring input
+loaded=30 done=0 todo=30 output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v15_template_constrained_student_signal.jsonl
+progress=5/30
+progress=10/30
+progress=15/30
+progress=20/30
+progress=25/30
+progress=30/30
+rows=30 changed=0 types={'keep': 30}

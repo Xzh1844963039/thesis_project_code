@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Runtime/cache folders
+torchinductor_*/
+torchelastic_*/
+wandb/
+runs/
+.cache/
+
+# Large data and model files are kept on the server, not uploaded to GitHub
+data/
+models/checkpoints/
+
+# Third-party GitHub workflow configs are not needed for this thesis archive
+code/One-Shot-RLVR/.github/

@@ -1,0 +1,12 @@
+nohup: 忽略输入
+questions_jsonl=/data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_questions_cleanv5.jsonl
+output_jsonl=/data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4o_cot_cleanv5_resume.jsonl
+bad_output_jsonl=/data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4o_cot_cleanv5_resume_bad.jsonl
+progress_json=/data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4o_cot_cleanv5_resume_progress.json
+loaded_questions=5000
+already_done=4
+already_bad=0
+already_finished_total=4
+model=gpt-4o
+remaining=4996
+Generating CoT:   0%|          | 0/4996 [00:00<?, ?it/s]Generating CoT:   0%|          | 1/4996 [00:30<42:18:30, 30.49s/it]Generating CoT:   0%|          | 2/4996 [00:43<28:12:45, 20.34s/it]Generating CoT:   0%|          | 3/4996 [01:06<29:42:21, 21.42s/it]Generating CoT:   0%|          | 4/4996 [01:30<30:56:36, 22.31s/it]Generating CoT:   0%|          | 5/4996 [01:38<23:49:34, 17.19s/it]Generating CoT:   0%|          | 6/4996 [01:50<21:39:23, 15.62s/it]Generating CoT:   0%|          | 7/4996 [02:08<22:41:04, 16.37s/it]Generating CoT:   0%|          | 8/4996 [02:47<32:25:13, 23.40s/it]Generating CoT:   0%|          | 9/4996 [03:12<33:12:08, 23.97s/it]Generating CoT:   0%|          | 10/4996 [03:24<28:20:32, 20.46s/it]Generating CoT:   0%|          | 11/4996 [03:42<27:00:31, 19.50s/it]Generating CoT:   0%|          | 12/4996 [03:52<23:05:40, 16.68s/it]Generating CoT:   0%|          | 13/4996 [04:09<23:18:40, 16.84s/it]Generating CoT:   0%|          | 14/4996 [04:35<27:06:34, 19.59s/it]Generating CoT:   0%|          | 15/4996 [04:44<22:26:49, 16.22s/it]Generating CoT:   0%|          | 16/4996 [05:08<25:44:57, 18.61s/it]Generating CoT:   0%|          | 17/4996 [05:24<24:50:13, 17.96s/it]Generating CoT:   0%|          | 18/4996 [05:34<21:31:27, 15.57s/it]Generating CoT:   0%|          | 19/4996 [05:48<20:35:31, 14.89s/it]Generating CoT:   0%|          | 20/4996 [05:59<19:15:17, 13.93s/it]Generating CoT:   0%|          | 21/4996 [06:12<18:42:05, 13.53s/it]Generating CoT:   0%|          | 22/4996 [06:22<17:17:38, 12.52s/it]

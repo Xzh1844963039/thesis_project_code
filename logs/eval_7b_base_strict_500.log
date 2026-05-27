@@ -1,0 +1,18 @@
+nohup: 忽略输入
+WARNING 04-01 21:49:58 config.py:1354] Casting torch.bfloat16 to torch.float16.
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/eval_math_benchmark_chat_qwen25_official_vllm.py", line 612, in <module>
+    main()
+  File "/data1/xzh/gap_repro/eval_math_benchmark_chat_qwen25_official_vllm.py", line 492, in main
+    llm = LLM(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 149, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 376, in from_engine_args
+    engine_config = engine_args.create_engine_config()
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/engine/arg_utils.py", line 625, in create_engine_config
+    model_config = ModelConfig(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/config.py", line 166, in __init__
+    self.max_model_len = _get_and_verify_max_len(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/config.py", line 1452, in _get_and_verify_max_len
+    raise ValueError(
+ValueError: User-specified max_model_len (32768) is greater than the derived max_model_len (max_position_embeddings=4096 or model_max_length=None in model's config.json). This may lead to incorrect model outputs or CUDA errors. Make sure the value is correct and within the model context size.

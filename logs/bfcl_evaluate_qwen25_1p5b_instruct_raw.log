@@ -1,0 +1,49 @@
+Number of models evaluated:   0%|          | 0/1 [00:00<?, ?it/s]Number of models evaluated: 100%|██████████| 1/1 [00:05<00:00,  5.28s/it]Number of models evaluated: 100%|██████████| 1/1 [00:05<00:00,  5.28s/it]
+🦍 Model: Qwen_Qwen2.5-1.5B-Instruct
+🔍 Running test: multi_turn_base
+✅ Test completed: multi_turn_base. 🎯 Accuracy: 3.50%
+🔍 Running test: multi_turn_miss_param
+✅ Test completed: multi_turn_miss_param. 🎯 Accuracy: 2.00%
+🔍 Running test: multi_turn_miss_func
+✅ Test completed: multi_turn_miss_func. 🎯 Accuracy: 3.50%
+🔍 Running test: live_parallel
+✅ Test completed: live_parallel. 🎯 Accuracy: 43.75%
+🔍 Running test: live_multiple
+✅ Test completed: live_multiple. 🎯 Accuracy: 56.60%
+🔍 Running test: live_irrelevance
+✅ Test completed: live_irrelevance. 🎯 Accuracy: 58.37%
+🔍 Running test: live_simple
+✅ Test completed: live_simple. 🎯 Accuracy: 63.57%
+🔍 Running test: live_parallel_multiple
+✅ Test completed: live_parallel_multiple. 🎯 Accuracy: 25.00%
+🔍 Running test: live_relevance
+✅ Test completed: live_relevance. 🎯 Accuracy: 87.50%
+🔍 Running test: web_search_base
+✅ Test completed: web_search_base. 🎯 Accuracy: 0.00%
+🔍 Running test: web_search_no_snippet
+✅ Test completed: web_search_no_snippet. 🎯 Accuracy: 0.00%
+🔍 Running test: memory_vector
+✅ Test completed: memory_vector. 🎯 Accuracy: 2.58%
+🔍 Running test: memory_kv
+✅ Test completed: memory_kv. 🎯 Accuracy: 3.23%
+🔍 Running test: memory_rec_sum
+✅ Test completed: memory_rec_sum. 🎯 Accuracy: 3.23%
+🔍 Running test: format_sensitivity
+✅ Test completed: format_sensitivity. 🎯 Accuracy: 26.92%
+🔍 Running test: simple_python
+✅ Test completed: simple_python. 🎯 Accuracy: 86.00%
+🔍 Running test: multiple
+✅ Test completed: multiple. 🎯 Accuracy: 85.00%
+🔍 Running test: simple_javascript
+✅ Test completed: simple_javascript. 🎯 Accuracy: 62.00%
+🔍 Running test: irrelevance
+✅ Test completed: irrelevance. 🎯 Accuracy: 66.67%
+🔍 Running test: simple_java
+✅ Test completed: simple_java. 🎯 Accuracy: 55.00%
+🔍 Running test: parallel_multiple
+✅ Test completed: parallel_multiple. 🎯 Accuracy: 64.50%
+🔍 Running test: parallel
+✅ Test completed: parallel. 🎯 Accuracy: 71.50%
+📈 Aggregating data to generate leaderboard score table...
+🏁 Evaluation completed. See /data/xzh/gap_repro/bfcl_project/score/data_overall.csv for overall evaluation results on BFCL V4.
+See /data/xzh/gap_repro/bfcl_project/score/data_live.csv, /data/xzh/gap_repro/bfcl_project/score/data_non_live.csv, /data/xzh/gap_repro/bfcl_project/score/data_multi_turn.csv, /data/xzh/gap_repro/bfcl_project/score/data_agentic.csv and /data/xzh/gap_repro/bfcl_project/score/data_format_sensitivity.csv for detailed evaluation results on each sub-section categories respectively.

@@ -1,0 +1,1785 @@
+nohup: ignoring input
++ GPU_IDS=1
++ MODEL_PATH=/data/xzh/gap_repro/out/fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005/checkpoint-50
++ OUTPUT_DIR=/data/xzh/gap_repro/out/eval_fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005_checkpoint-50
++ cd /data/xzh/gap_repro/One-Shot-RLVR/Qwen2.5-Eval/evaluation
++ TOKENIZERS_PARALLELISM=false
++ CUDA_VISIBLE_DEVICES=1
++ python3 -u math_eval.py --model_name_or_path /data/xzh/gap_repro/out/fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005/checkpoint-50 --data_name math500 --output_dir /data/xzh/gap_repro/out/eval_fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005_checkpoint-50 --split test --prompt_type qwen25-math-cot --num_test_sample -1 --seed 0 --temperature 0.6 --n_sampling 1 --top_p 1 --start 0 --end -1 --use_vllm --save_outputs --max_tokens_per_call 3072 --overwrite
+Random seed set as 0
+INFO 04-23 20:30:54 llm_engine.py:169] Initializing an LLM engine (v0.5.1) with config: model='/data/xzh/gap_repro/out/fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005/checkpoint-50', speculative_config=None, tokenizer='/data/xzh/gap_repro/out/fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005/checkpoint-50', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, rope_scaling=None, rope_theta=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='outlines'), observability_config=ObservabilityConfig(otlp_traces_endpoint=None), seed=0, served_model_name=/data/xzh/gap_repro/out/fixed5000_gpt4omini_qwen25_math_1p5b_origplus_len2560_lr3e6_cosine_ga21_prompt005/checkpoint-50, use_v2_block_manager=False, enable_prefix_caching=False)
+INFO 04-23 20:30:56 model_runner.py:255] Loading model weights took 2.8781 GB
+INFO 04-23 20:30:57 gpu_executor.py:84] # GPU blocks: 39354, # CPU blocks: 9362
+INFO 04-23 20:31:00 model_runner.py:924] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 04-23 20:31:00 model_runner.py:928] CUDA graphs can take additional 1~3 GiB memory per GPU. If you are running out of memory, consider decreasing `gpu_memory_utilization` or enforcing eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+INFO 04-23 20:31:08 model_runner.py:1117] Graph capturing finished in 8 secs.
+==================================================
+data: math500  ,remain samples: 500
+{'idx': 0, 'problem': 'Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\\theta),$ where $r > 0$ and $0 \\le \\theta < 2 \\pi.$', 'solution': 'We have that $r = \\sqrt{0^2 + 3^2} = 3.$  Also, if we draw the line connecting the origin and $(0,3),$ this line makes an angle of $\\frac{\\pi}{2}$ with the positive $x$-axis.\n\n[asy]\nunitsize(0.8 cm);\n\ndraw((-0.5,0)--(3.5,0));\ndraw((0,-0.5)--(0,3.5));\ndraw(arc((0,0),3,0,90),red,Arrow(6));\n\ndot((0,3), red);\nlabel("$(0,3)$", (0,3), W);\ndot((3,0), red);\n[/asy]\n\nTherefore, the polar coordinates are $\\boxed{\\left( 3, \\frac{\\pi}{2} \\right)}.$', 'answer': '\\left( 3, \\frac{\\pi}{2} \\right)', 'subject': 'Precalculus', 'level': 2, 'unique_id': 'test/precalculus/807.json'}
+  0%|          | 0/500 [00:00<?, ?it/s]<|im_start|>system
+Please reason step by step, and put your final answer within \boxed{}.<|im_end|>
+<|im_start|>user
+Question: Convert the point $(0,3)$ in rectangular coordinates to polar coordinates.  Enter your answer in the form $(r,\theta),$ where $r > 0$ and $0 \le \theta < 2 \pi.$<|im_end|>
+<|im_start|>assistant
+Answer:
+  4%|▍         | 19/500 [00:00<00:02, 189.84it/s]  9%|▉         | 45/500 [00:00<00:01, 229.90it/s] 14%|█▍        | 70/500 [00:00<00:01, 238.59it/s] 19%|█▉        | 94/500 [00:00<00:01, 235.39it/s] 24%|██▍       | 119/500 [00:00<00:01, 239.62it/s] 29%|██▉       | 145/500 [00:00<00:01, 245.12it/s] 34%|███▍      | 170/500 [00:00<00:01, 245.35it/s] 39%|███▉      | 196/500 [00:00<00:01, 248.53it/s] 44%|████▍     | 221/500 [00:00<00:01, 248.08it/s] 49%|████▉     | 247/500 [00:01<00:01, 251.22it/s] 55%|█████▍    | 273/500 [00:01<00:00, 249.02it/s] 60%|█████▉    | 299/500 [00:01<00:00, 248.60it/s] 65%|██████▌   | 325/500 [00:01<00:00, 250.16it/s] 70%|███████   | 352/500 [00:01<00:00, 253.52it/s] 76%|███████▌  | 378/500 [00:01<00:00, 253.04it/s] 81%|████████  | 404/500 [00:01<00:00, 247.94it/s] 86%|████████▌ | 429/500 [00:01<00:00, 243.28it/s] 91%|█████████ | 454/500 [00:01<00:00, 242.73it/s] 96%|█████████▌| 481/500 [00:01<00:00, 249.52it/s]100%|██████████| 500/500 [00:02<00:00, 245.94it/s]
+-------------------- Epoch 0
+Processed prompts:   0%|          | 0/500 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   0%|          | 1/500 [00:08<1:13:52,  8.88s/it, est. speed input: 6.53 toks/s, output: 23.31 toks/s]Processed prompts:   0%|          | 2/500 [00:09<33:54,  4.08s/it, est. speed input: 11.34 toks/s, output: 45.06 toks/s] Processed prompts:   1%|          | 3/500 [00:10<20:18,  2.45s/it, est. speed input: 15.12 toks/s, output: 65.93 toks/s]Processed prompts:   1%|          | 4/500 [00:11<15:18,  1.85s/it, est. speed input: 18.37 toks/s, output: 83.72 toks/s]Processed prompts:   1%|          | 5/500 [00:12<14:08,  1.71s/it, est. speed input: 19.97 toks/s, output: 97.07 toks/s]Processed prompts:   1%|          | 6/500 [00:13<13:05,  1.59s/it, est. speed input: 22.79 toks/s, output: 110.55 toks/s]Processed prompts:   1%|▏         | 7/500 [00:14<09:15,  1.13s/it, est. speed input: 27.20 toks/s, output: 132.09 toks/s]Processed prompts:   2%|▏         | 8/500 [00:15<09:29,  1.16s/it, est. speed input: 28.43 toks/s, output: 144.16 toks/s]Processed prompts:   2%|▏         | 9/500 [00:16<09:36,  1.17s/it, est. speed input: 31.26 toks/s, output: 155.97 toks/s]Processed prompts:   2%|▏         | 10/500 [00:16<07:43,  1.06it/s, est. speed input: 33.36 toks/s, output: 174.40 toks/s]Processed prompts:   2%|▏         | 11/500 [00:17<07:12,  1.13it/s, est. speed input: 35.57 toks/s, output: 189.13 toks/s]Processed prompts:   3%|▎         | 13/500 [00:17<04:20,  1.87it/s, est. speed input: 43.51 toks/s, output: 230.13 toks/s]Processed prompts:   3%|▎         | 14/500 [00:18<03:42,  2.18it/s, est. speed input: 48.26 toks/s, output: 249.32 toks/s]Processed prompts:   3%|▎         | 15/500 [00:18<03:56,  2.05it/s, est. speed input: 49.35 toks/s, output: 263.86 toks/s]Processed prompts:   3%|▎         | 16/500 [00:18<03:21,  2.40it/s, est. speed input: 53.09 toks/s, output: 282.79 toks/s]Processed prompts:   4%|▎         | 18/500 [00:19<03:01,  2.65it/s, est. speed input: 57.34 toks/s, output: 316.59 toks/s]Processed prompts:   4%|▍         | 19/500 [00:19<02:29,  3.21it/s, est. speed input: 59.68 toks/s, output: 336.71 toks/s]Processed prompts:   4%|▍         | 20/500 [00:19<02:04,  3.87it/s, est. speed input: 64.57 toks/s, output: 356.72 toks/s]Processed prompts:   4%|▍         | 21/500 [00:19<01:55,  4.16it/s, est. speed input: 68.60 toks/s, output: 375.07 toks/s]Processed prompts:   4%|▍         | 22/500 [00:20<01:42,  4.67it/s, est. speed input: 71.48 toks/s, output: 394.10 toks/s]Processed prompts:   5%|▍         | 23/500 [00:22<06:07,  1.30it/s, est. speed input: 67.28 toks/s, output: 377.16 toks/s]Processed prompts:   5%|▍         | 24/500 [00:23<07:30,  1.06it/s, est. speed input: 66.09 toks/s, output: 376.43 toks/s]Processed prompts:   5%|▌         | 25/500 [00:23<05:40,  1.40it/s, est. speed input: 71.44 toks/s, output: 395.25 toks/s]Processed prompts:   5%|▌         | 27/500 [00:24<03:43,  2.12it/s, est. speed input: 77.29 toks/s, output: 431.74 toks/s]Processed prompts:   6%|▌         | 28/500 [00:24<03:00,  2.61it/s, est. speed input: 79.37 toks/s, output: 451.09 toks/s]Processed prompts:   6%|▌         | 29/500 [00:24<02:49,  2.78it/s, est. speed input: 81.26 toks/s, output: 466.89 toks/s]Processed prompts:   6%|▌         | 30/500 [00:24<02:28,  3.16it/s, est. speed input: 82.46 toks/s, output: 484.38 toks/s]Processed prompts:   6%|▋         | 32/500 [00:25<02:16,  3.43it/s, est. speed input: 86.97 toks/s, output: 516.28 toks/s]Processed prompts:   7%|▋         | 33/500 [00:25<01:55,  4.04it/s, est. speed input: 89.20 toks/s, output: 535.04 toks/s]Processed prompts:   7%|▋         | 34/500 [00:25<01:44,  4.44it/s, est. speed input: 91.54 toks/s, output: 552.65 toks/s]Processed prompts:   7%|▋         | 36/500 [00:26<02:15,  3.42it/s, est. speed input: 95.27 toks/s, output: 577.80 toks/s]Processed prompts:   7%|▋         | 37/500 [00:26<02:00,  3.83it/s, est. speed input: 101.08 toks/s, output: 595.32 toks/s]Processed prompts:   8%|▊         | 38/500 [00:26<01:48,  4.25it/s, est. speed input: 103.40 toks/s, output: 612.70 toks/s]Processed prompts:   8%|▊         | 39/500 [00:27<03:07,  2.46it/s, est. speed input: 104.38 toks/s, output: 613.58 toks/s]Processed prompts:   8%|▊         | 40/500 [00:27<02:35,  2.95it/s, est. speed input: 107.25 toks/s, output: 630.80 toks/s]Processed prompts:   8%|▊         | 41/500 [00:28<02:35,  2.95it/s, est. speed input: 107.92 toks/s, output: 643.83 toks/s]Processed prompts:   9%|▊         | 43/500 [00:28<02:24,  3.16it/s, est. speed input: 113.14 toks/s, output: 671.75 toks/s]Processed prompts:   9%|▉         | 45/500 [00:29<03:09,  2.41it/s, est. speed input: 113.87 toks/s, output: 686.32 toks/s]Processed prompts:   9%|▉         | 47/500 [00:30<02:23,  3.16it/s, est. speed input: 117.55 toks/s, output: 720.74 toks/s]Processed prompts:  10%|▉         | 48/500 [00:30<02:12,  3.40it/s, est. speed input: 120.81 toks/s, output: 736.24 toks/s]Processed prompts:  10%|▉         | 49/500 [00:30<02:18,  3.27it/s, est. speed input: 127.86 toks/s, output: 748.29 toks/s]Processed prompts:  10%|█         | 50/500 [00:30<01:56,  3.87it/s, est. speed input: 132.22 toks/s, output: 766.01 toks/s]Processed prompts:  10%|█         | 51/500 [00:31<02:13,  3.38it/s, est. speed input: 132.97 toks/s, output: 776.44 toks/s]Processed prompts:  10%|█         | 52/500 [00:32<03:34,  2.09it/s, est. speed input: 131.59 toks/s, output: 773.09 toks/s]Processed prompts:  11%|█         | 53/500 [00:32<02:48,  2.66it/s, est. speed input: 134.55 toks/s, output: 790.61 toks/s]Processed prompts:  11%|█         | 54/500 [00:32<03:02,  2.44it/s, est. speed input: 134.60 toks/s, output: 798.84 toks/s]Processed prompts:  11%|█         | 55/500 [00:33<03:07,  2.37it/s, est. speed input: 135.15 toks/s, output: 808.13 toks/s]Processed prompts:  11%|█         | 56/500 [00:33<02:27,  3.02it/s, est. speed input: 138.95 toks/s, output: 825.55 toks/s]Processed prompts:  12%|█▏        | 58/500 [00:34<03:32,  2.08it/s, est. speed input: 138.15 toks/s, output: 833.34 toks/s]Processed prompts:  12%|█▏        | 60/500 [00:35<03:33,  2.06it/s, est. speed input: 137.36 toks/s, output: 849.65 toks/s]Processed prompts:  12%|█▏        | 61/500 [00:35<03:11,  2.29it/s, est. speed input: 138.07 toks/s, output: 863.36 toks/s]Processed prompts:  12%|█▏        | 62/500 [00:36<02:59,  2.44it/s, est. speed input: 139.31 toks/s, output: 875.68 toks/s]Processed prompts:  13%|█▎        | 63/500 [00:36<03:27,  2.10it/s, est. speed input: 138.52 toks/s, output: 879.55 toks/s]Processed prompts:  13%|█▎        | 64/500 [00:36<02:45,  2.64it/s, est. speed input: 140.78 toks/s, output: 885.43 toks/s]Processed prompts:  13%|█▎        | 65/500 [00:37<03:59,  1.82it/s, est. speed input: 138.76 toks/s, output: 871.96 toks/s]Processed prompts:  13%|█▎        | 67/500 [00:38<03:13,  2.24it/s, est. speed input: 140.67 toks/s, output: 896.94 toks/s]Processed prompts:  14%|█▎        | 68/500 [00:39<03:51,  1.87it/s, est. speed input: 139.41 toks/s, output: 897.79 toks/s]Processed prompts:  14%|█▍        | 69/500 [00:39<03:05,  2.33it/s, est. speed input: 141.78 toks/s, output: 914.70 toks/s]Processed prompts:  14%|█▍        | 70/500 [00:39<03:03,  2.34it/s, est. speed input: 143.27 toks/s, output: 924.64 toks/s]Processed prompts:  14%|█▍        | 71/500 [00:40<02:32,  2.81it/s, est. speed input: 144.58 toks/s, output: 940.27 toks/s]Processed prompts:  14%|█▍        | 72/500 [00:41<03:58,  1.79it/s, est. speed input: 141.92 toks/s, output: 924.77 toks/s]Processed prompts:  15%|█▍        | 73/500 [00:42<04:39,  1.53it/s, est. speed input: 144.46 toks/s, output: 924.44 toks/s]Processed prompts:  15%|█▍        | 74/500 [00:42<03:32,  2.00it/s, est. speed input: 146.49 toks/s, output: 941.19 toks/s]Processed prompts:  15%|█▌        | 75/500 [00:42<03:29,  2.03it/s, est. speed input: 147.77 toks/s, output: 949.98 toks/s]Processed prompts:  15%|█▌        | 76/500 [00:43<03:20,  2.11it/s, est. speed input: 148.00 toks/s, output: 950.61 toks/s]Processed prompts:  15%|█▌        | 77/500 [00:43<02:55,  2.42it/s, est. speed input: 149.01 toks/s, output: 963.99 toks/s]Processed prompts:  16%|█▌        | 79/500 [00:43<01:56,  3.60it/s, est. speed input: 151.70 toks/s, output: 997.40 toks/s]Processed prompts:  16%|█▌        | 80/500 [00:44<02:31,  2.77it/s, est. speed input: 150.88 toks/s, output: 995.43 toks/s]Processed prompts:  16%|█▌        | 81/500 [00:44<02:04,  3.36it/s, est. speed input: 155.72 toks/s, output: 1011.88 toks/s]Processed prompts:  16%|█▋        | 82/500 [00:44<01:50,  3.79it/s, est. speed input: 157.45 toks/s, output: 1021.84 toks/s]Processed prompts:  17%|█▋        | 83/500 [00:45<02:15,  3.07it/s, est. speed input: 162.00 toks/s, output: 1029.98 toks/s]Processed prompts:  17%|█▋        | 84/500 [00:45<01:57,  3.55it/s, est. speed input: 163.16 toks/s, output: 1045.18 toks/s]Processed prompts:  17%|█▋        | 85/500 [00:45<01:50,  3.74it/s, est. speed input: 164.70 toks/s, output: 1058.96 toks/s]Processed prompts:  17%|█▋        | 87/500 [00:45<01:41,  4.09it/s, est. speed input: 166.37 toks/s, output: 1073.75 toks/s]Processed prompts:  18%|█▊        | 88/500 [00:47<03:45,  1.82it/s, est. speed input: 176.61 toks/s, output: 1058.98 toks/s]Processed prompts:  18%|█▊        | 89/500 [00:47<03:49,  1.79it/s, est. speed input: 177.26 toks/s, output: 1064.96 toks/s]Processed prompts:  18%|█▊        | 91/500 [00:48<02:59,  2.27it/s, est. speed input: 182.21 toks/s, output: 1090.33 toks/s]Processed prompts:  18%|█▊        | 92/500 [00:49<04:16,  1.59it/s, est. speed input: 179.29 toks/s, output: 1073.23 toks/s]Processed prompts:  19%|█▊        | 93/500 [00:49<03:24,  1.99it/s, est. speed input: 180.44 toks/s, output: 1089.40 toks/s]Processed prompts:  19%|█▉        | 94/500 [00:50<03:33,  1.90it/s, est. speed input: 179.39 toks/s, output: 1095.36 toks/s]Processed prompts:  19%|█▉        | 95/500 [00:52<06:07,  1.10it/s, est. speed input: 174.03 toks/s, output: 1066.37 toks/s]Processed prompts:  19%|█▉        | 96/500 [00:52<04:50,  1.39it/s, est. speed input: 177.54 toks/s, output: 1080.15 toks/s]Processed prompts:  20%|█▉        | 98/500 [00:53<03:54,  1.72it/s, est. speed input: 177.71 toks/s, output: 1087.92 toks/s]Processed prompts:  20%|██        | 100/500 [00:54<03:07,  2.14it/s, est. speed input: 183.02 toks/s, output: 1113.36 toks/s]Processed prompts:  20%|██        | 101/500 [00:54<02:55,  2.27it/s, est. speed input: 182.88 toks/s, output: 1124.93 toks/s]Processed prompts:  20%|██        | 102/500 [00:55<04:07,  1.61it/s, est. speed input: 180.38 toks/s, output: 1118.95 toks/s]Processed prompts:  21%|██        | 103/500 [00:55<03:22,  1.96it/s, est. speed input: 183.59 toks/s, output: 1126.80 toks/s]Processed prompts:  21%|██        | 104/500 [00:56<04:07,  1.60it/s, est. speed input: 181.54 toks/s, output: 1126.50 toks/s]Processed prompts:  21%|██        | 106/500 [00:56<02:30,  2.61it/s, est. speed input: 183.80 toks/s, output: 1147.57 toks/s]Processed prompts:  22%|██▏       | 108/500 [00:56<01:47,  3.65it/s, est. speed input: 186.81 toks/s, output: 1180.40 toks/s]Processed prompts:  22%|██▏       | 109/500 [00:57<01:39,  3.93it/s, est. speed input: 187.72 toks/s, output: 1195.04 toks/s]Processed prompts:  22%|██▏       | 110/500 [00:57<02:02,  3.18it/s, est. speed input: 187.35 toks/s, output: 1202.81 toks/s]Processed prompts:  22%|██▏       | 111/500 [00:59<04:28,  1.45it/s, est. speed input: 183.28 toks/s, output: 1184.45 toks/s]Processed prompts:  22%|██▏       | 112/500 [01:00<04:09,  1.55it/s, est. speed input: 195.42 toks/s, output: 1182.39 toks/s]Processed prompts:  23%|██▎       | 113/500 [01:00<03:20,  1.93it/s, est. speed input: 196.50 toks/s, output: 1197.09 toks/s]Processed prompts:  23%|██▎       | 115/500 [01:00<02:46,  2.32it/s, est. speed input: 196.45 toks/s, output: 1210.37 toks/s]Processed prompts:  23%|██▎       | 116/500 [01:01<03:09,  2.02it/s, est. speed input: 195.51 toks/s, output: 1214.86 toks/s]Processed prompts:  24%|██▎       | 118/500 [01:01<02:20,  2.72it/s, est. speed input: 196.19 toks/s, output: 1231.93 toks/s]Processed prompts:  24%|██▍       | 121/500 [01:02<01:29,  4.22it/s, est. speed input: 200.27 toks/s, output: 1272.62 toks/s]Processed prompts:  24%|██▍       | 122/500 [01:02<01:41,  3.73it/s, est. speed input: 200.46 toks/s, output: 1282.34 toks/s]Processed prompts:  25%|██▍       | 123/500 [01:02<01:30,  4.18it/s, est. speed input: 201.21 toks/s, output: 1288.34 toks/s]Process ForkPoolWorker-95:
+Process ForkPoolWorker-57:
+Process ForkPoolWorker-122:
+Process ForkPoolWorker-53:
+Process ForkPoolWorker-115:
+Process ForkPoolWorker-59:
+Process ForkPoolWorker-66:
+Process ForkPoolWorker-60:
+Process ForkPoolWorker-89:
+Process ForkPoolWorker-61:
+Process ForkPoolWorker-36:
+Process ForkPoolWorker-69:
+Process ForkPoolWorker-113:
+Process ForkPoolWorker-80:
+Process ForkPoolWorker-101:
+Process ForkPoolWorker-105:
+Process ForkPoolWorker-62:
+Process ForkPoolWorker-84:
+Process ForkPoolWorker-45:
+Process ForkPoolWorker-114:
+Process ForkPoolWorker-97:
+Process ForkPoolWorker-100:
+Process ForkPoolWorker-49:
+Process ForkPoolWorker-33:
+Process ForkPoolWorker-37:
+Process ForkPoolWorker-44:
+Process ForkPoolWorker-48:
+Process ForkPoolWorker-76:
+Process ForkPoolWorker-82:
+Process ForkPoolWorker-22:
+Process ForkPoolWorker-32:
+Process ForkPoolWorker-34:
+Process ForkPoolWorker-54:
+Process ForkPoolWorker-40:
+Process ForkPoolWorker-79:
+Process ForkPoolWorker-71:
+Process ForkPoolWorker-52:
+Process ForkPoolWorker-112:
+Process ForkPoolWorker-118:
+Process ForkPoolWorker-99:
+Process ForkPoolWorker-88:
+Process ForkPoolWorker-35:
+Process ForkPoolWorker-56:
+Process ForkPoolWorker-85:
+Process ForkPoolWorker-50:
+Process ForkPoolWorker-93:
+Process ForkPoolWorker-46:
+Process ForkPoolWorker-75:
+Process ForkPoolWorker-120:
+Process ForkPoolWorker-64:
+Process ForkPoolWorker-104:
+Process ForkPoolWorker-119:
+Process ForkPoolWorker-7:
+Process ForkPoolWorker-21:
+Process ForkPoolWorker-87:
+Process ForkPoolWorker-63:
+Process ForkPoolWorker-39:
+Process ForkPoolWorker-13:
+Process ForkPoolWorker-14:
+Process ForkPoolWorker-83:
+Process ForkPoolWorker-42:
+Process ForkPoolWorker-19:
+Process ForkPoolWorker-94:
+Process ForkPoolWorker-73:
+Process ForkPoolWorker-111:
+Process ForkPoolWorker-127:
+Process ForkPoolWorker-41:
+Process ForkPoolWorker-96:
+Process ForkPoolWorker-106:
+Process ForkPoolWorker-23:
+Process ForkPoolWorker-4:
+Process ForkPoolWorker-70:
+Process ForkPoolWorker-17:
+Process ForkPoolWorker-68:
+Process ForkPoolWorker-25:
+Process ForkPoolWorker-6:
+Process ForkPoolWorker-86:
+Process ForkPoolWorker-3:
+Process ForkPoolWorker-1:
+Process ForkPoolWorker-124:
+Process ForkPoolWorker-107:
+Process ForkPoolWorker-15:
+Process ForkPoolWorker-11:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Process ForkPoolWorker-51:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Process ForkPoolWorker-123:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Process ForkPoolWorker-18:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 368, in get
+    res = self._reader.recv_bytes()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/connection.py", line 219, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/connection.py", line 417, in _recv_bytes
+    buf = self._recv(4)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Traceback (most recent call last):
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/connection.py", line 382, in _recv
+    chunk = read(handle, remaining)
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Process ForkPoolWorker-125:
+Process ForkPoolWorker-128:
+Process ForkPoolWorker-109:
+Process ForkPoolWorker-92:
+Process ForkPoolWorker-91:
+Process ForkPoolWorker-74:
+Process ForkPoolWorker-126:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Process ForkPoolWorker-77:
+Process ForkPoolWorker-55:
+Process ForkPoolWorker-72:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Process ForkPoolWorker-43:
+Process ForkPoolWorker-2:
+Process ForkPoolWorker-102:
+Process ForkPoolWorker-47:
+Traceback (most recent call last):
+Process ForkPoolWorker-121:
+Process ForkPoolWorker-16:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Process ForkPoolWorker-78:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Process ForkPoolWorker-29:
+Process ForkPoolWorker-67:
+Process ForkPoolWorker-24:
+Process ForkPoolWorker-117:
+Process ForkPoolWorker-65:
+Process ForkPoolWorker-26:
+Process ForkPoolWorker-58:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Process ForkPoolWorker-81:
+Process ForkPoolWorker-5:
+Process ForkPoolWorker-20:
+Process ForkPoolWorker-28:
+Process ForkPoolWorker-31:
+Process ForkPoolWorker-30:
+Process ForkPoolWorker-98:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/One-Shot-RLVR/Qwen2.5-Eval/evaluation/math_eval.py", line 436, in <module>
+[rank0]:     setup(args)
+[rank0]:   File "/data/xzh/gap_repro/One-Shot-RLVR/Qwen2.5-Eval/evaluation/math_eval.py", line 137, in setup
+[rank0]:     results.append(main(llm, tokenizer, data_name, args))
+[rank0]:   File "/data/xzh/gap_repro/One-Shot-RLVR/Qwen2.5-Eval/evaluation/math_eval.py", line 291, in main
+[rank0]:     outputs = llm.generate(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/utils.py", line 795, in inner
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 309, in generate
+[rank0]:     outputs = self._run_engine(use_tqdm=use_tqdm)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/entrypoints/llm.py", line 561, in _run_engine
+[rank0]:     step_outputs = self.llm_engine.step()
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/engine/llm_engine.py", line 861, in step
+[rank0]:     output = self.model_executor.execute_model(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/executor/gpu_executor.py", line 92, in execute_model
+[rank0]:     output = self.driver_worker.execute_model(execute_model_req)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/worker/worker_base.py", line 271, in execute_model
+[rank0]:     output = self.model_runner.execute_model(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/worker/model_runner.py", line 1263, in execute_model
+[rank0]:     output: SamplerOutput = self.model.sample(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/model_executor/models/qwen2.py", line 351, in sample
+[rank0]:     next_tokens = self.sampler(logits, sampling_metadata)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/model_executor/layers/sampler.py", line 96, in forward
+[rank0]:     sample_results, maybe_sampled_tokens_tensor = _sample(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/model_executor/layers/sampler.py", line 658, in _sample
+[rank0]:     return _sample_with_torch(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/model_executor/layers/sampler.py", line 545, in _sample_with_torch
+[rank0]:     sample_results = _random_sample(seq_groups,
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/vllm/model_executor/layers/sampler.py", line 324, in _random_sample
+[rank0]:     random_samples = random_samples.cpu()
+[rank0]: KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Process ForkPoolWorker-108:
+Process ForkPoolWorker-27:
+Process ForkPoolWorker-8:
+Process ForkPoolWorker-110:
+Process ForkPoolWorker-116:
+Process ForkPoolWorker-103:
+Process ForkPoolWorker-38:
+Process ForkPoolWorker-10:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+Process ForkPoolWorker-90:
+Process ForkPoolWorker-9:
+Process ForkPoolWorker-12:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Traceback (most recent call last):
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Process ForkPoolWorker-130:
+Process ForkPoolWorker-131:
+Process ForkPoolWorker-129:
+Exception ignored in atexit callback: <function _exit_function at 0x7f15673609d0>
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/util.py", line 334, in _exit_function
+    _run_finalizers(0)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 695, in _terminate_pool
+    cls._help_stuff_finish(inqueue, task_handler, len(pool))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 675, in _help_stuff_finish
+    inqueue._rlock.acquire()
+KeyboardInterrupt: 
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 314, in _bootstrap
+    self.run()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/pool.py", line 114, in worker
+    task = get()
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/queues.py", line 367, in get
+    with self._rlock:
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/multiprocess/synchronize.py", line 101, in __enter__
+    return self._semlock.__enter__()
+KeyboardInterrupt
+Processed prompts:  25%|██▍       | 123/500 [01:05<03:21,  1.87it/s, est. speed input: 201.21 toks/s, output: 1288.34 toks/s]

@@ -1,0 +1,27 @@
+Base models used in the thesis are stored on the server:
+
+- Qwen2.5-Math-1.5B:
+  /data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-1.5B
+
+- Qwen2.5-Math-7B:
+  /data/xzh/thesis_project_code/models/checkpoints/Qwen2.5-Math-7B
+
+Original base model paths:
+
+- Qwen2.5-Math-1.5B:
+  /data/xzh/models/Qwen2.5-Math-1.5B
+
+- Qwen2.5-Math-7B:
+  /data/xzh/models/Qwen2.5-Math-7B
+
+Project root:
+- /data/xzh/gap_repro
+
+Server project folder:
+- /data/xzh/thesis_project_code
+
+Main output directory:
+- /data/xzh/gap_repro/out/
+
+GitHub note:
+Large model checkpoint files are not uploaded to GitHub because several files exceed GitHub/LFS size limits. The model files are kept on the server under /data/xzh/thesis_project_code/models/checkpoints/.

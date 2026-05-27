@@ -1,0 +1,582 @@
+nohup: 忽略输入
+`torch_dtype` is deprecated! Use `dtype` instead!
+[warn] split=train but max_samples=500 looks small. If this is intentional, ignore this warning.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.15s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.13s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.15s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.14s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.14s/it]
+[gapaware] using out_jsonl = ./out/gapaware_deepmath_train_qwen25_general_7b.final500.fastv1.jsonl
+[gapaware] start: total=500 already_done=2 metric=learnability require_improve=True max_rounds=2 topk_gaps=2
+[gapaware] RESUME enabled. Output (append): ./out/gapaware_deepmath_train_qwen25_general_7b.final500.fastv1.jsonl
+Gap-aware loop (resume):   0%|          | 0/498 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Gap-aware loop (resume):   0%|          | 1/498 [02:10<17:59:13, 130.29s/it]Gap-aware loop (resume):   0%|          | 2/498 [03:53<15:46:29, 114.49s/it]Gap-aware loop (resume):   1%|          | 3/498 [05:48<15:46:06, 114.68s/it]Gap-aware loop (resume):   1%|          | 4/498 [06:32<11:54:43, 86.81s/it] Gap-aware loop (resume):   1%|          | 5/498 [08:16<12:44:36, 93.05s/it]Gap-aware loop (resume):   1%|          | 6/498 [10:03<13:20:39, 97.64s/it]Gap-aware loop (resume):   1%|▏         | 7/498 [11:47<13:36:30, 99.78s/it]Gap-aware loop (resume):   2%|▏         | 8/498 [13:21<13:18:30, 97.78s/it]Gap-aware loop (resume):   2%|▏         | 9/498 [14:48<12:50:28, 94.54s/it]Gap-aware loop (resume):   2%|▏         | 10/498 [16:06<12:08:37, 89.58s/it]Gap-aware loop (resume):   2%|▏         | 11/498 [17:53<12:48:23, 94.67s/it]Gap-aware loop (resume):   2%|▏         | 12/498 [18:42<10:54:42, 80.83s/it]Gap-aware loop (resume):   3%|▎         | 13/498 [20:35<12:12:34, 90.63s/it]Gap-aware loop (resume):   3%|▎         | 14/498 [22:16<12:36:57, 93.84s/it]Gap-aware loop (resume):   3%|▎         | 15/498 [23:58<12:53:44, 96.12s/it]Gap-aware loop (resume):   3%|▎         | 16/498 [24:46<10:56:52, 81.77s/it]Gap-aware loop (resume):   3%|▎         | 17/498 [26:23<11:30:55, 86.19s/it]Gap-aware loop (resume):   4%|▎         | 18/498 [28:26<12:58:46, 97.35s/it]Gap-aware loop (resume):   4%|▍         | 19/498 [30:10<13:13:44, 99.42s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': "We could not parse the JSON body of your request. (HINT: This likely means you aren't using your HTTP library correctly. The OpenAI API expects a JSON payload, but what was sent was not valid JSON. If you have trouble figuring out how to fix this, please contact us through our help center at help.openai.com.)", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+Gap-aware loop (resume):   4%|▍         | 20/498 [31:56<13:27:29, 101.36s/it]Gap-aware loop (resume):   4%|▍         | 21/498 [33:42<13:37:29, 102.83s/it]Gap-aware loop (resume):   4%|▍         | 22/498 [34:35<11:36:22, 87.78s/it] Gap-aware loop (resume):   5%|▍         | 23/498 [35:47<10:58:05, 83.13s/it]Gap-aware loop (resume):   5%|▍         | 24/498 [37:34<11:52:42, 90.22s/it]Gap-aware loop (resume):   5%|▌         | 25/498 [39:04<11:50:14, 90.09s/it]Gap-aware loop (resume):   5%|▌         | 26/498 [40:39<12:00:39, 91.61s/it]Gap-aware loop (resume):   5%|▌         | 27/498 [41:47<11:03:50, 84.57s/it]Gap-aware loop (resume):   6%|▌         | 28/498 [42:48<10:05:43, 77.33s/it]Gap-aware loop (resume):   6%|▌         | 29/498 [44:41<11:29:00, 88.15s/it]Gap-aware loop (resume):   6%|▌         | 30/498 [45:46<10:34:17, 81.32s/it]Gap-aware loop (resume):   6%|▌         | 31/498 [47:28<11:20:11, 87.39s/it]Gap-aware loop (resume):   6%|▋         | 32/498 [48:45<10:55:02, 84.34s/it]Gap-aware loop (resume):   7%|▋         | 33/498 [50:46<12:17:54, 95.21s/it]Gap-aware loop (resume):   7%|▋         | 34/498 [52:25<12:26:04, 96.48s/it]Gap-aware loop (resume):   7%|▋         | 35/498 [53:50<11:58:04, 93.05s/it]Gap-aware loop (resume):   7%|▋         | 36/498 [55:25<12:01:29, 93.70s/it]Gap-aware loop (resume):   7%|▋         | 37/498 [56:55<11:50:10, 92.43s/it]Gap-aware loop (resume):   8%|▊         | 38/498 [59:00<13:04:22, 102.31s/it]Gap-aware loop (resume):   8%|▊         | 39/498 [1:00:34<12:44:11, 99.89s/it]Gap-aware loop (resume):   8%|▊         | 40/498 [1:02:38<13:36:47, 107.00s/it]Gap-aware loop (resume):   8%|▊         | 41/498 [1:04:25<13:33:52, 106.85s/it]Gap-aware loop (resume):   8%|▊         | 42/498 [1:06:06<13:18:48, 105.11s/it]Gap-aware loop (resume):   9%|▊         | 43/498 [1:06:55<11:09:50, 88.33s/it] Gap-aware loop (resume):   9%|▉         | 44/498 [1:08:35<11:36:03, 91.99s/it]Gap-aware loop (resume):   9%|▉         | 45/498 [1:10:09<11:38:36, 92.53s/it]Gap-aware loop (resume):   9%|▉         | 46/498 [1:11:53<12:02:34, 95.92s/it]Gap-aware loop (resume):   9%|▉         | 47/498 [1:13:33<12:09:55, 97.11s/it]Gap-aware loop (resume):  10%|▉         | 48/498 [1:15:12<12:12:57, 97.73s/it]Gap-aware loop (resume):  10%|▉         | 49/498 [1:16:41<11:51:28, 95.07s/it]Gap-aware loop (resume):  10%|█         | 50/498 [1:17:51<10:53:40, 87.55s/it]Gap-aware loop (resume):  10%|█         | 51/498 [1:19:29<11:16:22, 90.79s/it]Gap-aware loop (resume):  10%|█         | 52/498 [1:20:16<9:36:09, 77.51s/it] Gap-aware loop (resume):  11%|█         | 53/498 [1:21:48<10:07:33, 81.92s/it]Gap-aware loop (resume):  11%|█         | 54/498 [1:23:12<10:11:22, 82.62s/it]Gap-aware loop (resume):  11%|█         | 55/498 [1:24:46<10:34:43, 85.97s/it]Gap-aware loop (resume):  11%|█         | 56/498 [1:26:17<10:45:21, 87.60s/it]Gap-aware loop (resume):  11%|█▏        | 57/498 [1:27:41<10:34:04, 86.27s/it]Gap-aware loop (resume):  12%|█▏        | 58/498 [1:27:59<8:03:22, 65.92s/it] Gap-aware loop (resume):  12%|█▏        | 59/498 [1:29:35<9:08:21, 74.95s/it]Gap-aware loop (resume):  12%|█▏        | 60/498 [1:31:24<10:20:52, 85.05s/it]Gap-aware loop (resume):  12%|█▏        | 61/498 [1:33:00<10:44:18, 88.46s/it]Gap-aware loop (resume):  12%|█▏        | 62/498 [1:34:40<11:08:57, 92.06s/it]Gap-aware loop (resume):  13%|█▎        | 63/498 [1:36:35<11:55:37, 98.71s/it]Gap-aware loop (resume):  13%|█▎        | 64/498 [1:38:15<11:58:28, 99.33s/it][id=2] base_ppl=33.8346 final_ppl=5.5126 delta_ppl=-28.3220  base_loss=3.5215 final_loss=1.7070 delta_loss=-1.8145  improved=Y
+[id=3] base_ppl=6.6559 final_ppl=1.4650 delta_ppl=-5.1910  base_loss=1.8955 final_loss=0.3818 delta_loss=-1.5137  improved=Y
+[id=4] base_ppl=218.4853 final_ppl=20.4817 delta_ppl=-198.0036  base_loss=5.3867 final_loss=3.0195 delta_loss=-2.3672  improved=Y
+[id=5] base_ppl=5.2396 final_ppl=5.2396 delta_ppl=+0.0000  base_loss=1.6562 final_loss=1.6562 delta_loss=+0.0000  improved=N
+[id=6] base_ppl=9.4139 final_ppl=8.6894 delta_ppl=-0.7245  base_loss=2.2422 final_loss=2.1621 delta_loss=-0.0801  improved=Y
+[id=7] base_ppl=10.3796 final_ppl=8.0995 delta_ppl=-2.2802  base_loss=2.3398 final_loss=2.0918 delta_loss=-0.2480  improved=Y
+[id=8] base_ppl=20.7231 final_ppl=15.3401 delta_ppl=-5.3830  base_loss=3.0312 final_loss=2.7305 delta_loss=-0.3008  improved=Y
+[id=9] base_ppl=3.1563 final_ppl=2.6141 delta_ppl=-0.5422  base_loss=1.1494 final_loss=0.9609 delta_loss=-0.1885  improved=Y
+[id=10] base_ppl=2.0369 final_ppl=2.0290 delta_ppl=-0.0079  base_loss=0.7114 final_loss=0.7075 delta_loss=-0.0039  improved=Y
+[id=11] base_ppl=1.0116 final_ppl=1.0617 delta_ppl=+0.0501  base_loss=0.0116 final_loss=0.0599 delta_loss=+0.0483  improved=N
+[id=12] base_ppl=1.5409 final_ppl=1.5226 delta_ppl=-0.0183  base_loss=0.4324 final_loss=0.4204 delta_loss=-0.0120  improved=Y
+[id=13] base_ppl=3.3175 final_ppl=3.2757 delta_ppl=-0.0419  base_loss=1.1992 final_loss=1.1865 delta_loss=-0.0127  improved=Y
+[id=14] base_ppl=713.5928 final_ppl=276.1913 delta_ppl=-437.4015  base_loss=6.5703 final_loss=5.6211 delta_loss=-0.9492  improved=Y
+[id=15] base_ppl=41.3741 final_ppl=14.8391 delta_ppl=-26.5350  base_loss=3.7227 final_loss=2.6973 delta_loss=-1.0254  improved=Y
+[id=16] base_ppl=2.1630 final_ppl=2.1087 delta_ppl=-0.0542  base_loss=0.7715 final_loss=0.7461 delta_loss=-0.0254  improved=Y
+[id=17] base_ppl=16.7821 final_ppl=9.2318 delta_ppl=-7.5503  base_loss=2.8203 final_loss=2.2227 delta_loss=-0.5977  improved=Y
+[id=18] base_ppl=7.2108 final_ppl=5.7771 delta_ppl=-1.4337  base_loss=1.9756 final_loss=1.7539 delta_loss=-0.2217  improved=Y
+[id=19] base_ppl=5.7941 final_ppl=6.0959 delta_ppl=+0.3018  base_loss=1.7568 final_loss=1.8076 delta_loss=+0.0508  improved=N
+[id=20] base_ppl=7.0714 final_ppl=6.2161 delta_ppl=-0.8552  base_loss=1.9561 final_loss=1.8271 delta_loss=-0.1289  improved=Y
+[id=21] base_ppl=1.0753 final_ppl=1.1452 delta_ppl=+0.0700  base_loss=0.0726 final_loss=0.1356 delta_loss=+0.0630  improved=N
+[id=22] base_ppl=8.6050 final_ppl=1.1737 delta_ppl=-7.4313  base_loss=2.1523 final_loss=0.1602 delta_loss=-1.9922  improved=Y
+[id=23] base_ppl=28.6590 final_ppl=28.6590 delta_ppl=+0.0000  base_loss=3.3555 final_loss=3.3555 delta_loss=+0.0000  improved=N
+[id=24] base_ppl=233135.4747 final_ppl=184425.3401 delta_ppl=-48710.1346  base_loss=12.3594 final_loss=12.1250 delta_loss=-0.2344  improved=Y
+[id=25] base_ppl=4.8601 final_ppl=5.1938 delta_ppl=+0.3337  base_loss=1.5811 final_loss=1.6475 delta_loss=+0.0664  improved=N
+[id=26] base_ppl=26.1454 final_ppl=22.6712 delta_ppl=-3.4742  base_loss=3.2637 final_loss=3.1211 delta_loss=-0.1426  improved=Y
+[id=27] base_ppl=124.9764 final_ppl=34.5019 delta_ppl=-90.4745  base_loss=4.8281 final_loss=3.5410 delta_loss=-1.2871  improved=Y
+[id=28] base_ppl=2.6722 final_ppl=2.5362 delta_ppl=-0.1360  base_loss=0.9829 final_loss=0.9307 delta_loss=-0.0522  improved=Y
+[id=29] base_ppl=43.5294 final_ppl=9.1779 delta_ppl=-34.3516  base_loss=3.7734 final_loss=2.2168 delta_loss=-1.5566  improved=Y
+[id=30] base_ppl=271.9094 final_ppl=78.8216 delta_ppl=-193.0877  base_loss=5.6055 final_loss=4.3672 delta_loss=-1.2383  improved=Y
+[id=31] base_ppl=7.8503 final_ppl=7.8503 delta_ppl=+0.0000  base_loss=2.0605 final_loss=2.0605 delta_loss=+0.0000  improved=N
+[id=32] base_ppl=10.5225 final_ppl=6.8874 delta_ppl=-3.6351  base_loss=2.3535 final_loss=1.9297 delta_loss=-0.4238  improved=Y
+[id=33] base_ppl=14.9847 final_ppl=11.0060 delta_ppl=-3.9788  base_loss=2.7070 final_loss=2.3984 delta_loss=-0.3086  improved=Y
+[id=34] base_ppl=21684.9771 final_ppl=3709.8622 delta_ppl=-17975.1149  base_loss=9.9844 final_loss=8.2188 delta_loss=-1.7656  improved=Y
+[id=35] base_ppl=27.9405 final_ppl=10.2787 delta_ppl=-17.6618  base_loss=3.3301 final_loss=2.3301 delta_loss=-1.0000  improved=Y
+[id=36] base_ppl=1.5004 final_ppl=1.4877 delta_ppl=-0.0128  base_loss=0.4058 final_loss=0.3972 delta_loss=-0.0085  improved=Y
+[id=37] base_ppl=14.2706 final_ppl=13.6171 delta_ppl=-0.6535  base_loss=2.6582 final_loss=2.6113 delta_loss=-0.0469  improved=Y
+[id=38] base_ppl=11698.1677 final_ppl=2822.3143 delta_ppl=-8875.8534  base_loss=9.3672 final_loss=7.9453 delta_loss=-1.4219  improved=Y
+[id=39] base_ppl=10.4610 final_ppl=9.0533 delta_ppl=-1.4078  base_loss=2.3477 final_loss=2.2031 delta_loss=-0.1445  improved=Y
+[id=40] base_ppl=34.3674 final_ppl=25.3410 delta_ppl=-9.0265  base_loss=3.5371 final_loss=3.2324 delta_loss=-0.3047  improved=Y
+[id=41] base_ppl=11.7158 final_ppl=10.1194 delta_ppl=-1.5964  base_loss=2.4609 final_loss=2.3145 delta_loss=-0.1465  improved=Y
+[id=42] base_ppl=13.7508 final_ppl=14.3825 delta_ppl=+0.6318  base_loss=2.6211 final_loss=2.6660 delta_loss=+0.0449  improved=N
+[id=43] base_ppl=15.9200 final_ppl=7.8044 delta_ppl=-8.1156  base_loss=2.7676 final_loss=2.0547 delta_loss=-0.7129  improved=Y
+[id=44] base_ppl=4.3058 final_ppl=4.3058 delta_ppl=+0.0000  base_loss=1.4600 final_loss=1.4600 delta_loss=+0.0000  improved=N
+[id=45] base_ppl=139.9669 final_ppl=64.3323 delta_ppl=-75.6346  base_loss=4.9414 final_loss=4.1641 delta_loss=-0.7773  improved=Y
+[id=46] base_ppl=29.9758 final_ppl=22.2327 delta_ppl=-7.7431  base_loss=3.4004 final_loss=3.1016 delta_loss=-0.2988  improved=Y
+[id=47] base_ppl=37.3784 final_ppl=2.8543 delta_ppl=-34.5241  base_loss=3.6211 final_loss=1.0488 delta_loss=-2.5723  improved=Y
+[id=48] base_ppl=7.7437 final_ppl=4.5301 delta_ppl=-3.2136  base_loss=2.0469 final_loss=1.5107 delta_loss=-0.5361  improved=Y
+[id=49] base_ppl=44.1287 final_ppl=22.4070 delta_ppl=-21.7216  base_loss=3.7871 final_loss=3.1094 delta_loss=-0.6777  improved=Y
+[id=50] base_ppl=5.8968 final_ppl=5.6488 delta_ppl=-0.2480  base_loss=1.7744 final_loss=1.7314 delta_loss=-0.0430  improved=Y
+[id=51] base_ppl=3.2470 final_ppl=2.9420 delta_ppl=-0.3050  base_loss=1.1777 final_loss=1.0791 delta_loss=-0.0986  improved=Y
+[id=52] base_ppl=2.9478 final_ppl=2.2251 delta_ppl=-0.7227  base_loss=1.0811 final_loss=0.7998 delta_loss=-0.2812  improved=Y
+[id=53] base_ppl=73.7574 final_ppl=73.7574 delta_ppl=+0.0000  base_loss=4.3008 final_loss=4.3008 delta_loss=+0.0000  improved=N
+[id=54] base_ppl=215615.0671 final_ppl=94195.2467 delta_ppl=-121419.8203  base_loss=12.2812 final_loss=11.4531 delta_loss=-0.8281  improved=Y
+[id=55] base_ppl=14.6376 final_ppl=10.5431 delta_ppl=-4.0945  base_loss=2.6836 final_loss=2.3555 delta_loss=-0.3281  improved=Y
+[id=56] base_ppl=57.8928 final_ppl=33.1155 delta_ppl=-24.7774  base_loss=4.0586 final_loss=3.5000 delta_loss=-0.5586  improved=Y
+[id=57] base_ppl=16.2658 final_ppl=13.6971 delta_ppl=-2.5686  base_loss=2.7891 final_loss=2.6172 delta_loss=-0.1719  improved=Y
+[id=58] base_ppl=3.9128 final_ppl=3.4362 delta_ppl=-0.4766  base_loss=1.3643 final_loss=1.2344 delta_loss=-0.1299  improved=Y
+[id=59] base_ppl=2.8376 final_ppl=2.8376 delta_ppl=+0.0000  base_loss=1.0430 final_loss=1.0430 delta_loss=+0.0000  improved=N
+[id=60] base_ppl=4.4817 final_ppl=3.1967 delta_ppl=-1.2850  base_loss=1.5000 final_loss=1.1621 delta_loss=-0.3379  improved=Y
+[id=61] base_ppl=7.8349 final_ppl=6.2649 delta_ppl=-1.5701  base_loss=2.0586 final_loss=1.8350 delta_loss=-0.2236  improved=Y
+[id=62] base_ppl=19.6586 final_ppl=11.6019 delta_ppl=-8.0567  base_loss=2.9785 final_loss=2.4512 delta_loss=-0.5273  improved=Y
+[id=63] base_ppl=11.5793 final_ppl=7.9118 delta_ppl=-3.6675  base_loss=2.4492 final_loss=2.0684 delta_loss=-0.3809  improved=Y
+[id=64] base_ppl=49.2291 final_ppl=37.5981 delta_ppl=-11.6310  base_loss=3.8965 final_loss=3.6270 delta_loss=-0.2695  improved=Y
+[id=65] base_ppl=12.3020 final_ppl=5.7434 delta_ppl=-6.5587  base_loss=2.5098 final_loss=1.7480 delta_loss=-0.7617  improved=Y
+[id=66] base_ppl=1.7967 final_ppl=2.1253 delta_ppl=+0.3286  base_loss=0.5859 final_loss=0.7539 delta_loss=+0.1680  improved=NGap-aware loop (resume):  13%|█▎        | 65/498 [1:39:52<11:51:37, 98.61s/it]Gap-aware loop (resume):  13%|█▎        | 66/498 [1:41:43<12:16:42, 102.32s/it]Gap-aware loop (resume):  13%|█▎        | 67/498 [1:43:48<13:03:11, 109.03s/it]Gap-aware loop (resume):  14%|█▎        | 68/498 [1:45:23<12:30:31, 104.72s/it]Gap-aware loop (resume):  14%|█▍        | 69/498 [1:47:18<12:51:02, 107.84s/it]Gap-aware loop (resume):  14%|█▍        | 70/498 [1:48:47<12:08:15, 102.09s/it]Gap-aware loop (resume):  14%|█▍        | 71/498 [1:50:35<12:19:40, 103.94s/it]Gap-aware loop (resume):  14%|█▍        | 72/498 [1:52:20<12:21:06, 104.38s/it]Gap-aware loop (resume):  15%|█▍        | 73/498 [1:54:23<12:57:50, 109.81s/it]Gap-aware loop (resume):  15%|█▍        | 74/498 [1:56:00<12:30:09, 106.15s/it]Gap-aware loop (resume):  15%|█▌        | 75/498 [1:56:52<10:32:53, 89.77s/it] Gap-aware loop (resume):  15%|█▌        | 76/498 [1:58:44<11:17:58, 96.39s/it]Gap-aware loop (resume):  15%|█▌        | 77/498 [2:00:43<12:05:37, 103.41s/it]Gap-aware loop (resume):  16%|█▌        | 78/498 [2:02:20<11:49:53, 101.41s/it]Gap-aware loop (resume):  16%|█▌        | 79/498 [2:04:22<12:31:33, 107.62s/it]Gap-aware loop (resume):  16%|█▌        | 80/498 [2:06:07<12:23:57, 106.79s/it]Gap-aware loop (resume):  16%|█▋        | 81/498 [2:07:52<12:18:47, 106.30s/it]Gap-aware loop (resume):  16%|█▋        | 82/498 [2:09:40<12:20:41, 106.83s/it]Gap-aware loop (resume):  17%|█▋        | 83/498 [2:11:25<12:13:47, 106.09s/it]Gap-aware loop (resume):  17%|█▋        | 84/498 [2:13:15<12:21:34, 107.47s/it]Gap-aware loop (resume):  17%|█▋        | 85/498 [2:14:56<12:04:56, 105.32s/it]Gap-aware loop (resume):  17%|█▋        | 86/498 [2:16:32<11:44:14, 102.56s/it]Gap-aware loop (resume):  17%|█▋        | 87/498 [2:18:02<11:15:58, 98.68s/it] Gap-aware loop (resume):  18%|█▊        | 88/498 [2:19:52<11:38:10, 102.17s/it]Gap-aware loop (resume):  18%|█▊        | 89/498 [2:21:11<10:48:52, 95.19s/it] Gap-aware loop (resume):  18%|█▊        | 90/498 [2:22:36<10:26:45, 92.17s/it]Gap-aware loop (resume):  18%|█▊        | 91/498 [2:23:51<9:50:47, 87.09s/it] Gap-aware loop (resume):  18%|█▊        | 92/498 [2:26:30<12:14:07, 108.49s/it]Gap-aware loop (resume):  19%|█▊        | 93/498 [2:28:12<11:59:14, 106.55s/it]Gap-aware loop (resume):  19%|█▉        | 94/498 [2:30:14<12:30:17, 111.43s/it]Gap-aware loop (resume):  19%|█▉        | 95/498 [2:31:02<10:20:42, 92.41s/it] Gap-aware loop (resume):  19%|█▉        | 96/498 [2:32:54<10:58:28, 98.28s/it]Gap-aware loop (resume):  19%|█▉        | 97/498 [2:34:36<11:04:12, 99.38s/it]Gap-aware loop (resume):  20%|█▉        | 98/498 [2:36:02<10:35:41, 95.35s/it]Gap-aware loop (resume):  20%|█▉        | 99/498 [2:38:13<11:43:50, 105.84s/it]Gap-aware loop (resume):  20%|██        | 100/498 [2:39:48<11:21:42, 102.77s/it]Gap-aware loop (resume):  20%|██        | 101/498 [2:41:03<10:24:39, 94.41s/it] Gap-aware loop (resume):  20%|██        | 102/498 [2:42:31<10:09:55, 92.41s/it]Gap-aware loop (resume):  21%|██        | 103/498 [2:44:02<10:06:11, 92.08s/it]Gap-aware loop (resume):  21%|██        | 104/498 [2:45:22<9:40:26, 88.39s/it] Gap-aware loop (resume):  21%|██        | 105/498 [2:46:52<9:42:36, 88.95s/it]Gap-aware loop (resume):  21%|██▏       | 106/498 [2:48:16<9:31:40, 87.50s/it]Gap-aware loop (resume):  21%|██▏       | 107/498 [2:49:56<9:53:42, 91.11s/it]Gap-aware loop (resume):  22%|██▏       | 108/498 [2:51:35<10:08:08, 93.56s/it]Gap-aware loop (resume):  22%|██▏       | 109/498 [2:53:02<9:53:41, 91.57s/it] Gap-aware loop (resume):  22%|██▏       | 110/498 [2:54:32<9:48:35, 91.02s/it]Gap-aware loop (resume):  22%|██▏       | 111/498 [2:56:17<10:15:25, 95.41s/it]Gap-aware loop (resume):  22%|██▏       | 112/498 [2:57:58<10:23:51, 96.97s/it]Gap-aware loop (resume):  23%|██▎       | 113/498 [2:59:26<10:05:35, 94.38s/it]Gap-aware loop (resume):  23%|██▎       | 114/498 [3:01:07<10:16:07, 96.27s/it]Gap-aware loop (resume):  23%|██▎       | 115/498 [3:02:48<10:22:56, 97.59s/it]Gap-aware loop (resume):  23%|██▎       | 116/498 [3:04:18<10:07:54, 95.48s/it]Gap-aware loop (resume):  23%|██▎       | 117/498 [3:05:59<10:17:00, 97.17s/it]Gap-aware loop (resume):  24%|██▎       | 118/498 [3:07:57<10:54:41, 103.37s/it]Gap-aware loop (resume):  24%|██▍       | 119/498 [3:08:59<9:34:49, 91.00s/it]  Gap-aware loop (resume):  24%|██▍       | 120/498 [3:10:42<9:55:20, 94.50s/it]Gap-aware loop (resume):  24%|██▍       | 121/498 [3:12:13<9:47:55, 93.57s/it]Gap-aware loop (resume):  24%|██▍       | 122/498 [3:12:52<8:03:25, 77.14s/it]Gap-aware loop (resume):  25%|██▍       | 123/498 [3:14:27<8:35:19, 82.45s/it]Gap-aware loop (resume):  25%|██▍       | 124/498 [3:15:58<8:50:03, 85.03s/it]Gap-aware loop (resume):  25%|██▌       | 125/498 [3:17:26<8:54:03, 85.91s/it]Gap-aware loop (resume):  25%|██▌       | 126/498 [3:18:10<7:34:10, 73.25s/it]Gap-aware loop (resume):  26%|██▌       | 127/498 [3:19:41<8:06:53, 78.74s/it]Gap-aware loop (resume):  26%|██▌       | 128/498 [3:20:58<8:02:32, 78.25s/it]
+[id=67] base_ppl=4.3058 final_ppl=4.5969 delta_ppl=+0.2911  base_loss=1.4600 final_loss=1.5254 delta_loss=+0.0654  improved=N
+[id=68] base_ppl=6.1859 final_ppl=2.4835 delta_ppl=-3.7024  base_loss=1.8223 final_loss=0.9097 delta_loss=-0.9126  improved=Y
+[id=69] base_ppl=1.7380 final_ppl=1.0339 delta_ppl=-0.7041  base_loss=0.5527 final_loss=0.0334 delta_loss=-0.5194  improved=Y
+[id=70] base_ppl=2.4201 final_ppl=3.2917 delta_ppl=+0.8717  base_loss=0.8838 final_loss=1.1914 delta_loss=+0.3076  improved=N
+[id=71] base_ppl=81.9615 final_ppl=70.9318 delta_ppl=-11.0297  base_loss=4.4062 final_loss=4.2617 delta_loss=-0.1445  improved=Y
+[id=72] base_ppl=21.9736 final_ppl=8.5214 delta_ppl=-13.4523  base_loss=3.0898 final_loss=2.1426 delta_loss=-0.9473  improved=Y
+[id=73] base_ppl=16.5219 final_ppl=10.7300 delta_ppl=-5.7919  base_loss=2.8047 final_loss=2.3730 delta_loss=-0.4316  improved=Y
+[id=74] base_ppl=6.3635 final_ppl=5.7546 delta_ppl=-0.6089  base_loss=1.8506 final_loss=1.7500 delta_loss=-0.1006  improved=Y
+[id=75] base_ppl=26777.3725 final_ppl=25155.0135 delta_ppl=-1622.3590  base_loss=10.1953 final_loss=10.1328 delta_loss=-0.0625  improved=Y
+[id=76] base_ppl=3.9861 final_ppl=3.5280 delta_ppl=-0.4581  base_loss=1.3828 final_loss=1.2607 delta_loss=-0.1221  improved=Y
+[id=77] base_ppl=7.8656 final_ppl=5.1283 delta_ppl=-2.7374  base_loss=2.0625 final_loss=1.6348 delta_loss=-0.4277  improved=Y
+[id=78] base_ppl=6707588.1285 final_ppl=375471.3691 delta_ppl=-6332116.7594  base_loss=15.7188 final_loss=12.8359 delta_loss=-2.8828  improved=Y
+[id=79] base_ppl=1.0427 final_ppl=1.0428 delta_ppl=+0.0001  base_loss=0.0418 final_loss=0.0419 delta_loss=+0.0001  improved=N
+[id=80] base_ppl=7.2461 final_ppl=6.3885 delta_ppl=-0.8577  base_loss=1.9805 final_loss=1.8545 delta_loss=-0.1260  improved=Y
+[id=81] base_ppl=16.8149 final_ppl=17.3487 delta_ppl=+0.5338  base_loss=2.8223 final_loss=2.8535 delta_loss=+0.0312  improved=N
+[id=82] base_ppl=13.7239 final_ppl=8.4716 delta_ppl=-5.2523  base_loss=2.6191 final_loss=2.1367 delta_loss=-0.4824  improved=Y
+[id=83] base_ppl=14.6949 final_ppl=7.2816 delta_ppl=-7.4133  base_loss=2.6875 final_loss=1.9854 delta_loss=-0.7021  improved=Y
+[id=84] base_ppl=7.9273 final_ppl=4.1815 delta_ppl=-3.7458  base_loss=2.0703 final_loss=1.4307 delta_loss=-0.6396  improved=Y
+[id=85] base_ppl=2432.9870 final_ppl=4.4599 delta_ppl=-2428.5271  base_loss=7.7969 final_loss=1.4951 delta_loss=-6.3018  improved=Y
+[id=86] base_ppl=29.8589 final_ppl=26.8177 delta_ppl=-3.0412  base_loss=3.3965 final_loss=3.2891 delta_loss=-0.1074  improved=Y
+[id=87] base_ppl=6.8404 final_ppl=3.2821 delta_ppl=-3.5584  base_loss=1.9229 final_loss=1.1885 delta_loss=-0.7344  improved=Y
+[id=88] base_ppl=4.0489 final_ppl=2.3036 delta_ppl=-1.7453  base_loss=1.3984 final_loss=0.8345 delta_loss=-0.5640  improved=Y
+[id=89] base_ppl=5.5939 final_ppl=5.9780 delta_ppl=+0.3841  base_loss=1.7217 final_loss=1.7881 delta_loss=+0.0664  improved=N
+[id=90] base_ppl=16.6515 final_ppl=6.7541 delta_ppl=-9.8974  base_loss=2.8125 final_loss=1.9102 delta_loss=-0.9023  improved=Y
+[id=91] base_ppl=23.3452 final_ppl=9.1243 delta_ppl=-14.2209  base_loss=3.1504 final_loss=2.2109 delta_loss=-0.9395  improved=Y
+[id=92] base_ppl=29.8589 final_ppl=21.9308 delta_ppl=-7.9282  base_loss=3.3965 final_loss=3.0879 delta_loss=-0.3086  improved=Y
+[id=93] base_ppl=3.8597 final_ppl=1.5887 delta_ppl=-2.2710  base_loss=1.3506 final_loss=0.4629 delta_loss=-0.8877  improved=Y
+[id=94] base_ppl=9.8850 final_ppl=4.3226 delta_ppl=-5.5623  base_loss=2.2910 final_loss=1.4639 delta_loss=-0.8271  improved=Y
+[id=95] base_ppl=291.7162 final_ppl=132.0014 delta_ppl=-159.7148  base_loss=5.6758 final_loss=4.8828 delta_loss=-0.7930  improved=Y
+[id=96] base_ppl=9.7507 final_ppl=7.3387 delta_ppl=-2.4120  base_loss=2.2773 final_loss=1.9932 delta_loss=-0.2842  improved=Y
+[id=97] base_ppl=1.7792 final_ppl=12.7174 delta_ppl=+10.9382  base_loss=0.5762 final_loss=2.5430 delta_loss=+1.9668  improved=N
+[id=98] base_ppl=10.6465 final_ppl=1.9926 delta_ppl=-8.6539  base_loss=2.3652 final_loss=0.6895 delta_loss=-1.6758  improved=Y
+[id=99] base_ppl=8.4716 final_ppl=7.9428 delta_ppl=-0.5288  base_loss=2.1367 final_loss=2.0723 delta_loss=-0.0645  improved=Y
+[id=100] base_ppl=141.6168 final_ppl=34.0334 delta_ppl=-107.5834  base_loss=4.9531 final_loss=3.5273 delta_loss=-1.4258  improved=Y
+[id=101] base_ppl=95.0770 final_ppl=13.4848 delta_ppl=-81.5922  base_loss=4.5547 final_loss=2.6016 delta_loss=-1.9531  improved=Y
+[id=102] base_ppl=1.0183 final_ppl=1.0140 delta_ppl=-0.0043  base_loss=0.0182 final_loss=0.0139 delta_loss=-0.0042  improved=Y
+[id=103] base_ppl=3.2534 final_ppl=2.8655 delta_ppl=-0.3879  base_loss=1.1797 final_loss=1.0527 delta_loss=-0.1270  improved=Y
+[id=104] base_ppl=5.6543 final_ppl=2.3342 delta_ppl=-3.3202  base_loss=1.7324 final_loss=0.8477 delta_loss=-0.8848  improved=Y
+[id=105] base_ppl=7.2603 final_ppl=6.5527 delta_ppl=-0.7076  base_loss=1.9824 final_loss=1.8799 delta_loss=-0.1025  improved=Y
+[id=106] base_ppl=27.6690 final_ppl=7.8503 delta_ppl=-19.8187  base_loss=3.3203 final_loss=2.0605 delta_loss=-1.2598  improved=Y
+[id=107] base_ppl=62.8421 final_ppl=47.9012 delta_ppl=-14.9409  base_loss=4.1406 final_loss=3.8691 delta_loss=-0.2715  improved=Y
+[id=108] base_ppl=8.6894 final_ppl=6.9754 delta_ppl=-1.7141  base_loss=2.1621 final_loss=1.9424 delta_loss=-0.2197  improved=Y
+[id=109] base_ppl=5.5558 final_ppl=4.7382 delta_ppl=-0.8176  base_loss=1.7148 final_loss=1.5557 delta_loss=-0.1592  improved=Y
+[id=110] base_ppl=11.8771 final_ppl=10.6465 delta_ppl=-1.2305  base_loss=2.4746 final_loss=2.3652 delta_loss=-0.1094  improved=Y
+[id=111] base_ppl=4.1126 final_ppl=3.5453 delta_ppl=-0.5673  base_loss=1.4141 final_loss=1.2656 delta_loss=-0.1484  improved=Y
+[id=112] base_ppl=371.6560 final_ppl=239.9592 delta_ppl=-131.6969  base_loss=5.9180 final_loss=5.4805 delta_loss=-0.4375  improved=Y
+[id=113] base_ppl=33.5058 final_ppl=13.9946 delta_ppl=-19.5112  base_loss=3.5117 final_loss=2.6387 delta_loss=-0.8730  improved=Y
+[id=114] base_ppl=14.2706 final_ppl=8.4551 delta_ppl=-5.8156  base_loss=2.6582 final_loss=2.1348 delta_loss=-0.5234  improved=Y
+[id=115] base_ppl=15.0140 final_ppl=13.2240 delta_ppl=-1.7900  base_loss=2.7090 final_loss=2.5820 delta_loss=-0.1270  improved=Y
+[id=116] base_ppl=4.7988 final_ppl=2.9163 delta_ppl=-1.8825  base_loss=1.5684 final_loss=1.0703 delta_loss=-0.4980  improved=Y
+[id=117] base_ppl=11.9236 final_ppl=7.8810 delta_ppl=-4.0426  base_loss=2.4785 final_loss=2.0645 delta_loss=-0.4141  improved=Y
+[id=118] base_ppl=23.8522 final_ppl=13.5640 delta_ppl=-10.2881  base_loss=3.1719 final_loss=2.6074 delta_loss=-0.5645  improved=Y
+[id=119] base_ppl=8.1312 final_ppl=5.0983 delta_ppl=-3.0329  base_loss=2.0957 final_loss=1.6289 delta_loss=-0.4668  improved=Y
+[id=120] base_ppl=17.1465 final_ppl=9.7889 delta_ppl=-7.3576  base_loss=2.8418 final_loss=2.2812 delta_loss=-0.5605  improved=Y
+[id=121] base_ppl=11.5116 final_ppl=9.5808 delta_ppl=-1.9308  base_loss=2.4434 final_loss=2.2598 delta_loss=-0.1836  improved=Y
+[id=122] base_ppl=19.3538 final_ppl=12.4714 delta_ppl=-6.8824  base_loss=2.9629 final_loss=2.5234 delta_loss=-0.4395  improved=Y
+[id=123] base_ppl=20.7231 final_ppl=6.8605 delta_ppl=-13.8626  base_loss=3.0312 final_loss=1.9258 delta_loss=-1.1055  improved=Y
+[id=124] base_ppl=186.1518 final_ppl=20.5217 delta_ppl=-165.6301  base_loss=5.2266 final_loss=3.0215 delta_loss=-2.2051  improved=Y
+[id=125] base_ppl=2.3376 final_ppl=2.3137 delta_ppl=-0.0238  base_loss=0.8491 final_loss=0.8389 delta_loss=-0.0103  improved=Y
+[id=126] base_ppl=6.9958 final_ppl=3.9358 delta_ppl=-3.0600  base_loss=1.9453 final_loss=1.3701 delta_loss=-0.5752  improved=Y
+[id=127] base_ppl=3.5522 final_ppl=3.5522 delta_ppl=+0.0000  base_loss=1.2676 final_loss=1.2676 delta_loss=+0.0000  improved=N
+[id=128] base_ppl=279.4470 final_ppl=4.3480 delta_ppl=-275.0989  base_loss=5.6328 final_loss=1.4697 delta_loss=-4.1631  improved=Y
+[id=129] base_ppl=66.6343 final_ppl=57.8928 delta_ppl=-8.7414  base_loss=4.1992 final_loss=4.0586 delta_loss=-0.1406  improved=Y
+[id=130] base_ppl=10.4815 final_ppl=12.0406 delta_ppl=+1.5591  base_loss=2.3496 final_loss=2.4883 delta_loss=+0.1387  improved=NGap-aware loop (resume):  26%|██▌       | 129/498 [3:22:32<8:29:41, 82.88s/it]Gap-aware loop (resume):  26%|██▌       | 130/498 [3:23:50<8:19:38, 81.46s/it]Gap-aware loop (resume):  26%|██▋       | 131/498 [3:25:34<8:59:01, 88.12s/it]Gap-aware loop (resume):  27%|██▋       | 132/498 [3:27:23<9:35:05, 94.28s/it]Gap-aware loop (resume):  27%|██▋       | 133/498 [3:29:17<10:10:03, 100.28s/it]Gap-aware loop (resume):  27%|██▋       | 134/498 [3:30:44<9:43:55, 96.25s/it]  Gap-aware loop (resume):  27%|██▋       | 135/498 [3:32:35<10:09:52, 100.81s/it]Gap-aware loop (resume):  27%|██▋       | 136/498 [3:34:14<10:04:40, 100.22s/it]Gap-aware loop (resume):  28%|██▊       | 137/498 [3:36:00<10:13:18, 101.94s/it]Gap-aware loop (resume):  28%|██▊       | 138/498 [3:36:52<8:41:26, 86.91s/it]  Gap-aware loop (resume):  28%|██▊       | 139/498 [3:38:26<8:52:37, 89.02s/it]Gap-aware loop (resume):  28%|██▊       | 140/498 [3:40:05<9:09:22, 92.08s/it]Gap-aware loop (resume):  28%|██▊       | 141/498 [3:42:29<10:40:44, 107.69s/it]Gap-aware loop (resume):  29%|██▊       | 142/498 [3:44:08<10:24:08, 105.19s/it]Gap-aware loop (resume):  29%|██▊       | 143/498 [3:45:57<10:28:55, 106.30s/it]Gap-aware loop (resume):  29%|██▉       | 144/498 [3:47:20<9:45:09, 99.18s/it]  Gap-aware loop (resume):  29%|██▉       | 145/498 [3:49:06<9:56:11, 101.34s/it]Gap-aware loop (resume):  29%|██▉       | 146/498 [3:49:53<8:18:25, 84.96s/it] Gap-aware loop (resume):  30%|██▉       | 147/498 [3:51:18<8:17:51, 85.10s/it]Gap-aware loop (resume):  30%|██▉       | 148/498 [3:52:35<8:00:52, 82.43s/it]Gap-aware loop (resume):  30%|██▉       | 149/498 [3:54:15<8:30:29, 87.76s/it]Gap-aware loop (resume):  30%|███       | 150/498 [3:55:16<7:42:58, 79.82s/it]Gap-aware loop (resume):  30%|███       | 151/498 [3:57:01<8:24:29, 87.23s/it]Gap-aware loop (resume):  31%|███       | 152/498 [3:58:39<8:41:35, 90.45s/it]Gap-aware loop (resume):  31%|███       | 153/498 [4:00:24<9:05:25, 94.86s/it]Gap-aware loop (resume):  31%|███       | 154/498 [4:02:09<9:22:02, 98.03s/it]Gap-aware loop (resume):  31%|███       | 155/498 [4:03:55<9:33:34, 100.33s/it]Gap-aware loop (resume):  31%|███▏      | 156/498 [4:05:25<9:14:19, 97.25s/it] Gap-aware loop (resume):  32%|███▏      | 157/498 [4:07:11<9:27:22, 99.83s/it]Gap-aware loop (resume):  32%|███▏      | 158/498 [4:09:00<9:41:34, 102.63s/it]Gap-aware loop (resume):  32%|███▏      | 159/498 [4:10:29<9:17:20, 98.64s/it] Gap-aware loop (resume):  32%|███▏      | 160/498 [4:12:23<9:41:18, 103.19s/it]Gap-aware loop (resume):  32%|███▏      | 161/498 [4:13:45<9:04:21, 96.92s/it] Gap-aware loop (resume):  33%|███▎      | 162/498 [4:15:31<9:16:51, 99.44s/it]Gap-aware loop (resume):  33%|███▎      | 163/498 [4:17:01<8:59:12, 96.57s/it]Gap-aware loop (resume):  33%|███▎      | 164/498 [4:18:24<8:36:03, 92.70s/it]Gap-aware loop (resume):  33%|███▎      | 165/498 [4:19:44<8:12:41, 88.77s/it]Gap-aware loop (resume):  33%|███▎      | 166/498 [4:20:54<7:39:30, 83.04s/it]Gap-aware loop (resume):  34%|███▎      | 167/498 [4:21:41<6:39:08, 72.35s/it]Gap-aware loop (resume):  34%|███▎      | 168/498 [4:23:06<6:59:28, 76.27s/it]Gap-aware loop (resume):  34%|███▍      | 169/498 [4:24:32<7:12:51, 78.94s/it]Gap-aware loop (resume):  34%|███▍      | 170/498 [4:26:19<7:58:36, 87.55s/it]Gap-aware loop (resume):  34%|███▍      | 171/498 [4:27:00<6:40:41, 73.52s/it]Gap-aware loop (resume):  35%|███▍      | 172/498 [4:28:51<7:41:19, 84.91s/it]Gap-aware loop (resume):  35%|███▍      | 173/498 [4:30:24<7:52:30, 87.23s/it]Gap-aware loop (resume):  35%|███▍      | 174/498 [4:31:44<7:39:47, 85.15s/it]Gap-aware loop (resume):  35%|███▌      | 175/498 [4:33:09<7:36:54, 84.87s/it]Gap-aware loop (resume):  35%|███▌      | 176/498 [4:34:25<7:22:17, 82.41s/it]Gap-aware loop (resume):  36%|███▌      | 177/498 [4:35:49<7:22:16, 82.67s/it]Gap-aware loop (resume):  36%|███▌      | 178/498 [4:37:20<7:34:56, 85.30s/it]Gap-aware loop (resume):  36%|███▌      | 179/498 [4:38:49<7:39:06, 86.35s/it]Gap-aware loop (resume):  36%|███▌      | 180/498 [4:40:06<7:23:40, 83.71s/it]Gap-aware loop (resume):  36%|███▋      | 181/498 [4:41:44<7:43:47, 87.78s/it]Gap-aware loop (resume):  37%|███▋      | 182/498 [4:43:28<8:07:57, 92.65s/it]Gap-aware loop (resume):  37%|███▋      | 183/498 [4:44:43<7:39:41, 87.56s/it]Gap-aware loop (resume):  37%|███▋      | 184/498 [4:45:30<6:34:35, 75.40s/it]Gap-aware loop (resume):  37%|███▋      | 185/498 [4:47:11<7:12:35, 82.92s/it]Gap-aware loop (resume):  37%|███▋      | 186/498 [4:49:00<7:52:18, 90.83s/it]Gap-aware loop (resume):  38%|███▊      | 187/498 [4:50:49<8:19:18, 96.33s/it]Gap-aware loop (resume):  38%|███▊      | 188/498 [4:52:28<8:20:53, 96.95s/it]Gap-aware loop (resume):  38%|███▊      | 189/498 [4:53:56<8:05:34, 94.29s/it]Gap-aware loop (resume):  38%|███▊      | 190/498 [4:55:39<8:17:07, 96.84s/it]Gap-aware loop (resume):  38%|███▊      | 191/498 [4:57:04<7:58:04, 93.44s/it]Gap-aware loop (resume):  39%|███▊      | 192/498 [4:58:47<8:11:44, 96.42s/it]
+[id=131] base_ppl=1865.4358 final_ppl=119.2533 delta_ppl=-1746.1825  base_loss=7.5312 final_loss=4.7812 delta_loss=-2.7500  improved=Y
+[id=132] base_ppl=9.8850 final_ppl=4.8459 delta_ppl=-5.0391  base_loss=2.2910 final_loss=1.5781 delta_loss=-0.7129  improved=Y
+[id=133] base_ppl=15.0434 final_ppl=7.7437 delta_ppl=-7.2997  base_loss=2.7109 final_loss=2.0469 delta_loss=-0.6641  improved=Y
+[id=134] base_ppl=9.5249 final_ppl=4.4252 delta_ppl=-5.0997  base_loss=2.2539 final_loss=1.4873 delta_loss=-0.7666  improved=Y
+[id=135] base_ppl=5.0389 final_ppl=4.8506 delta_ppl=-0.1883  base_loss=1.6172 final_loss=1.5791 delta_loss=-0.0381  improved=Y
+[id=136] base_ppl=14.0768 final_ppl=6.7081 delta_ppl=-7.3687  base_loss=2.6445 final_loss=1.9033 delta_loss=-0.7412  improved=Y
+[id=137] base_ppl=3351.5812 final_ppl=5.3221 delta_ppl=-3346.2590  base_loss=8.1172 final_loss=1.6719 delta_loss=-6.4453  improved=Y
+[id=138] base_ppl=39.2488 final_ppl=12.2780 delta_ppl=-26.9708  base_loss=3.6699 final_loss=2.5078 delta_loss=-1.1621  improved=Y
+[id=139] base_ppl=2.5623 final_ppl=1.4564 delta_ppl=-1.1059  base_loss=0.9409 final_loss=0.3760 delta_loss=-0.5649  improved=Y
+[id=140] base_ppl=15.4906 final_ppl=14.8101 delta_ppl=-0.6805  base_loss=2.7402 final_loss=2.6953 delta_loss=-0.0449  improved=Y
+[id=141] base_ppl=94.7064 final_ppl=55.6750 delta_ppl=-39.0314  base_loss=4.5508 final_loss=4.0195 delta_loss=-0.5312  improved=Y
+[id=142] base_ppl=16.2658 final_ppl=15.1318 delta_ppl=-1.1340  base_loss=2.7891 final_loss=2.7168 delta_loss=-0.0723  improved=Y
+[id=143] base_ppl=15.7039 final_ppl=12.2780 delta_ppl=-3.4258  base_loss=2.7539 final_loss=2.5078 delta_loss=-0.2461  improved=Y
+[id=144] base_ppl=23.5283 final_ppl=11.8539 delta_ppl=-11.6744  base_loss=3.1582 final_loss=2.4727 delta_loss=-0.6855  improved=Y
+[id=145] base_ppl=6.7673 final_ppl=6.0073 delta_ppl=-0.7601  base_loss=1.9121 final_loss=1.7930 delta_loss=-0.1191  improved=Y
+[id=146] base_ppl=13152.6035 final_ppl=8103.0839 delta_ppl=-5049.5195  base_loss=9.4844 final_loss=9.0000 delta_loss=-0.4844  improved=Y
+[id=147] base_ppl=4.0134 final_ppl=1.3100 delta_ppl=-2.7034  base_loss=1.3896 final_loss=0.2700 delta_loss=-1.1196  improved=Y
+[id=148] base_ppl=7.3030 final_ppl=6.4511 delta_ppl=-0.8518  base_loss=1.9883 final_loss=1.8643 delta_loss=-0.1240  improved=Y
+[id=149] base_ppl=6511.0109 final_ppl=1924.6511 delta_ppl=-4586.3597  base_loss=8.7812 final_loss=7.5625 delta_loss=-1.2188  improved=Y
+[id=150] base_ppl=1.6003 final_ppl=1.4732 delta_ppl=-0.1271  base_loss=0.4702 final_loss=0.3875 delta_loss=-0.0828  improved=Y
+[id=151] base_ppl=39.0195 final_ppl=13.3017 delta_ppl=-25.7179  base_loss=3.6641 final_loss=2.5879 delta_loss=-1.0762  improved=Y
+[id=152] base_ppl=3.1967 final_ppl=3.3208 delta_ppl=+0.1241  base_loss=1.1621 final_loss=1.2002 delta_loss=+0.0381  improved=N
+[id=153] base_ppl=3.4362 final_ppl=3.3665 delta_ppl=-0.0698  base_loss=1.2344 final_loss=1.2139 delta_loss=-0.0205  improved=Y
+[id=154] base_ppl=22.3197 final_ppl=8.1153 delta_ppl=-14.2044  base_loss=3.1055 final_loss=2.0938 delta_loss=-1.0117  improved=Y
+[id=155] base_ppl=1954.9600 final_ppl=82.6044 delta_ppl=-1872.3556  base_loss=7.5781 final_loss=4.4141 delta_loss=-3.1641  improved=Y
+[id=156] base_ppl=5.5341 final_ppl=2.6657 delta_ppl=-2.8684  base_loss=1.7109 final_loss=0.9805 delta_loss=-0.7305  improved=Y
+[id=157] base_ppl=10.5637 final_ppl=11.0275 delta_ppl=+0.4638  base_loss=2.3574 final_loss=2.4004 delta_loss=+0.0430  improved=N
+[id=158] base_ppl=26.0943 final_ppl=5.1786 delta_ppl=-20.9158  base_loss=3.2617 final_loss=1.6445 delta_loss=-1.6172  improved=Y
+[id=159] base_ppl=126.9445 final_ppl=5.2962 delta_ppl=-121.6483  base_loss=4.8438 final_loss=1.6670 delta_loss=-3.1768  improved=Y
+[id=160] base_ppl=16.5542 final_ppl=15.0140 delta_ppl=-1.5402  base_loss=2.8066 final_loss=2.7090 delta_loss=-0.0977  improved=Y
+[id=161] base_ppl=8.9478 final_ppl=2.0539 delta_ppl=-6.8939  base_loss=2.1914 final_loss=0.7197 delta_loss=-1.4717  improved=Y
+[id=162] base_ppl=1.5732 final_ppl=1.0324 delta_ppl=-0.5408  base_loss=0.4531 final_loss=0.0319 delta_loss=-0.4213  improved=Y
+[id=163] base_ppl=4.0886 final_ppl=2.8795 delta_ppl=-1.2091  base_loss=1.4082 final_loss=1.0576 delta_loss=-0.3506  improved=Y
+[id=164] base_ppl=6.0959 final_ppl=3.5315 delta_ppl=-2.5644  base_loss=1.8076 final_loss=1.2617 delta_loss=-0.5459  improved=Y
+[id=165] base_ppl=66.1157 final_ppl=67.4197 delta_ppl=+1.3040  base_loss=4.1914 final_loss=4.2109 delta_loss=+0.0195  improved=N
+[id=166] base_ppl=4.7014 final_ppl=4.2848 delta_ppl=-0.4165  base_loss=1.5479 final_loss=1.4551 delta_loss=-0.0928  improved=Y
+[id=167] base_ppl=7.3818 final_ppl=5.5396 delta_ppl=-1.8423  base_loss=1.9990 final_loss=1.7119 delta_loss=-0.2871  improved=Y
+[id=168] base_ppl=7.3674 final_ppl=17.3487 delta_ppl=+9.9812  base_loss=1.9971 final_loss=2.8535 delta_loss=+0.8564  improved=N
+[id=169] base_ppl=7.0783 final_ppl=1.0023 delta_ppl=-6.0759  base_loss=1.9570 final_loss=0.0023 delta_loss=-1.9547  improved=Y
+[id=170] base_ppl=5.9838 final_ppl=5.5885 delta_ppl=-0.3954  base_loss=1.7891 final_loss=1.7207 delta_loss=-0.0684  improved=Y
+[id=171] base_ppl=21.1732 final_ppl=16.9468 delta_ppl=-4.2264  base_loss=3.0527 final_loss=2.8301 delta_loss=-0.2227  improved=Y
+[id=172] base_ppl=945.3569 final_ppl=945.3569 delta_ppl=+0.0000  base_loss=6.8516 final_loss=6.8516 delta_loss=+0.0000  improved=N
+[id=173] base_ppl=1452.8029 final_ppl=16.9799 delta_ppl=-1435.8230  base_loss=7.2812 final_loss=2.8320 delta_loss=-4.4492  improved=Y
+[id=174] base_ppl=3.6543 final_ppl=3.9090 delta_ppl=+0.2547  base_loss=1.2959 final_loss=1.3633 delta_loss=+0.0674  improved=N
+[id=175] base_ppl=3.4530 final_ppl=2.7396 delta_ppl=-0.7134  base_loss=1.2393 final_loss=1.0078 delta_loss=-0.2314  improved=Y
+[id=176] base_ppl=8.2754 final_ppl=1.8601 delta_ppl=-6.4153  base_loss=2.1133 final_loss=0.6206 delta_loss=-1.4927  improved=Y
+[id=177] base_ppl=5.8968 final_ppl=6.0426 delta_ppl=+0.1457  base_loss=1.7744 final_loss=1.7988 delta_loss=+0.0244  improved=N
+[id=178] base_ppl=8.6894 final_ppl=3.5766 delta_ppl=-5.1128  base_loss=2.1621 final_loss=1.2744 delta_loss=-0.8877  improved=Y
+[id=179] base_ppl=4.0727 final_ppl=3.6937 delta_ppl=-0.3789  base_loss=1.4043 final_loss=1.3066 delta_loss=-0.0977  improved=Y
+[id=180] base_ppl=10.1789 final_ppl=8.6556 delta_ppl=-1.5233  base_loss=2.3203 final_loss=2.1582 delta_loss=-0.1621  improved=Y
+[id=181] base_ppl=10.7510 final_ppl=2.5837 delta_ppl=-8.1673  base_loss=2.3750 final_loss=0.9492 delta_loss=-1.4258  improved=Y
+[id=182] base_ppl=20.0855 final_ppl=14.4671 delta_ppl=-5.6185  base_loss=3.0000 final_loss=2.6719 delta_loss=-0.3281  improved=Y
+[id=183] base_ppl=302.1542 final_ppl=154.9293 delta_ppl=-147.2249  base_loss=5.7109 final_loss=5.0430 delta_loss=-0.6680  improved=Y
+[id=184] base_ppl=7.7892 final_ppl=7.6984 delta_ppl=-0.0907  base_loss=2.0527 final_loss=2.0410 delta_loss=-0.0117  improved=Y
+[id=185] base_ppl=114.2377 final_ppl=114.2377 delta_ppl=+0.0000  base_loss=4.7383 final_loss=4.7383 delta_loss=+0.0000  improved=N
+[id=186] base_ppl=131.4868 final_ppl=22.4508 delta_ppl=-109.0359  base_loss=4.8789 final_loss=3.1113 delta_loss=-1.7676  improved=Y
+[id=187] base_ppl=615.1554 final_ppl=24.4655 delta_ppl=-590.6899  base_loss=6.4219 final_loss=3.1973 delta_loss=-3.2246  improved=Y
+[id=188] base_ppl=33065.6415 final_ppl=2258.9520 delta_ppl=-30806.6895  base_loss=10.4062 final_loss=7.7227 delta_loss=-2.6836  improved=Y
+[id=189] base_ppl=20.5217 final_ppl=2.8404 delta_ppl=-17.6813  base_loss=3.0215 final_loss=1.0439 delta_loss=-1.9775  improved=Y
+[id=190] base_ppl=2303.5058 final_ppl=877.7341 delta_ppl=-1425.7717  base_loss=7.7422 final_loss=6.7773 delta_loss=-0.9648  improved=Y
+[id=191] base_ppl=6.7938 final_ppl=5.0784 delta_ppl=-1.7154  base_loss=1.9160 final_loss=1.6250 delta_loss=-0.2910  improved=Y
+[id=192] base_ppl=11.3998 final_ppl=9.5621 delta_ppl=-1.8376  base_loss=2.4336 final_loss=2.2578 delta_loss=-0.1758  improved=Y
+[id=193] base_ppl=14.5805 final_ppl=9.5996 delta_ppl=-4.9810  base_loss=2.6797 final_loss=2.2617 delta_loss=-0.4180  improved=Y
+[id=194] base_ppl=8.3077 final_ppl=8.2431 delta_ppl=-0.0647  base_loss=2.1172 final_loss=2.1094 delta_loss=-0.0078  improved=YGap-aware loop (resume):  39%|███▉      | 193/498 [5:00:19<8:02:27, 94.91s/it]Gap-aware loop (resume):  39%|███▉      | 194/498 [5:01:57<8:06:02, 95.93s/it]Gap-aware loop (resume):  39%|███▉      | 195/498 [5:03:52<8:33:33, 101.70s/it]Gap-aware loop (resume):  39%|███▉      | 196/498 [5:05:45<8:49:06, 105.12s/it]Gap-aware loop (resume):  40%|███▉      | 197/498 [5:06:51<7:48:19, 93.35s/it] Gap-aware loop (resume):  40%|███▉      | 198/498 [5:07:37<6:34:43, 78.95s/it]Gap-aware loop (resume):  40%|███▉      | 199/498 [5:09:06<6:48:53, 82.05s/it]Gap-aware loop (resume):  40%|████      | 200/498 [5:10:40<7:05:00, 85.57s/it]Gap-aware loop (resume):  40%|████      | 201/498 [5:11:53<6:45:11, 81.86s/it]Gap-aware loop (resume):  41%|████      | 202/498 [5:13:42<7:24:19, 90.06s/it]Gap-aware loop (resume):  41%|████      | 203/498 [5:15:27<7:44:32, 94.48s/it]Gap-aware loop (resume):  41%|████      | 204/498 [5:16:12<6:29:52, 79.57s/it]Gap-aware loop (resume):  41%|████      | 205/498 [5:17:27<6:22:49, 78.39s/it]Gap-aware loop (resume):  41%|████▏     | 206/498 [5:19:03<6:46:13, 83.47s/it]Gap-aware loop (resume):  42%|████▏     | 207/498 [5:20:48<7:16:26, 89.99s/it]Gap-aware loop (resume):  42%|████▏     | 208/498 [5:22:06<6:58:10, 86.52s/it]Gap-aware loop (resume):  42%|████▏     | 209/498 [5:23:13<6:27:52, 80.53s/it]Gap-aware loop (resume):  42%|████▏     | 210/498 [5:24:56<6:59:16, 87.35s/it]Gap-aware loop (resume):  42%|████▏     | 211/498 [5:26:25<6:59:58, 87.80s/it]Gap-aware loop (resume):  43%|████▎     | 212/498 [5:28:04<7:14:36, 91.18s/it]Gap-aware loop (resume):  43%|████▎     | 213/498 [5:29:34<7:11:04, 90.75s/it]Gap-aware loop (resume):  43%|████▎     | 214/498 [5:30:56<6:57:39, 88.24s/it]Gap-aware loop (resume):  43%|████▎     | 215/498 [5:32:28<7:01:17, 89.32s/it]Gap-aware loop (resume):  43%|████▎     | 216/498 [5:33:51<6:50:29, 87.34s/it]Gap-aware loop (resume):  44%|████▎     | 217/498 [5:35:14<6:43:25, 86.14s/it]Gap-aware loop (resume):  44%|████▍     | 218/498 [5:35:56<5:39:57, 72.85s/it]Gap-aware loop (resume):  44%|████▍     | 219/498 [5:37:25<6:01:28, 77.74s/it]Gap-aware loop (resume):  44%|████▍     | 220/498 [5:38:55<6:17:06, 81.39s/it]Gap-aware loop (resume):  44%|████▍     | 221/498 [5:40:27<6:31:10, 84.73s/it]Gap-aware loop (resume):  45%|████▍     | 222/498 [5:40:46<4:58:14, 64.83s/it]Gap-aware loop (resume):  45%|████▍     | 223/498 [5:42:02<5:13:14, 68.34s/it]Gap-aware loop (resume):  45%|████▍     | 224/498 [5:42:53<4:48:12, 63.11s/it]Gap-aware loop (resume):  45%|████▌     | 225/498 [5:44:35<5:40:27, 74.82s/it]Gap-aware loop (resume):  45%|████▌     | 226/498 [5:46:09<6:04:07, 80.32s/it]Gap-aware loop (resume):  46%|████▌     | 227/498 [5:47:54<6:36:45, 87.84s/it]Gap-aware loop (resume):  46%|████▌     | 228/498 [5:48:41<5:39:56, 75.54s/it]Gap-aware loop (resume):  46%|████▌     | 229/498 [5:50:22<6:12:34, 83.10s/it]Gap-aware loop (resume):  46%|████▌     | 230/498 [5:51:51<6:19:19, 84.92s/it]Gap-aware loop (resume):  46%|████▋     | 231/498 [5:53:26<6:31:12, 87.91s/it]Gap-aware loop (resume):  47%|████▋     | 232/498 [5:55:00<6:37:59, 89.77s/it]Gap-aware loop (resume):  47%|████▋     | 233/498 [5:56:47<6:59:27, 94.97s/it]Gap-aware loop (resume):  47%|████▋     | 234/498 [5:58:47<7:31:47, 102.68s/it]Gap-aware loop (resume):  47%|████▋     | 235/498 [6:00:47<7:52:31, 107.80s/it]Gap-aware loop (resume):  47%|████▋     | 236/498 [6:01:38<6:36:33, 90.82s/it] Gap-aware loop (resume):  48%|████▊     | 237/498 [6:03:13<6:39:48, 91.91s/it]Gap-aware loop (resume):  48%|████▊     | 238/498 [6:04:42<6:34:45, 91.10s/it]Gap-aware loop (resume):  48%|████▊     | 239/498 [6:06:08<6:26:15, 89.48s/it]Gap-aware loop (resume):  48%|████▊     | 240/498 [6:08:02<6:56:48, 96.93s/it]Gap-aware loop (resume):  48%|████▊     | 241/498 [6:09:19<6:28:54, 90.80s/it]Gap-aware loop (resume):  49%|████▊     | 242/498 [6:10:45<6:22:23, 89.62s/it]Gap-aware loop (resume):  49%|████▉     | 243/498 [6:12:18<6:24:58, 90.58s/it]Gap-aware loop (resume):  49%|████▉     | 244/498 [6:13:53<6:28:26, 91.76s/it]Gap-aware loop (resume):  49%|████▉     | 245/498 [6:15:15<6:15:03, 88.95s/it]Gap-aware loop (resume):  49%|████▉     | 246/498 [6:16:55<6:27:10, 92.19s/it]Gap-aware loop (resume):  50%|████▉     | 247/498 [6:18:36<6:36:45, 94.84s/it]Gap-aware loop (resume):  50%|████▉     | 248/498 [6:19:54<6:14:11, 89.81s/it]Gap-aware loop (resume):  50%|█████     | 249/498 [6:20:37<5:14:56, 75.89s/it]Gap-aware loop (resume):  50%|█████     | 250/498 [6:22:17<5:43:32, 83.12s/it]Gap-aware loop (resume):  50%|█████     | 251/498 [6:23:51<5:55:30, 86.36s/it]Gap-aware loop (resume):  51%|█████     | 252/498 [6:25:20<5:56:52, 87.04s/it]Gap-aware loop (resume):  51%|█████     | 253/498 [6:26:42<5:48:49, 85.43s/it]Gap-aware loop (resume):  51%|█████     | 254/498 [6:28:15<5:57:19, 87.87s/it]Gap-aware loop (resume):  51%|█████     | 255/498 [6:29:46<5:59:48, 88.84s/it]Gap-aware loop (resume):  51%|█████▏    | 256/498 [6:31:24<6:09:35, 91.63s/it]
+[id=195] base_ppl=10.9845 final_ppl=10.3999 delta_ppl=-0.5846  base_loss=2.3965 final_loss=2.3418 delta_loss=-0.0547  improved=Y
+[id=196] base_ppl=57.8928 final_ppl=13.5376 delta_ppl=-44.3553  base_loss=4.0586 final_loss=2.6055 delta_loss=-1.4531  improved=Y
+[id=197] base_ppl=164.9214 final_ppl=28.2147 delta_ppl=-136.7066  base_loss=5.1055 final_loss=3.3398 delta_loss=-1.7656  improved=Y
+[id=198] base_ppl=2.7964 final_ppl=3.0206 delta_ppl=+0.2243  base_loss=1.0283 final_loss=1.1055 delta_loss=+0.0771  improved=N
+[id=199] base_ppl=330.5577 final_ppl=330.5577 delta_ppl=+0.0000  base_loss=5.8008 final_loss=5.8008 delta_loss=+0.0000  improved=N
+[id=200] base_ppl=38.7916 final_ppl=34.5019 delta_ppl=-4.2896  base_loss=3.6582 final_loss=3.5410 delta_loss=-0.1172  improved=Y
+[id=201] base_ppl=1.7102 final_ppl=1.4801 delta_ppl=-0.2301  base_loss=0.5366 final_loss=0.3921 delta_loss=-0.1445  improved=Y
+[id=202] base_ppl=1386.2742 final_ppl=119.7201 delta_ppl=-1266.5541  base_loss=7.2344 final_loss=4.7852 delta_loss=-2.4492  improved=Y
+[id=203] base_ppl=265.6106 final_ppl=56.3313 delta_ppl=-209.2793  base_loss=5.5820 final_loss=4.0312 delta_loss=-1.5508  improved=Y
+[id=204] base_ppl=25155.0135 final_ppl=6876.9980 delta_ppl=-18278.0155  base_loss=10.1328 final_loss=8.8359 delta_loss=-1.2969  improved=Y
+[id=205] base_ppl=19.8128 final_ppl=19.8128 delta_ppl=+0.0000  base_loss=2.9863 final_loss=2.9863 delta_loss=+0.0000  improved=N
+[id=206] base_ppl=395.6258 final_ppl=97.3317 delta_ppl=-298.2940  base_loss=5.9805 final_loss=4.5781 delta_loss=-1.4023  improved=Y
+[id=207] base_ppl=8.8435 final_ppl=5.9489 delta_ppl=-2.8947  base_loss=2.1797 final_loss=1.7832 delta_loss=-0.3965  improved=Y
+[id=208] base_ppl=36.0872 final_ppl=33.4404 delta_ppl=-2.6467  base_loss=3.5859 final_loss=3.5098 delta_loss=-0.0762  improved=Y
+[id=209] base_ppl=3.6471 final_ppl=1.9589 delta_ppl=-1.6883  base_loss=1.2939 final_loss=0.6724 delta_loss=-0.6216  improved=Y
+[id=210] base_ppl=5.5776 final_ppl=5.5776 delta_ppl=+0.0000  base_loss=1.7188 final_loss=1.7188 delta_loss=+0.0000  improved=N
+[id=211] base_ppl=334.4542 final_ppl=34.9769 delta_ppl=-299.4773  base_loss=5.8125 final_loss=3.5547 delta_loss=-2.2578  improved=Y
+[id=212] base_ppl=10.3796 final_ppl=9.1421 delta_ppl=-1.2375  base_loss=2.3398 final_loss=2.2129 delta_loss=-0.1270  improved=Y
+[id=213] base_ppl=54.2792 final_ppl=14.8391 delta_ppl=-39.4401  base_loss=3.9941 final_loss=2.6973 delta_loss=-1.2969  improved=Y
+[id=214] base_ppl=5.1483 final_ppl=2.4450 delta_ppl=-2.7033  base_loss=1.6387 final_loss=0.8940 delta_loss=-0.7446  improved=Y
+[id=215] base_ppl=10.1392 final_ppl=8.4386 delta_ppl=-1.7006  base_loss=2.3164 final_loss=2.1328 delta_loss=-0.1836  improved=Y
+[id=216] base_ppl=4.0056 final_ppl=3.7191 delta_ppl=-0.2865  base_loss=1.3877 final_loss=1.3135 delta_loss=-0.0742  improved=Y
+[id=217] base_ppl=7.1199 final_ppl=6.9549 delta_ppl=-0.1649  base_loss=1.9629 final_loss=1.9395 delta_loss=-0.0234  improved=Y
+[id=218] base_ppl=5.6268 final_ppl=5.2499 delta_ppl=-0.3769  base_loss=1.7275 final_loss=1.6582 delta_loss=-0.0693  improved=Y
+[id=219] base_ppl=13.1211 final_ppl=3.5349 delta_ppl=-9.5861  base_loss=2.5742 final_loss=1.2627 delta_loss=-1.3115  improved=Y
+[id=220] base_ppl=4.1570 final_ppl=1.2471 delta_ppl=-2.9099  base_loss=1.4248 final_loss=0.2208 delta_loss=-1.2040  improved=Y
+[id=221] base_ppl=18.2881 final_ppl=7.9273 delta_ppl=-10.3608  base_loss=2.9062 final_loss=2.0703 delta_loss=-0.8359  improved=Y
+[id=222] base_ppl=1.1193 final_ppl=1.1794 delta_ppl=+0.0601  base_loss=0.1127 final_loss=0.1650 delta_loss=+0.0523  improved=N
+[id=223] base_ppl=8.9478 final_ppl=8.9478 delta_ppl=+0.0000  base_loss=2.1914 final_loss=2.1914 delta_loss=+0.0000  improved=N
+[id=224] base_ppl=3.9939 final_ppl=3.8184 delta_ppl=-0.1754  base_loss=1.3848 final_loss=1.3398 delta_loss=-0.0449  improved=Y
+[id=225] base_ppl=22.2761 final_ppl=22.2761 delta_ppl=+0.0000  base_loss=3.1035 final_loss=3.1035 delta_loss=+0.0000  improved=N
+[id=226] base_ppl=38.7159 final_ppl=7.7740 delta_ppl=-30.9419  base_loss=3.6562 final_loss=2.0508 delta_loss=-1.6055  improved=Y
+[id=227] base_ppl=14.3825 final_ppl=7.1338 delta_ppl=-7.2488  base_loss=2.6660 final_loss=1.9648 delta_loss=-0.7012  improved=Y
+[id=228] base_ppl=65.3454 final_ppl=1.0415 delta_ppl=-64.3039  base_loss=4.1797 final_loss=0.0407 delta_loss=-4.1390  improved=Y
+[id=229] base_ppl=473.5021 final_ppl=66.8951 delta_ppl=-406.6070  base_loss=6.1602 final_loss=4.2031 delta_loss=-1.9570  improved=Y
+[id=230] base_ppl=68.4814 final_ppl=11.5793 delta_ppl=-56.9021  base_loss=4.2266 final_loss=2.4492 delta_loss=-1.7773  improved=Y
+[id=231] base_ppl=1.3148 final_ppl=1.1760 delta_ppl=-0.1388  base_loss=0.2737 final_loss=0.1621 delta_loss=-0.1116  improved=Y
+[id=232] base_ppl=32.2222 final_ppl=17.7601 delta_ppl=-14.4621  base_loss=3.4727 final_loss=2.8770 delta_loss=-0.5957  improved=Y
+[id=233] base_ppl=1.6003 final_ppl=1.0114 delta_ppl=-0.5889  base_loss=0.4702 final_loss=0.0113 delta_loss=-0.4589  improved=Y
+[id=234] base_ppl=56.3313 final_ppl=51.8948 delta_ppl=-4.4365  base_loss=4.0312 final_loss=3.9492 delta_loss=-0.0820  improved=Y
+[id=235] base_ppl=2.6566 final_ppl=2.5536 delta_ppl=-0.1030  base_loss=0.9771 final_loss=0.9375 delta_loss=-0.0396  improved=Y
+[id=236] base_ppl=9.0180 final_ppl=7.0990 delta_ppl=-1.9189  base_loss=2.1992 final_loss=1.9600 delta_loss=-0.2393  improved=Y
+[id=237] base_ppl=1162.8088 final_ppl=1162.8088 delta_ppl=+0.0000  base_loss=7.0586 final_loss=7.0586 delta_loss=+0.0000  improved=N
+[id=238] base_ppl=11.4668 final_ppl=6.2101 delta_ppl=-5.2567  base_loss=2.4395 final_loss=1.8262 delta_loss=-0.6133  improved=Y
+[id=239] base_ppl=8.6387 final_ppl=1.5898 delta_ppl=-7.0489  base_loss=2.1562 final_loss=0.4636 delta_loss=-1.6926  improved=Y
+[id=240] base_ppl=13.1211 final_ppl=12.7921 delta_ppl=-0.3290  base_loss=2.5742 final_loss=2.5488 delta_loss=-0.0254  improved=Y
+[id=241] base_ppl=26.6610 final_ppl=13.7776 delta_ppl=-12.8834  base_loss=3.2832 final_loss=2.6230 delta_loss=-0.6602  improved=Y
+[id=242] base_ppl=1153.7598 final_ppl=23.5283 delta_ppl=-1130.2315  base_loss=7.0508 final_loss=3.1582 delta_loss=-3.8926  improved=Y
+[id=243] base_ppl=10.8565 final_ppl=11.0706 delta_ppl=+0.2141  base_loss=2.3848 final_loss=2.4043 delta_loss=+0.0195  improved=N
+[id=244] base_ppl=11.3332 final_ppl=11.2230 delta_ppl=-0.1101  base_loss=2.4277 final_loss=2.4180 delta_loss=-0.0098  improved=Y
+[id=245] base_ppl=13570.1119 final_ppl=536.5481 delta_ppl=-13033.5638  base_loss=9.5156 final_loss=6.2852 delta_loss=-3.2305  improved=Y
+[id=246] base_ppl=5.4964 final_ppl=5.2192 delta_ppl=-0.2772  base_loss=1.7041 final_loss=1.6523 delta_loss=-0.0518  improved=Y
+[id=247] base_ppl=11.7158 final_ppl=9.5621 delta_ppl=-2.1536  base_loss=2.4609 final_loss=2.2578 delta_loss=-0.2031  improved=Y
+[id=248] base_ppl=11.2450 final_ppl=9.9625 delta_ppl=-1.2825  base_loss=2.4199 final_loss=2.2988 delta_loss=-0.1211  improved=Y
+[id=249] base_ppl=3485.0930 final_ppl=1181.1204 delta_ppl=-2303.9726  base_loss=8.1562 final_loss=7.0742 delta_loss=-1.0820  improved=Y
+[id=250] base_ppl=23.1183 final_ppl=14.2706 delta_ppl=-8.8477  base_loss=3.1406 final_loss=2.6582 delta_loss=-0.4824  improved=Y
+[id=251] base_ppl=7.6684 final_ppl=7.6834 delta_ppl=+0.0150  base_loss=2.0371 final_loss=2.0391 delta_loss=+0.0020  improved=N
+[id=252] base_ppl=175.5579 final_ppl=1.8601 delta_ppl=-173.6978  base_loss=5.1680 final_loss=0.6206 delta_loss=-4.5474  improved=Y
+[id=253] base_ppl=6.2894 final_ppl=20.0072 delta_ppl=+13.7178  base_loss=1.8389 final_loss=2.9961 delta_loss=+1.1572  improved=N
+[id=254] base_ppl=12.3261 final_ppl=2.4510 delta_ppl=-9.8751  base_loss=2.5117 final_loss=0.8965 delta_loss=-1.6152  improved=Y
+[id=255] base_ppl=3.7776 final_ppl=3.2312 delta_ppl=-0.5465  base_loss=1.3291 final_loss=1.1729 delta_loss=-0.1562  improved=Y
+[id=256] base_ppl=13.6437 final_ppl=12.7174 delta_ppl=-0.9264  base_loss=2.6133 final_loss=2.5430 delta_loss=-0.0703  improved=Y
+[id=257] base_ppl=13.5112 final_ppl=10.8353 delta_ppl=-2.6758  base_loss=2.6035 final_loss=2.3828 delta_loss=-0.2207  improved=Y
+[id=258] base_ppl=4.8223 final_ppl=4.6194 delta_ppl=-0.2028  base_loss=1.5732 final_loss=1.5303 delta_loss=-0.0430  improved=YGap-aware loop (resume):  52%|█████▏    | 257/498 [6:32:51<6:01:37, 90.03s/it]Gap-aware loop (resume):  52%|█████▏    | 258/498 [6:34:12<5:49:29, 87.37s/it]Gap-aware loop (resume):  52%|█████▏    | 259/498 [6:35:39<5:47:56, 87.35s/it]Gap-aware loop (resume):  52%|█████▏    | 260/498 [6:37:08<5:48:41, 87.90s/it]Gap-aware loop (resume):  52%|█████▏    | 261/498 [6:38:37<5:48:01, 88.11s/it]Gap-aware loop (resume):  53%|█████▎    | 262/498 [6:40:08<5:49:41, 88.90s/it]Gap-aware loop (resume):  53%|█████▎    | 263/498 [6:41:19<5:28:00, 83.75s/it]Gap-aware loop (resume):  53%|█████▎    | 264/498 [6:43:02<5:48:18, 89.31s/it]Gap-aware loop (resume):  53%|█████▎    | 265/498 [6:44:30<5:45:24, 88.95s/it]Gap-aware loop (resume):  53%|█████▎    | 266/498 [6:45:54<5:37:49, 87.37s/it]Gap-aware loop (resume):  54%|█████▎    | 267/498 [6:46:41<4:50:19, 75.41s/it]Gap-aware loop (resume):  54%|█████▍    | 268/498 [6:48:06<5:00:33, 78.40s/it]Gap-aware loop (resume):  54%|█████▍    | 269/498 [6:49:49<5:26:35, 85.57s/it]Gap-aware loop (resume):  54%|█████▍    | 270/498 [6:51:20<5:31:47, 87.31s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 500 - {'error': {'message': "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"}}
+Gap-aware loop (resume):  54%|█████▍    | 271/498 [6:53:11<5:56:38, 94.27s/it]Gap-aware loop (resume):  55%|█████▍    | 272/498 [6:54:40<5:50:03, 92.93s/it]Gap-aware loop (resume):  55%|█████▍    | 273/498 [6:56:38<6:16:27, 100.39s/it]Gap-aware loop (resume):  55%|█████▌    | 274/498 [6:58:18<6:13:34, 100.06s/it]Gap-aware loop (resume):  55%|█████▌    | 275/498 [6:59:55<6:08:38, 99.19s/it] Gap-aware loop (resume):  55%|█████▌    | 276/498 [7:01:53<6:27:46, 104.80s/it]Gap-aware loop (resume):  56%|█████▌    | 277/498 [7:03:35<6:23:06, 104.01s/it]Gap-aware loop (resume):  56%|█████▌    | 278/498 [7:04:52<5:52:01, 96.01s/it] Gap-aware loop (resume):  56%|█████▌    | 279/498 [7:06:26<5:48:30, 95.48s/it]Gap-aware loop (resume):  56%|█████▌    | 280/498 [7:08:25<6:11:53, 102.36s/it]Gap-aware loop (resume):  56%|█████▋    | 281/498 [7:10:12<6:15:49, 103.92s/it]Gap-aware loop (resume):  57%|█████▋    | 282/498 [7:11:31<5:47:15, 96.46s/it] Gap-aware loop (resume):  57%|█████▋    | 283/498 [7:12:58<5:34:45, 93.42s/it]Gap-aware loop (resume):  57%|█████▋    | 284/498 [7:13:44<4:42:50, 79.30s/it]Gap-aware loop (resume):  57%|█████▋    | 285/498 [7:15:28<5:07:53, 86.73s/it]Gap-aware loop (resume):  57%|█████▋    | 286/498 [7:16:44<4:54:47, 83.43s/it]Gap-aware loop (resume):  58%|█████▊    | 287/498 [7:18:20<5:06:52, 87.26s/it]Gap-aware loop (resume):  58%|█████▊    | 288/498 [7:19:44<5:01:46, 86.22s/it]Gap-aware loop (resume):  58%|█████▊    | 289/498 [7:21:16<5:06:39, 88.03s/it]Gap-aware loop (resume):  58%|█████▊    | 290/498 [7:22:37<4:58:15, 86.04s/it]Gap-aware loop (resume):  58%|█████▊    | 291/498 [7:24:19<5:13:17, 90.81s/it]Gap-aware loop (resume):  59%|█████▊    | 292/498 [7:25:44<5:04:56, 88.82s/it]Gap-aware loop (resume):  59%|█████▉    | 293/498 [7:27:12<5:02:45, 88.61s/it]Gap-aware loop (resume):  59%|█████▉    | 294/498 [7:29:08<5:29:13, 96.83s/it]Gap-aware loop (resume):  59%|█████▉    | 295/498 [7:30:23<5:05:54, 90.42s/it]Gap-aware loop (resume):  59%|█████▉    | 296/498 [7:32:18<5:29:21, 97.83s/it]Gap-aware loop (resume):  60%|█████▉    | 297/498 [7:33:47<5:18:54, 95.20s/it]Gap-aware loop (resume):  60%|█████▉    | 298/498 [7:35:27<5:21:31, 96.46s/it]Gap-aware loop (resume):  60%|██████    | 299/498 [7:36:54<5:10:50, 93.72s/it]Gap-aware loop (resume):  60%|██████    | 300/498 [7:38:23<5:04:54, 92.40s/it]Gap-aware loop (resume):  60%|██████    | 301/498 [7:39:54<5:01:30, 91.83s/it]Gap-aware loop (resume):  61%|██████    | 302/498 [7:41:24<4:58:15, 91.30s/it]Gap-aware loop (resume):  61%|██████    | 303/498 [7:43:28<5:28:14, 101.00s/it]Gap-aware loop (resume):  61%|██████    | 304/498 [7:45:07<5:25:13, 100.59s/it]Gap-aware loop (resume):  61%|██████    | 305/498 [7:46:39<5:15:17, 98.02s/it] Gap-aware loop (resume):  61%|██████▏   | 306/498 [7:48:24<5:20:03, 100.02s/it]Gap-aware loop (resume):  62%|██████▏   | 307/498 [7:49:55<5:09:40, 97.28s/it] Gap-aware loop (resume):  62%|██████▏   | 308/498 [7:51:27<5:03:28, 95.84s/it]Gap-aware loop (resume):  62%|██████▏   | 309/498 [7:52:55<4:53:53, 93.30s/it]Gap-aware loop (resume):  62%|██████▏   | 310/498 [7:54:18<4:42:42, 90.23s/it]Gap-aware loop (resume):  62%|██████▏   | 311/498 [7:56:09<5:00:28, 96.41s/it]Gap-aware loop (resume):  63%|██████▎   | 312/498 [7:57:46<4:59:41, 96.67s/it]Gap-aware loop (resume):  63%|██████▎   | 313/498 [7:59:33<5:07:45, 99.81s/it]Gap-aware loop (resume):  63%|██████▎   | 314/498 [8:01:02<4:55:58, 96.51s/it]Gap-aware loop (resume):  63%|██████▎   | 315/498 [8:02:34<4:50:44, 95.33s/it]Gap-aware loop (resume):  63%|██████▎   | 316/498 [8:04:03<4:43:29, 93.46s/it]Gap-aware loop (resume):  64%|██████▎   | 317/498 [8:05:05<4:13:13, 83.94s/it]Gap-aware loop (resume):  64%|██████▍   | 318/498 [8:06:31<4:13:12, 84.40s/it]Gap-aware loop (resume):  64%|██████▍   | 319/498 [8:07:58<4:14:38, 85.36s/it]Gap-aware loop (resume):  64%|██████▍   | 320/498 [8:09:14<4:04:28, 82.41s/it]
+[id=259] base_ppl=39.7115 final_ppl=45.3519 delta_ppl=+5.6405  base_loss=3.6816 final_loss=3.8145 delta_loss=+0.1328  improved=N
+[id=260] base_ppl=46.4274 final_ppl=18.0046 delta_ppl=-28.4229  base_loss=3.8379 final_loss=2.8906 delta_loss=-0.9473  improved=Y
+[id=261] base_ppl=9.1600 final_ppl=3.3665 delta_ppl=-5.7935  base_loss=2.2148 final_loss=1.2139 delta_loss=-1.0010  improved=Y
+[id=262] base_ppl=13.0444 final_ppl=12.8422 delta_ppl=-0.2022  base_loss=2.5684 final_loss=2.5527 delta_loss=-0.0156  improved=Y
+[id=263] base_ppl=16.4254 final_ppl=7.6984 delta_ppl=-8.7270  base_loss=2.7988 final_loss=2.0410 delta_loss=-0.7578  improved=Y
+[id=264] base_ppl=1.7723 final_ppl=1.6739 delta_ppl=-0.0984  base_loss=0.5723 final_loss=0.5151 delta_loss=-0.0571  improved=Y
+[id=265] base_ppl=10.5843 final_ppl=1.9907 delta_ppl=-8.5937  base_loss=2.3594 final_loss=0.6885 delta_loss=-1.6709  improved=Y
+[id=266] base_ppl=11.3775 final_ppl=10.2387 delta_ppl=-1.1389  base_loss=2.4316 final_loss=2.3262 delta_loss=-0.1055  improved=Y
+[id=267] base_ppl=7.0714 final_ppl=7.2391 delta_ppl=+0.1677  base_loss=1.9561 final_loss=1.9795 delta_loss=+0.0234  improved=N
+[id=268] base_ppl=2.1757 final_ppl=2.1757 delta_ppl=+0.0000  base_loss=0.7773 final_loss=0.7773 delta_loss=+0.0000  improved=N
+[id=269] base_ppl=5.3221 final_ppl=4.8934 delta_ppl=-0.4287  base_loss=1.6719 final_loss=1.5879 delta_loss=-0.0840  improved=Y
+[id=270] base_ppl=11.6701 final_ppl=4.1449 delta_ppl=-7.5252  base_loss=2.4570 final_loss=1.4219 delta_loss=-1.0352  improved=Y
+[id=271] base_ppl=77.2971 final_ppl=35.3892 delta_ppl=-41.9079  base_loss=4.3477 final_loss=3.5664 delta_loss=-0.7812  improved=Y
+[id=272] base_ppl=9.3955 final_ppl=4.4079 delta_ppl=-4.9876  base_loss=2.2402 final_loss=1.4834 delta_loss=-0.7568  improved=Y
+[id=273] base_ppl=9.1421 final_ppl=7.9118 delta_ppl=-1.2303  base_loss=2.2129 final_loss=2.0684 delta_loss=-0.1445  improved=Y
+[id=274] base_ppl=5.3066 final_ppl=4.1896 delta_ppl=-1.1169  base_loss=1.6689 final_loss=1.4326 delta_loss=-0.2363  improved=Y
+[id=275] base_ppl=6.9008 final_ppl=6.9346 delta_ppl=+0.0338  base_loss=1.9316 final_loss=1.9365 delta_loss=+0.0049  improved=N
+[id=276] base_ppl=2.7665 final_ppl=1.8601 delta_ppl=-0.9064  base_loss=1.0176 final_loss=0.6206 delta_loss=-0.3970  improved=Y
+[id=277] base_ppl=1.9051 final_ppl=1.7749 delta_ppl=-0.1302  base_loss=0.6445 final_loss=0.5737 delta_loss=-0.0708  improved=Y
+[id=278] base_ppl=23.1183 final_ppl=14.0220 delta_ppl=-9.0963  base_loss=3.1406 final_loss=2.6406 delta_loss=-0.5000  improved=Y
+[id=279] base_ppl=6.6365 final_ppl=5.9897 delta_ppl=-0.6468  base_loss=1.8926 final_loss=1.7900 delta_loss=-0.1025  improved=Y
+[id=280] base_ppl=2.4012 final_ppl=3.1811 delta_ppl=+0.7799  base_loss=0.8760 final_loss=1.1572 delta_loss=+0.2812  improved=N
+[id=281] base_ppl=156.1444 final_ppl=13.0444 delta_ppl=-143.1000  base_loss=5.0508 final_loss=2.5684 delta_loss=-2.4824  improved=Y
+[id=282] base_ppl=89.3166 final_ppl=6.8739 delta_ppl=-82.4427  base_loss=4.4922 final_loss=1.9277 delta_loss=-2.5645  improved=Y
+[id=283] base_ppl=21516.2233 final_ppl=3738.9590 delta_ppl=-17777.2643  base_loss=9.9766 final_loss=8.2266 delta_loss=-1.7500  improved=Y
+[id=284] base_ppl=170.1565 final_ppl=109.0064 delta_ppl=-61.1502  base_loss=5.1367 final_loss=4.6914 delta_loss=-0.4453  improved=Y
+[id=285] base_ppl=112.9068 final_ppl=112.9068 delta_ppl=+0.0000  base_loss=4.7266 final_loss=4.7266 delta_loss=+0.0000  improved=N
+[id=286] base_ppl=18.7584 final_ppl=13.2498 delta_ppl=-5.5086  base_loss=2.9316 final_loss=2.5840 delta_loss=-0.3477  improved=Y
+[id=287] base_ppl=48.7507 final_ppl=41.3741 delta_ppl=-7.3765  base_loss=3.8867 final_loss=3.7227 delta_loss=-0.1641  improved=Y
+[id=288] base_ppl=13.7776 final_ppl=14.2428 delta_ppl=+0.4651  base_loss=2.6230 final_loss=2.6562 delta_loss=+0.0332  improved=N
+[id=289] base_ppl=233.4867 final_ppl=1.9389 delta_ppl=-231.5478  base_loss=5.4531 final_loss=0.6621 delta_loss=-4.7910  improved=Y
+[id=290] base_ppl=25.7903 final_ppl=17.5532 delta_ppl=-8.2372  base_loss=3.2500 final_loss=2.8652 delta_loss=-0.3848  improved=Y
+[id=291] base_ppl=17.8644 final_ppl=9.3772 delta_ppl=-8.4872  base_loss=2.8828 final_loss=2.2383 delta_loss=-0.6445  improved=Y
+[id=292] base_ppl=15.2207 final_ppl=16.2658 delta_ppl=+1.0451  base_loss=2.7227 final_loss=2.7891 delta_loss=+0.0664  improved=N
+[id=293] base_ppl=7.7588 final_ppl=6.6820 delta_ppl=-1.0768  base_loss=2.0488 final_loss=1.8994 delta_loss=-0.1494  improved=Y
+[id=294] base_ppl=38.7916 final_ppl=12.7671 delta_ppl=-26.0244  base_loss=3.6582 final_loss=2.5469 delta_loss=-1.1113  improved=Y
+[id=295] base_ppl=12.2302 final_ppl=4.0252 delta_ppl=-8.2050  base_loss=2.5039 final_loss=1.3926 delta_loss=-1.1113  improved=Y
+[id=296] base_ppl=3.1471 final_ppl=1.2407 delta_ppl=-1.9064  base_loss=1.1465 final_loss=0.2157 delta_loss=-0.9308  improved=Y
+[id=297] base_ppl=120.1886 final_ppl=50.6927 delta_ppl=-69.4960  base_loss=4.7891 final_loss=3.9258 delta_loss=-0.8633  improved=Y
+[id=298] base_ppl=4.6059 final_ppl=1.6137 delta_ppl=-2.9922  base_loss=1.5273 final_loss=0.4785 delta_loss=-1.0488  improved=Y
+[id=299] base_ppl=14.8101 final_ppl=2.9334 delta_ppl=-11.8767  base_loss=2.6953 final_loss=1.0762 delta_loss=-1.6191  improved=Y
+[id=300] base_ppl=58.5753 final_ppl=81.3237 delta_ppl=+22.7484  base_loss=4.0703 final_loss=4.3984 delta_loss=+0.3281  improved=N
+[id=301] base_ppl=5.4165 final_ppl=2.4957 delta_ppl=-2.9209  base_loss=1.6895 final_loss=0.9146 delta_loss=-0.7749  improved=Y
+[id=302] base_ppl=34.9086 final_ppl=3.8184 delta_ppl=-31.0902  base_loss=3.5527 final_loss=1.3398 delta_loss=-2.2129  improved=Y
+[id=303] base_ppl=2.6295 final_ppl=2.3262 delta_ppl=-0.3033  base_loss=0.9668 final_loss=0.8442 delta_loss=-0.1226  improved=Y
+[id=304] base_ppl=416.2350 final_ppl=16.1392 delta_ppl=-400.0958  base_loss=6.0312 final_loss=2.7812 delta_loss=-3.2500  improved=Y
+[id=305] base_ppl=9.4323 final_ppl=8.9129 delta_ppl=-0.5194  base_loss=2.2441 final_loss=2.1875 delta_loss=-0.0566  improved=Y
+[id=306] base_ppl=17.5875 final_ppl=7.6385 delta_ppl=-9.9490  base_loss=2.8672 final_loss=2.0332 delta_loss=-0.8340  improved=Y
+[id=307] base_ppl=5.9199 final_ppl=2.7530 delta_ppl=-3.1669  base_loss=1.7783 final_loss=1.0127 delta_loss=-0.7656  improved=Y
+[id=308] base_ppl=1.2203 final_ppl=1.0414 delta_ppl=-0.1789  base_loss=0.1991 final_loss=0.0406 delta_loss=-0.1585  improved=Y
+[id=309] base_ppl=90.3694 final_ppl=83.2522 delta_ppl=-7.1172  base_loss=4.5039 final_loss=4.4219 delta_loss=-0.0820  improved=Y
+[id=310] base_ppl=13.0699 final_ppl=12.3261 delta_ppl=-0.7438  base_loss=2.5703 final_loss=2.5117 delta_loss=-0.0586  improved=Y
+[id=311] base_ppl=6876.9980 final_ppl=75.5065 delta_ppl=-6801.4915  base_loss=8.8359 final_loss=4.3242 delta_loss=-4.5117  improved=Y
+[id=312] base_ppl=759.6156 final_ppl=6.4638 delta_ppl=-753.1518  base_loss=6.6328 final_loss=1.8662 delta_loss=-4.7666  improved=Y
+[id=313] base_ppl=134.0801 final_ppl=35.5277 delta_ppl=-98.5524  base_loss=4.8984 final_loss=3.5703 delta_loss=-1.3281  improved=Y
+[id=314] base_ppl=12.7422 final_ppl=6.4954 delta_ppl=-6.2468  base_loss=2.5449 final_loss=1.8711 delta_loss=-0.6738  improved=Y
+[id=315] base_ppl=113.7923 final_ppl=49.8094 delta_ppl=-63.9829  base_loss=4.7344 final_loss=3.9082 delta_loss=-0.8262  improved=Y
+[id=316] base_ppl=10.7091 final_ppl=2.2175 delta_ppl=-8.4916  base_loss=2.3711 final_loss=0.7964 delta_loss=-1.5747  improved=Y
+[id=317] base_ppl=11.2890 final_ppl=5.9431 delta_ppl=-5.3459  base_loss=2.4238 final_loss=1.7822 delta_loss=-0.6416  improved=Y
+[id=318] base_ppl=4.7475 final_ppl=3.7046 delta_ppl=-1.0429  base_loss=1.5576 final_loss=1.3096 delta_loss=-0.2480  improved=Y
+[id=319] base_ppl=30.5670 final_ppl=6.3326 delta_ppl=-24.2345  base_loss=3.4199 final_loss=1.8457 delta_loss=-1.5742  improved=Y
+[id=320] base_ppl=49.8094 final_ppl=20.7231 delta_ppl=-29.0862  base_loss=3.9082 final_loss=3.0312 delta_loss=-0.8770  improved=Y
+[id=321] base_ppl=13.5376 final_ppl=10.8990 delta_ppl=-2.6386  base_loss=2.6055 final_loss=2.3887 delta_loss=-0.2168  improved=Y
+[id=322] base_ppl=11.2011 final_ppl=9.9431 delta_ppl=-1.2581  base_loss=2.4160 final_loss=2.2969 delta_loss=-0.1191  improved=YGap-aware loop (resume):  64%|██████▍   | 321/498 [8:10:36<4:03:21, 82.50s/it]Gap-aware loop (resume):  65%|██████▍   | 322/498 [8:12:14<4:15:21, 87.05s/it]Gap-aware loop (resume):  65%|██████▍   | 323/498 [8:13:37<4:10:37, 85.93s/it]Gap-aware loop (resume):  65%|██████▌   | 324/498 [8:15:11<4:16:11, 88.34s/it]Gap-aware loop (resume):  65%|██████▌   | 325/498 [8:16:41<4:15:32, 88.63s/it]Gap-aware loop (resume):  65%|██████▌   | 326/498 [8:18:03<4:08:34, 86.71s/it]Gap-aware loop (resume):  66%|██████▌   | 327/498 [8:19:44<4:19:41, 91.12s/it]Gap-aware loop (resume):  66%|██████▌   | 328/498 [8:21:11<4:14:19, 89.76s/it]Gap-aware loop (resume):  66%|██████▌   | 329/498 [8:22:43<4:14:58, 90.53s/it]Gap-aware loop (resume):  66%|██████▋   | 330/498 [8:24:14<4:13:39, 90.59s/it]Gap-aware loop (resume):  66%|██████▋   | 331/498 [8:25:35<4:04:10, 87.73s/it]Gap-aware loop (resume):  67%|██████▋   | 332/498 [8:27:16<4:13:41, 91.69s/it]Gap-aware loop (resume):  67%|██████▋   | 333/498 [8:28:39<4:05:05, 89.12s/it]Gap-aware loop (resume):  67%|██████▋   | 334/498 [8:30:05<4:00:47, 88.09s/it]Gap-aware loop (resume):  67%|██████▋   | 335/498 [8:31:13<3:43:20, 82.21s/it]Gap-aware loop (resume):  67%|██████▋   | 336/498 [8:32:45<3:49:41, 85.07s/it]Gap-aware loop (resume):  68%|██████▊   | 337/498 [8:33:43<3:26:32, 76.97s/it]Gap-aware loop (resume):  68%|██████▊   | 338/498 [8:34:50<3:17:28, 74.06s/it]Gap-aware loop (resume):  68%|██████▊   | 339/498 [8:36:31<3:37:18, 82.00s/it]Gap-aware loop (resume):  68%|██████▊   | 340/498 [8:38:06<3:46:18, 85.94s/it]Gap-aware loop (resume):  68%|██████▊   | 341/498 [8:39:29<3:42:30, 85.03s/it]Gap-aware loop (resume):  69%|██████▊   | 342/498 [8:40:52<3:39:21, 84.37s/it]Gap-aware loop (resume):  69%|██████▉   | 343/498 [8:42:12<3:34:54, 83.19s/it]Gap-aware loop (resume):  69%|██████▉   | 344/498 [8:43:48<3:42:58, 86.87s/it]Gap-aware loop (resume):  69%|██████▉   | 345/498 [8:45:05<3:34:24, 84.08s/it]Gap-aware loop (resume):  69%|██████▉   | 346/498 [8:46:13<3:20:17, 79.06s/it]Gap-aware loop (resume):  70%|██████▉   | 347/498 [8:47:33<3:20:11, 79.55s/it]Gap-aware loop (resume):  70%|██████▉   | 348/498 [8:48:46<3:13:46, 77.51s/it]Gap-aware loop (resume):  70%|███████   | 349/498 [8:50:09<3:16:50, 79.26s/it]Gap-aware loop (resume):  70%|███████   | 350/498 [8:51:31<3:17:06, 79.91s/it]Gap-aware loop (resume):  70%|███████   | 351/498 [8:52:51<3:15:39, 79.86s/it]Gap-aware loop (resume):  71%|███████   | 352/498 [8:54:03<3:08:49, 77.60s/it]Gap-aware loop (resume):  71%|███████   | 353/498 [8:55:15<3:03:37, 75.98s/it]Gap-aware loop (resume):  71%|███████   | 354/498 [8:56:41<3:09:46, 79.07s/it]Gap-aware loop (resume):  71%|███████▏  | 355/498 [8:58:21<3:22:53, 85.13s/it]Gap-aware loop (resume):  71%|███████▏  | 356/498 [9:00:11<3:39:40, 92.82s/it]Gap-aware loop (resume):  72%|███████▏  | 357/498 [9:01:48<3:41:02, 94.06s/it]Gap-aware loop (resume):  72%|███████▏  | 358/498 [9:03:21<3:38:42, 93.73s/it]Gap-aware loop (resume):  72%|███████▏  | 359/498 [9:04:51<3:34:09, 92.44s/it]Gap-aware loop (resume):  72%|███████▏  | 360/498 [9:06:08<3:21:56, 87.80s/it]Gap-aware loop (resume):  72%|███████▏  | 361/498 [9:07:35<3:19:53, 87.54s/it]Gap-aware loop (resume):  73%|███████▎  | 362/498 [9:09:08<3:22:40, 89.41s/it]Gap-aware loop (resume):  73%|███████▎  | 363/498 [9:10:19<3:08:29, 83.78s/it]Gap-aware loop (resume):  73%|███████▎  | 364/498 [9:11:42<3:06:12, 83.37s/it]Gap-aware loop (resume):  73%|███████▎  | 365/498 [9:12:55<2:57:54, 80.26s/it]Gap-aware loop (resume):  73%|███████▎  | 366/498 [9:14:20<2:59:55, 81.78s/it]Gap-aware loop (resume):  74%|███████▎  | 367/498 [9:15:33<2:52:56, 79.21s/it]Gap-aware loop (resume):  74%|███████▍  | 368/498 [9:16:44<2:46:30, 76.85s/it]Gap-aware loop (resume):  74%|███████▍  | 369/498 [9:18:05<2:47:36, 77.95s/it]Gap-aware loop (resume):  74%|███████▍  | 370/498 [9:19:30<2:50:43, 80.03s/it]Gap-aware loop (resume):  74%|███████▍  | 371/498 [9:21:02<2:57:01, 83.63s/it]Gap-aware loop (resume):  75%|███████▍  | 372/498 [9:22:29<2:57:42, 84.62s/it]Gap-aware loop (resume):  75%|███████▍  | 373/498 [9:23:19<2:35:05, 74.45s/it]Gap-aware loop (resume):  75%|███████▌  | 374/498 [9:24:58<2:48:28, 81.52s/it]Gap-aware loop (resume):  75%|███████▌  | 375/498 [9:25:38<2:21:50, 69.19s/it]Gap-aware loop (resume):  76%|███████▌  | 376/498 [9:27:19<2:40:18, 78.84s/it]Gap-aware loop (resume):  76%|███████▌  | 377/498 [9:29:04<2:54:34, 86.57s/it]Gap-aware loop (resume):  76%|███████▌  | 378/498 [9:30:40<2:59:04, 89.54s/it]Gap-aware loop (resume):  76%|███████▌  | 379/498 [9:32:09<2:57:07, 89.31s/it]Gap-aware loop (resume):  76%|███████▋  | 380/498 [9:33:30<2:50:33, 86.73s/it]Gap-aware loop (resume):  77%|███████▋  | 381/498 [9:34:54<2:47:45, 86.03s/it]Gap-aware loop (resume):  77%|███████▋  | 382/498 [9:36:22<2:47:21, 86.57s/it]Gap-aware loop (resume):  77%|███████▋  | 383/498 [9:37:52<2:47:48, 87.55s/it]Gap-aware loop (resume):  77%|███████▋  | 384/498 [9:39:52<3:05:08, 97.45s/it]
+[id=323] base_ppl=2172.4129 final_ppl=1639.8233 delta_ppl=-532.5896  base_loss=7.6836 final_loss=7.4023 delta_loss=-0.2812  improved=Y
+[id=324] base_ppl=27.4537 final_ppl=9.4139 delta_ppl=-18.0398  base_loss=3.3125 final_loss=2.2422 delta_loss=-1.0703  improved=Y
+[id=325] base_ppl=7.3891 final_ppl=5.9780 delta_ppl=-1.4111  base_loss=2.0000 final_loss=1.7881 delta_loss=-0.2119  improved=Y
+[id=326] base_ppl=14.8101 final_ppl=13.2240 delta_ppl=-1.5862  base_loss=2.6953 final_loss=2.5820 delta_loss=-0.1133  improved=Y
+[id=327] base_ppl=4.3016 final_ppl=1.5515 delta_ppl=-2.7501  base_loss=1.4590 final_loss=0.4392 delta_loss=-1.0198  improved=Y
+[id=328] base_ppl=2.3767 final_ppl=1.7810 delta_ppl=-0.5958  base_loss=0.8657 final_loss=0.5771 delta_loss=-0.2886  improved=Y
+[id=329] base_ppl=9.5996 final_ppl=5.5994 delta_ppl=-4.0002  base_loss=2.2617 final_loss=1.7227 delta_loss=-0.5391  improved=Y
+[id=330] base_ppl=17.2473 final_ppl=18.1458 delta_ppl=+0.8985  base_loss=2.8477 final_loss=2.8984 delta_loss=+0.0508  improved=N
+[id=331] base_ppl=7.8656 final_ppl=6.6235 delta_ppl=-1.2421  base_loss=2.0625 final_loss=1.8906 delta_loss=-0.1719  improved=Y
+[id=332] base_ppl=32.0966 final_ppl=32.5384 delta_ppl=+0.4418  base_loss=3.4688 final_loss=3.4824 delta_loss=+0.0137  improved=N
+[id=333] base_ppl=8.8435 final_ppl=9.4877 delta_ppl=+0.6442  base_loss=2.1797 final_loss=2.2500 delta_loss=+0.0703  improved=N
+[id=334] base_ppl=10.5431 final_ppl=9.2138 delta_ppl=-1.3293  base_loss=2.3555 final_loss=2.2207 delta_loss=-0.1348  improved=Y
+[id=335] base_ppl=6.4764 final_ppl=5.4271 delta_ppl=-1.0493  base_loss=1.8682 final_loss=1.6914 delta_loss=-0.1768  improved=Y
+[id=336] base_ppl=26.7654 final_ppl=17.6219 delta_ppl=-9.1435  base_loss=3.2871 final_loss=2.8691 delta_loss=-0.4180  improved=Y
+[id=337] base_ppl=10.0603 final_ppl=4.5523 delta_ppl=-5.5080  base_loss=2.3086 final_loss=1.5156 delta_loss=-0.7930  improved=Y
+[id=338] base_ppl=8.0207 final_ppl=4.0489 delta_ppl=-3.9719  base_loss=2.0820 final_loss=1.3984 delta_loss=-0.6836  improved=Y
+[id=339] base_ppl=12164.1697 final_ppl=337.0774 delta_ppl=-11827.0923  base_loss=9.4062 final_loss=5.8203 delta_loss=-3.5859  improved=Y
+[id=340] base_ppl=12.1350 final_ppl=12.6926 delta_ppl=+0.5576  base_loss=2.4961 final_loss=2.5410 delta_loss=+0.0449  improved=N
+[id=341] base_ppl=20.9265 final_ppl=5.9084 delta_ppl=-15.0181  base_loss=3.0410 final_loss=1.7764 delta_loss=-1.2646  improved=Y
+[id=342] base_ppl=866203.3715 final_ppl=15138.5538 delta_ppl=-851064.8177  base_loss=13.6719 final_loss=9.6250 delta_loss=-4.0469  improved=Y
+[id=343] base_ppl=17.4506 final_ppl=4.9608 delta_ppl=-12.4898  base_loss=2.8594 final_loss=1.6016 delta_loss=-1.2578  improved=Y
+[id=344] base_ppl=7.3030 final_ppl=5.7042 delta_ppl=-1.5987  base_loss=1.9883 final_loss=1.7412 delta_loss=-0.2471  improved=Y
+[id=345] base_ppl=9.6938 final_ppl=8.1471 delta_ppl=-1.5467  base_loss=2.2715 final_loss=2.0977 delta_loss=-0.1738  improved=Y
+[id=346] base_ppl=72.3308 final_ppl=13.0699 delta_ppl=-59.2609  base_loss=4.2812 final_loss=2.5703 delta_loss=-1.7109  improved=Y
+[id=347] base_ppl=8.4882 final_ppl=3.2217 delta_ppl=-5.2664  base_loss=2.1387 final_loss=1.1699 delta_loss=-0.9688  improved=Y
+[id=348] base_ppl=2.0934 final_ppl=2.1545 delta_ppl=+0.0612  base_loss=0.7388 final_loss=0.7676 delta_loss=+0.0288  improved=N
+[id=349] base_ppl=23.4366 final_ppl=15.7961 delta_ppl=-7.6404  base_loss=3.1543 final_loss=2.7598 delta_loss=-0.3945  improved=Y
+[id=350] base_ppl=4.6285 final_ppl=3.8484 delta_ppl=-0.7801  base_loss=1.5322 final_loss=1.3477 delta_loss=-0.1846  improved=Y
+[id=351] base_ppl=15.5816 final_ppl=6.8204 delta_ppl=-8.7612  base_loss=2.7461 final_loss=1.9199 delta_loss=-0.8262  improved=Y
+[id=352] base_ppl=300.9762 final_ppl=136.7246 delta_ppl=-164.2516  base_loss=5.7070 final_loss=4.9180 delta_loss=-0.7891  improved=Y
+[id=353] base_ppl=5.2704 final_ppl=3.2789 delta_ppl=-1.9915  base_loss=1.6621 final_loss=1.1875 delta_loss=-0.4746  improved=Y
+[id=354] base_ppl=37.3055 final_ppl=12.3985 delta_ppl=-24.9070  base_loss=3.6191 final_loss=2.5176 delta_loss=-1.1016  improved=Y
+[id=355] base_ppl=9.6560 final_ppl=4.4686 delta_ppl=-5.1874  base_loss=2.2676 final_loss=1.4971 delta_loss=-0.7705  improved=Y
+[id=356] base_ppl=33.7686 final_ppl=6.4574 delta_ppl=-27.3111  base_loss=3.5195 final_loss=1.8652 delta_loss=-1.6543  improved=Y
+[id=357] base_ppl=10.3796 final_ppl=4.8791 delta_ppl=-5.5005  base_loss=2.3398 final_loss=1.5850 delta_loss=-0.7549  improved=Y
+[id=358] base_ppl=2.3895 final_ppl=2.1949 delta_ppl=-0.1946  base_loss=0.8711 final_loss=0.7861 delta_loss=-0.0850  improved=Y
+[id=359] base_ppl=17.7254 final_ppl=6.8071 delta_ppl=-10.9183  base_loss=2.8750 final_loss=1.9180 delta_loss=-0.9570  improved=Y
+[id=360] base_ppl=15.7346 final_ppl=11.9702 delta_ppl=-3.7643  base_loss=2.7559 final_loss=2.4824 delta_loss=-0.2734  improved=Y
+[id=361] base_ppl=1.7457 final_ppl=1.4366 delta_ppl=-0.3090  base_loss=0.5571 final_loss=0.3623 delta_loss=-0.1948  improved=Y
+[id=362] base_ppl=9.4323 final_ppl=11.2230 delta_ppl=+1.7907  base_loss=2.2441 final_loss=2.4180 delta_loss=+0.1738  improved=N
+[id=363] base_ppl=4.3993 final_ppl=1.3695 delta_ppl=-3.0298  base_loss=1.4814 final_loss=0.3145 delta_loss=-1.1670  improved=Y
+[id=364] base_ppl=2.5523 final_ppl=2.8432 delta_ppl=+0.2908  base_loss=0.9370 final_loss=1.0449 delta_loss=+0.1079  improved=N
+[id=365] base_ppl=1.4282 final_ppl=1.1263 delta_ppl=-0.3020  base_loss=0.3564 final_loss=0.1189 delta_loss=-0.2375  improved=Y
+[id=366] base_ppl=5.7322 final_ppl=5.2704 delta_ppl=-0.4618  base_loss=1.7461 final_loss=1.6621 delta_loss=-0.0840  improved=Y
+[id=367] base_ppl=4.1126 final_ppl=3.5557 delta_ppl=-0.5569  base_loss=1.4141 final_loss=1.2686 delta_loss=-0.1455  improved=Y
+[id=368] base_ppl=3.7556 final_ppl=3.5040 delta_ppl=-0.2516  base_loss=1.3232 final_loss=1.2539 delta_loss=-0.0693  improved=Y
+[id=369] base_ppl=2.0270 final_ppl=1.0900 delta_ppl=-0.9370  base_loss=0.7065 final_loss=0.0862 delta_loss=-0.6204  improved=Y
+[id=370] base_ppl=22.5387 final_ppl=20.4018 delta_ppl=-2.1369  base_loss=3.1152 final_loss=3.0156 delta_loss=-0.0996  improved=Y
+[id=371] base_ppl=7.9273 final_ppl=5.8567 delta_ppl=-2.0706  base_loss=2.0703 final_loss=1.7676 delta_loss=-0.3027  improved=Y
+[id=372] base_ppl=3248.4638 final_ppl=27.4001 delta_ppl=-3221.0637  base_loss=8.0859 final_loss=3.3105 delta_loss=-4.7754  improved=Y
+[id=373] base_ppl=5.4697 final_ppl=3.8371 delta_ppl=-1.6325  base_loss=1.6992 final_loss=1.3447 delta_loss=-0.3545  improved=Y
+[id=374] base_ppl=47.2508 final_ppl=47.2508 delta_ppl=+0.0000  base_loss=3.8555 final_loss=3.8555 delta_loss=+0.0000  improved=N
+[id=375] base_ppl=76.6956 final_ppl=17.8296 delta_ppl=-58.8660  base_loss=4.3398 final_loss=2.8809 delta_loss=-1.4590  improved=Y
+[id=376] base_ppl=2.1346 final_ppl=1.4130 delta_ppl=-0.7217  base_loss=0.7583 final_loss=0.3457 delta_loss=-0.4126  improved=Y
+[id=377] base_ppl=2.9163 final_ppl=1.4628 delta_ppl=-1.4535  base_loss=1.0703 final_loss=0.3804 delta_loss=-0.6899  improved=Y
+[id=378] base_ppl=11.5116 final_ppl=5.7828 delta_ppl=-5.7289  base_loss=2.4434 final_loss=1.7549 delta_loss=-0.6885  improved=Y
+[id=379] base_ppl=6.9211 final_ppl=1.0661 delta_ppl=-5.8549  base_loss=1.9346 final_loss=0.0640 delta_loss=-1.8705  improved=Y
+[id=380] base_ppl=7.6684 final_ppl=6.6755 delta_ppl=-0.9930  base_loss=2.0371 final_loss=1.8984 delta_loss=-0.1387  improved=Y
+[id=381] base_ppl=161.1010 final_ppl=31.9715 delta_ppl=-129.1295  base_loss=5.0820 final_loss=3.4648 delta_loss=-1.6172  improved=Y
+[id=382] base_ppl=5.0389 final_ppl=4.4948 delta_ppl=-0.5441  base_loss=1.6172 final_loss=1.5029 delta_loss=-0.1143  improved=Y
+[id=383] base_ppl=56.9953 final_ppl=12.9429 delta_ppl=-44.0524  base_loss=4.0430 final_loss=2.5605 delta_loss=-1.4824  improved=Y
+[id=384] base_ppl=180.4245 final_ppl=72.0488 delta_ppl=-108.3757  base_loss=5.1953 final_loss=4.2773 delta_loss=-0.9180  improved=Y
+[id=385] base_ppl=2.0409 final_ppl=1.9004 delta_ppl=-0.1404  base_loss=0.7134 final_loss=0.6421 delta_loss=-0.0713  improved=Y
+[id=386] base_ppl=17.8994 final_ppl=5.8738 delta_ppl=-12.0255  base_loss=2.8848 final_loss=1.7705 delta_loss=-1.1143  improved=YGap-aware loop (resume):  77%|███████▋  | 385/498 [9:41:39<3:08:51, 100.28s/it]Gap-aware loop (resume):  78%|███████▊  | 386/498 [9:43:17<3:05:36, 99.44s/it] Gap-aware loop (resume):  78%|███████▊  | 387/498 [9:44:54<3:02:35, 98.70s/it]Gap-aware loop (resume):  78%|███████▊  | 388/498 [9:46:49<3:09:54, 103.58s/it]Gap-aware loop (resume):  78%|███████▊  | 389/498 [9:48:49<3:17:19, 108.62s/it]Gap-aware loop (resume):  78%|███████▊  | 390/498 [9:50:11<3:01:15, 100.70s/it]Gap-aware loop (resume):  79%|███████▊  | 391/498 [9:51:47<2:56:38, 99.05s/it] Gap-aware loop (resume):  79%|███████▊  | 392/498 [9:53:34<2:59:36, 101.67s/it]Gap-aware loop (resume):  79%|███████▉  | 393/498 [9:55:21<3:00:29, 103.14s/it]Gap-aware loop (resume):  79%|███████▉  | 394/498 [9:57:25<3:09:27, 109.30s/it]Gap-aware loop (resume):  79%|███████▉  | 395/498 [9:59:19<3:10:12, 110.80s/it]Gap-aware loop (resume):  80%|███████▉  | 396/498 [10:00:20<2:43:14, 96.02s/it]Gap-aware loop (resume):  80%|███████▉  | 397/498 [10:02:03<2:45:06, 98.09s/it]Gap-aware loop (resume):  80%|███████▉  | 398/498 [10:03:30<2:37:55, 94.75s/it]Gap-aware loop (resume):  80%|████████  | 399/498 [10:05:03<2:35:16, 94.11s/it]Gap-aware loop (resume):  80%|████████  | 400/498 [10:05:50<2:10:40, 80.00s/it]Gap-aware loop (resume):  81%|████████  | 401/498 [10:07:25<2:16:48, 84.62s/it]Gap-aware loop (resume):  81%|████████  | 402/498 [10:08:51<2:15:37, 84.77s/it]Gap-aware loop (resume):  81%|████████  | 403/498 [10:10:32<2:22:00, 89.69s/it]Gap-aware loop (resume):  81%|████████  | 404/498 [10:11:54<2:17:13, 87.59s/it]Gap-aware loop (resume):  81%|████████▏ | 405/498 [10:13:13<2:11:23, 84.77s/it]Gap-aware loop (resume):  82%|████████▏ | 406/498 [10:14:37<2:09:41, 84.59s/it]Gap-aware loop (resume):  82%|████████▏ | 407/498 [10:15:54<2:05:10, 82.54s/it]Gap-aware loop (resume):  82%|████████▏ | 408/498 [10:17:24<2:07:04, 84.72s/it]Gap-aware loop (resume):  82%|████████▏ | 409/498 [10:19:09<2:14:24, 90.61s/it]Gap-aware loop (resume):  82%|████████▏ | 410/498 [10:20:39<2:12:44, 90.50s/it]Gap-aware loop (resume):  83%|████████▎ | 411/498 [10:22:06<2:09:47, 89.51s/it]Gap-aware loop (resume):  83%|████████▎ | 412/498 [10:23:45<2:12:29, 92.43s/it]Gap-aware loop (resume):  83%|████████▎ | 413/498 [10:25:27<2:15:04, 95.35s/it]Gap-aware loop (resume):  83%|████████▎ | 414/498 [10:26:40<2:04:02, 88.60s/it]Gap-aware loop (resume):  83%|████████▎ | 415/498 [10:28:25<2:09:11, 93.39s/it]Gap-aware loop (resume):  84%|████████▎ | 416/498 [10:29:54<2:05:58, 92.17s/it]Gap-aware loop (resume):  84%|████████▎ | 417/498 [10:31:47<2:12:38, 98.25s/it]Gap-aware loop (resume):  84%|████████▍ | 418/498 [10:33:12<2:05:43, 94.30s/it]Gap-aware loop (resume):  84%|████████▍ | 419/498 [10:34:55<2:07:31, 96.86s/it]Gap-aware loop (resume):  84%|████████▍ | 420/498 [10:36:24<2:03:10, 94.75s/it]Gap-aware loop (resume):  85%|████████▍ | 421/498 [10:37:04<1:40:18, 78.16s/it]Gap-aware loop (resume):  85%|████████▍ | 422/498 [10:38:31<1:42:16, 80.74s/it]Gap-aware loop (resume):  85%|████████▍ | 423/498 [10:39:47<1:39:11, 79.35s/it]Gap-aware loop (resume):  85%|████████▌ | 424/498 [10:41:36<1:48:58, 88.35s/it]Gap-aware loop (resume):  85%|████████▌ | 425/498 [10:43:39<2:00:09, 98.76s/it]Gap-aware loop (resume):  86%|████████▌ | 426/498 [10:45:29<2:02:28, 102.07s/it]Gap-aware loop (resume):  86%|████████▌ | 427/498 [10:47:12<2:01:10, 102.41s/it]Gap-aware loop (resume):  86%|████████▌ | 428/498 [10:48:48<1:57:21, 100.59s/it]Gap-aware loop (resume):  86%|████████▌ | 429/498 [10:50:27<1:55:05, 100.09s/it]Gap-aware loop (resume):  86%|████████▋ | 430/498 [10:52:11<1:54:34, 101.09s/it]Gap-aware loop (resume):  87%|████████▋ | 431/498 [10:53:40<1:48:49, 97.45s/it] Gap-aware loop (resume):  87%|████████▋ | 432/498 [10:55:28<1:50:35, 100.54s/it]Gap-aware loop (resume):  87%|████████▋ | 433/498 [10:57:18<1:52:10, 103.55s/it]Gap-aware loop (resume):  87%|████████▋ | 434/498 [10:59:14<1:54:27, 107.31s/it]Gap-aware loop (resume):  87%|████████▋ | 435/498 [11:00:41<1:46:15, 101.20s/it]Gap-aware loop (resume):  88%|████████▊ | 436/498 [11:02:11<1:41:11, 97.92s/it] Gap-aware loop (resume):  88%|████████▊ | 437/498 [11:03:02<1:25:03, 83.67s/it]Gap-aware loop (resume):  88%|████████▊ | 438/498 [11:04:33<1:25:54, 85.91s/it]Gap-aware loop (resume):  88%|████████▊ | 439/498 [11:05:53<1:22:43, 84.12s/it]Gap-aware loop (resume):  88%|████████▊ | 440/498 [11:07:11<1:19:26, 82.19s/it]Gap-aware loop (resume):  89%|████████▊ | 441/498 [11:08:41<1:20:27, 84.69s/it]Gap-aware loop (resume):  89%|████████▉ | 442/498 [11:10:14<1:21:14, 87.04s/it]Gap-aware loop (resume):  89%|████████▉ | 443/498 [11:11:53<1:23:05, 90.64s/it]Gap-aware loop (resume):  89%|████████▉ | 444/498 [11:12:59<1:15:04, 83.41s/it]Gap-aware loop (resume):  89%|████████▉ | 445/498 [11:14:19<1:12:38, 82.23s/it]Gap-aware loop (resume):  90%|████████▉ | 446/498 [11:15:26<1:07:25, 77.80s/it]Gap-aware loop (resume):  90%|████████▉ | 447/498 [11:17:01<1:10:27, 82.89s/it]Gap-aware loop (resume):  90%|████████▉ | 448/498 [11:18:18<1:07:43, 81.28s/it]
+[id=387] base_ppl=1.4479 final_ppl=1.3803 delta_ppl=-0.0677  base_loss=0.3701 final_loss=0.3223 delta_loss=-0.0479  improved=Y
+[id=388] base_ppl=3.9166 final_ppl=3.3435 delta_ppl=-0.5731  base_loss=1.3652 final_loss=1.2070 delta_loss=-0.1582  improved=Y
+[id=389] base_ppl=3.6011 final_ppl=2.1992 delta_ppl=-1.4020  base_loss=1.2812 final_loss=0.7881 delta_loss=-0.4932  improved=Y
+[id=390] base_ppl=117.8640 final_ppl=12.3502 delta_ppl=-105.5138  base_loss=4.7695 final_loss=2.5137 delta_loss=-2.2559  improved=Y
+[id=391] base_ppl=2.1118 final_ppl=1.4088 delta_ppl=-0.7030  base_loss=0.7476 final_loss=0.3428 delta_loss=-0.4048  improved=Y
+[id=392] base_ppl=210.9376 final_ppl=44.8236 delta_ppl=-166.1140  base_loss=5.3516 final_loss=3.8027 delta_loss=-1.5488  improved=Y
+[id=393] base_ppl=12.5692 final_ppl=10.5843 delta_ppl=-1.9849  base_loss=2.5312 final_loss=2.3594 delta_loss=-0.1719  improved=Y
+[id=394] base_ppl=3148.5191 final_ppl=17.4506 delta_ppl=-3131.0685  base_loss=8.0547 final_loss=2.8594 delta_loss=-5.1953  improved=Y
+[id=395] base_ppl=2.0781 final_ppl=1.9752 delta_ppl=-0.1029  base_loss=0.7314 final_loss=0.6807 delta_loss=-0.0508  improved=Y
+[id=396] base_ppl=494.2913 final_ppl=257.4386 delta_ppl=-236.8527  base_loss=6.2031 final_loss=5.5508 delta_loss=-0.6523  improved=Y
+[id=397] base_ppl=1.4314 final_ppl=1.4314 delta_ppl=+0.0000  base_loss=0.3586 final_loss=0.3586 delta_loss=+0.0000  improved=N
+[id=398] base_ppl=3.3599 final_ppl=2.5387 delta_ppl=-0.8212  base_loss=1.2119 final_loss=0.9316 delta_loss=-0.2803  improved=Y
+[id=399] base_ppl=13.6971 final_ppl=11.5567 delta_ppl=-2.1404  base_loss=2.6172 final_loss=2.4473 delta_loss=-0.1699  improved=Y
+[id=400] base_ppl=3.9512 final_ppl=5.3221 delta_ppl=+1.3709  base_loss=1.3740 final_loss=1.6719 delta_loss=+0.2979  improved=N
+[id=401] base_ppl=55.2417 final_ppl=55.2417 delta_ppl=+0.0000  base_loss=4.0117 final_loss=4.0117 delta_loss=+0.0000  improved=N
+[id=402] base_ppl=24.0862 final_ppl=9.1958 delta_ppl=-14.8904  base_loss=3.1816 final_loss=2.2188 delta_loss=-0.9629  improved=Y
+[id=403] base_ppl=1.2185 final_ppl=1.1074 delta_ppl=-0.1111  base_loss=0.1976 final_loss=0.1020 delta_loss=-0.0956  improved=Y
+[id=404] base_ppl=6.3635 final_ppl=5.8738 delta_ppl=-0.4897  base_loss=1.8506 final_loss=1.7705 delta_loss=-0.0801  improved=Y
+[id=405] base_ppl=3.0325 final_ppl=1.5648 delta_ppl=-1.4677  base_loss=1.1094 final_loss=0.4478 delta_loss=-0.6616  improved=Y
+[id=406] base_ppl=4474.9480 final_ppl=2367.3613 delta_ppl=-2107.5866  base_loss=8.4062 final_loss=7.7695 delta_loss=-0.6367  improved=Y
+[id=407] base_ppl=10.1194 final_ppl=3.9243 delta_ppl=-6.1951  base_loss=2.3145 final_loss=1.3672 delta_loss=-0.9473  improved=Y
+[id=408] base_ppl=1.3316 final_ppl=1.3460 delta_ppl=+0.0144  base_loss=0.2864 final_loss=0.2971 delta_loss=+0.0107  improved=N
+[id=409] base_ppl=12.4471 final_ppl=8.2431 delta_ppl=-4.2040  base_loss=2.5215 final_loss=2.1094 delta_loss=-0.4121  improved=Y
+[id=410] base_ppl=7.8810 final_ppl=8.1312 delta_ppl=+0.2502  base_loss=2.0645 final_loss=2.0957 delta_loss=+0.0312  improved=N
+[id=411] base_ppl=13.4060 final_ppl=5.5126 delta_ppl=-7.8934  base_loss=2.5957 final_loss=1.7070 delta_loss=-0.8887  improved=Y
+[id=412] base_ppl=12.5938 final_ppl=10.9631 delta_ppl=-1.6307  base_loss=2.5332 final_loss=2.3945 delta_loss=-0.1387  improved=Y
+[id=413] base_ppl=759.6156 final_ppl=7.7286 delta_ppl=-751.8870  base_loss=6.6328 final_loss=2.0449 delta_loss=-4.5879  improved=Y
+[id=414] base_ppl=8.6556 final_ppl=5.8281 delta_ppl=-2.8274  base_loss=2.1582 final_loss=1.7627 delta_loss=-0.3955  improved=Y
+[id=415] base_ppl=44.7361 final_ppl=37.4515 delta_ppl=-7.2846  base_loss=3.8008 final_loss=3.6230 delta_loss=-0.1777  improved=Y
+[id=416] base_ppl=86.2311 final_ppl=10.1590 delta_ppl=-76.0721  base_loss=4.4570 final_loss=2.3184 delta_loss=-2.1387  improved=Y
+[id=417] base_ppl=10.7720 final_ppl=6.6170 delta_ppl=-4.1550  base_loss=2.3770 final_loss=1.8896 delta_loss=-0.4873  improved=Y
+[id=418] base_ppl=9.7698 final_ppl=9.1958 delta_ppl=-0.5740  base_loss=2.2793 final_loss=2.2188 delta_loss=-0.0605  improved=Y
+[id=419] base_ppl=1.4223 final_ppl=1.3843 delta_ppl=-0.0380  base_loss=0.3523 final_loss=0.3252 delta_loss=-0.0271  improved=Y
+[id=420] base_ppl=22.7155 final_ppl=24.3226 delta_ppl=+1.6071  base_loss=3.1230 final_loss=3.1914 delta_loss=+0.0684  improved=N
+[id=421] base_ppl=7.0921 final_ppl=5.7098 delta_ppl=-1.3823  base_loss=1.9590 final_loss=1.7422 delta_loss=-0.2168  improved=Y
+[id=422] base_ppl=12.7174 final_ppl=3.8110 delta_ppl=-8.9064  base_loss=2.5430 final_loss=1.3379 delta_loss=-1.2051  improved=Y
+[id=423] base_ppl=9.3224 final_ppl=2.7827 delta_ppl=-6.5397  base_loss=2.2324 final_loss=1.0234 delta_loss=-1.2090  improved=Y
+[id=424] base_ppl=12.8673 final_ppl=5.0983 delta_ppl=-7.7690  base_loss=2.5547 final_loss=1.6289 delta_loss=-0.9258  improved=Y
+[id=425] base_ppl=11.8539 final_ppl=8.5715 delta_ppl=-3.2824  base_loss=2.4727 final_loss=2.1484 delta_loss=-0.3242  improved=Y
+[id=426] base_ppl=120.1886 final_ppl=96.5743 delta_ppl=-23.6144  base_loss=4.7891 final_loss=4.5703 delta_loss=-0.2188  improved=Y
+[id=427] base_ppl=3.6152 final_ppl=2.8349 delta_ppl=-0.7804  base_loss=1.2852 final_loss=1.0420 delta_loss=-0.2432  improved=Y
+[id=428] base_ppl=1.6255 final_ppl=1.5541 delta_ppl=-0.0714  base_loss=0.4858 final_loss=0.4409 delta_loss=-0.0449  improved=Y
+[id=429] base_ppl=8.0679 final_ppl=6.2405 delta_ppl=-1.8274  base_loss=2.0879 final_loss=1.8311 delta_loss=-0.2568  improved=Y
+[id=430] base_ppl=520.0403 final_ppl=484.7308 delta_ppl=-35.3094  base_loss=6.2539 final_loss=6.1836 delta_loss=-0.0703  improved=Y
+[id=431] base_ppl=68914.7147 final_ppl=282.7410 delta_ppl=-68631.9737  base_loss=11.1406 final_loss=5.6445 delta_loss=-5.4961  improved=Y
+[id=432] base_ppl=115.1337 final_ppl=15.7961 delta_ppl=-99.3375  base_loss=4.7461 final_loss=2.7598 delta_loss=-1.9863  improved=Y
+[id=433] base_ppl=4838.5724 final_ppl=1322.7921 delta_ppl=-3515.7803  base_loss=8.4844 final_loss=7.1875 delta_loss=-1.2969  improved=Y
+[id=434] base_ppl=47.0665 final_ppl=21.7601 delta_ppl=-25.3064  base_loss=3.8516 final_loss=3.0801 delta_loss=-0.7715  improved=Y
+[id=435] base_ppl=26.7132 final_ppl=7.8810 delta_ppl=-18.8322  base_loss=3.2852 final_loss=2.0645 delta_loss=-1.2207  improved=Y
+[id=436] base_ppl=5.1836 final_ppl=4.6557 delta_ppl=-0.5280  base_loss=1.6455 final_loss=1.5381 delta_loss=-0.1074  improved=Y
+[id=437] base_ppl=1.4750 final_ppl=1.0118 delta_ppl=-0.4632  base_loss=0.3887 final_loss=0.0118 delta_loss=-0.3769  improved=Y
+[id=438] base_ppl=35.5972 final_ppl=35.5972 delta_ppl=+0.0000  base_loss=3.5723 final_loss=3.5723 delta_loss=+0.0000  improved=N
+[id=439] base_ppl=11.5116 final_ppl=4.2225 delta_ppl=-7.2891  base_loss=2.4434 final_loss=1.4404 delta_loss=-1.0029  improved=Y
+[id=440] base_ppl=9.3224 final_ppl=10.3391 delta_ppl=+1.0167  base_loss=2.2324 final_loss=2.3359 delta_loss=+0.1035  improved=N
+[id=441] base_ppl=6.1078 final_ppl=5.8452 delta_ppl=-0.2626  base_loss=1.8096 final_loss=1.7656 delta_loss=-0.0439  improved=Y
+[id=442] base_ppl=11.0060 final_ppl=5.0834 delta_ppl=-5.9226  base_loss=2.3984 final_loss=1.6260 delta_loss=-0.7725  improved=Y
+[id=443] base_ppl=16.1392 final_ppl=7.6984 delta_ppl=-8.4408  base_loss=2.7812 final_loss=2.0410 delta_loss=-0.7402  improved=Y
+[id=444] base_ppl=35.8063 final_ppl=7.5201 delta_ppl=-28.2863  base_loss=3.5781 final_loss=2.0176 delta_loss=-1.5605  improved=Y
+[id=445] base_ppl=4.3651 final_ppl=1.2111 delta_ppl=-3.1540  base_loss=1.4736 final_loss=0.1915 delta_loss=-1.2821  improved=Y
+[id=446] base_ppl=142.7275 final_ppl=25.8408 delta_ppl=-116.8868  base_loss=4.9609 final_loss=3.2520 delta_loss=-1.7090  improved=Y
+[id=447] base_ppl=13.5640 final_ppl=7.8964 delta_ppl=-5.6676  base_loss=2.6074 final_loss=2.0664 delta_loss=-0.5410  improved=Y
+[id=448] base_ppl=4.3693 final_ppl=2.3353 delta_ppl=-2.0340  base_loss=1.4746 final_loss=0.8481 delta_loss=-0.6265  improved=Y
+[id=449] base_ppl=1.1920 final_ppl=1.4349 delta_ppl=+0.2429  base_loss=0.1757 final_loss=0.3611 delta_loss=+0.1854  improved=N
+[id=450] base_ppl=5.5776 final_ppl=5.0144 delta_ppl=-0.5632  base_loss=1.7188 final_loss=1.6123 delta_loss=-0.1064  improved=YGap-aware loop (resume):  90%|█████████ | 449/498 [11:19:41<1:06:41, 81.66s/it]Gap-aware loop (resume):  90%|█████████ | 450/498 [11:20:57<1:03:51, 79.82s/it]Gap-aware loop (resume):  91%|█████████ | 451/498 [11:21:42<54:21, 69.39s/it]  Gap-aware loop (resume):  91%|█████████ | 452/498 [11:22:57<54:36, 71.22s/it]Gap-aware loop (resume):  91%|█████████ | 453/498 [11:24:22<56:33, 75.40s/it]Gap-aware loop (resume):  91%|█████████ | 454/498 [11:25:32<54:07, 73.81s/it]Gap-aware loop (resume):  91%|█████████▏| 455/498 [11:26:48<53:20, 74.42s/it]Gap-aware loop (resume):  92%|█████████▏| 456/498 [11:28:28<57:20, 81.91s/it]Gap-aware loop (resume):  92%|█████████▏| 457/498 [11:29:48<55:42, 81.53s/it]Gap-aware loop (resume):  92%|█████████▏| 458/498 [11:30:35<47:18, 70.97s/it]Gap-aware loop (resume):  92%|█████████▏| 459/498 [11:31:52<47:29, 73.07s/it]Gap-aware loop (resume):  92%|█████████▏| 460/498 [11:33:20<48:57, 77.30s/it]Gap-aware loop (resume):  93%|█████████▎| 461/498 [11:34:03<41:23, 67.12s/it]Gap-aware loop (resume):  93%|█████████▎| 462/498 [11:35:28<43:26, 72.40s/it]Gap-aware loop (resume):  93%|█████████▎| 463/498 [11:37:22<49:35, 85.01s/it]Gap-aware loop (resume):  93%|█████████▎| 464/498 [11:38:52<49:01, 86.52s/it]Gap-aware loop (resume):  93%|█████████▎| 465/498 [11:40:55<53:33, 97.37s/it]Gap-aware loop (resume):  94%|█████████▎| 466/498 [11:42:39<52:58, 99.34s/it]Gap-aware loop (resume):  94%|█████████▍| 467/498 [11:43:31<43:59, 85.13s/it]Gap-aware loop (resume):  94%|█████████▍| 468/498 [11:45:17<45:43, 91.46s/it]Gap-aware loop (resume):  94%|█████████▍| 469/498 [11:46:01<37:20, 77.26s/it]Gap-aware loop (resume):  94%|█████████▍| 470/498 [11:47:34<38:11, 81.83s/it]Gap-aware loop (resume):  95%|█████████▍| 471/498 [11:49:16<39:32, 87.85s/it]Gap-aware loop (resume):  95%|█████████▍| 472/498 [11:50:07<33:23, 77.04s/it]Gap-aware loop (resume):  95%|█████████▍| 473/498 [11:51:43<34:27, 82.70s/it]Gap-aware loop (resume):  95%|█████████▌| 474/498 [11:53:29<35:48, 89.52s/it]Gap-aware loop (resume):  95%|█████████▌| 475/498 [11:55:15<36:11, 94.42s/it]Gap-aware loop (resume):  96%|█████████▌| 476/498 [11:56:51<34:52, 95.11s/it]Gap-aware loop (resume):  96%|█████████▌| 477/498 [11:58:33<33:58, 97.08s/it]Gap-aware loop (resume):  96%|█████████▌| 478/498 [12:00:38<35:10, 105.51s/it]Gap-aware loop (resume):  96%|█████████▌| 479/498 [12:02:51<36:00, 113.71s/it]Gap-aware loop (resume):  96%|█████████▋| 480/498 [12:04:32<32:59, 109.96s/it]Gap-aware loop (resume):  97%|█████████▋| 481/498 [12:05:48<28:12, 99.56s/it] Gap-aware loop (resume):  97%|█████████▋| 482/498 [12:07:18<25:49, 96.82s/it]Gap-aware loop (resume):  97%|█████████▋| 483/498 [12:08:46<23:34, 94.27s/it]Gap-aware loop (resume):  97%|█████████▋| 484/498 [12:10:25<22:19, 95.69s/it]Gap-aware loop (resume):  97%|█████████▋| 485/498 [12:12:02<20:47, 96.00s/it]Gap-aware loop (resume):  98%|█████████▊| 486/498 [12:13:43<19:31, 97.65s/it]Gap-aware loop (resume):  98%|█████████▊| 487/498 [12:15:10<17:18, 94.43s/it]Gap-aware loop (resume):  98%|█████████▊| 488/498 [12:16:57<16:19, 97.98s/it]Gap-aware loop (resume):  98%|█████████▊| 489/498 [12:17:41<12:16, 81.87s/it]Gap-aware loop (resume):  98%|█████████▊| 490/498 [12:19:05<11:00, 82.57s/it]Gap-aware loop (resume):  99%|█████████▊| 491/498 [12:20:46<10:15, 87.91s/it]Gap-aware loop (resume):  99%|█████████▉| 492/498 [12:22:03<08:29, 84.85s/it]Gap-aware loop (resume):  99%|█████████▉| 493/498 [12:23:24<06:58, 83.76s/it]Gap-aware loop (resume):  99%|█████████▉| 494/498 [12:24:51<05:38, 84.51s/it]Gap-aware loop (resume):  99%|█████████▉| 495/498 [12:26:07<04:05, 82.00s/it]Gap-aware loop (resume): 100%|█████████▉| 496/498 [12:27:39<02:50, 85.10s/it]Gap-aware loop (resume): 100%|█████████▉| 497/498 [12:28:59<01:23, 83.43s/it]Gap-aware loop (resume): 100%|██████████| 498/498 [12:30:29<00:00, 85.44s/it]Gap-aware loop (resume): 100%|██████████| 498/498 [12:30:29<00:00, 90.42s/it]
+
+[id=451] base_ppl=4.9948 final_ppl=1.0047 delta_ppl=-3.9902  base_loss=1.6084 final_loss=0.0046 delta_loss=-1.6038  improved=Y
+[id=452] base_ppl=3027.9012 final_ppl=3027.9012 delta_ppl=+0.0000  base_loss=8.0156 final_loss=8.0156 delta_loss=+0.0000  improved=N
+[id=453] base_ppl=6.5463 final_ppl=3.9281 delta_ppl=-2.6182  base_loss=1.8789 final_loss=1.3682 delta_loss=-0.5107  improved=Y
+[id=454] base_ppl=7.9428 final_ppl=7.7286 delta_ppl=-0.2142  base_loss=2.0723 final_loss=2.0449 delta_loss=-0.0273  improved=Y
+[id=455] base_ppl=275.1145 final_ppl=108.1581 delta_ppl=-166.9565  base_loss=5.6172 final_loss=4.6836 delta_loss=-0.9336  improved=Y
+[id=456] base_ppl=3.3632 final_ppl=1.1723 delta_ppl=-2.1909  base_loss=1.2129 final_loss=0.1589 delta_loss=-1.0540  improved=Y
+[id=457] base_ppl=9.1243 final_ppl=6.3017 delta_ppl=-2.8226  base_loss=2.2109 final_loss=1.8408 delta_loss=-0.3701  improved=Y
+[id=458] base_ppl=4953.3159 final_ppl=3404.3609 delta_ppl=-1548.9550  base_loss=8.5078 final_loss=8.1328 delta_loss=-0.3750  improved=Y
+[id=459] base_ppl=23.2088 final_ppl=23.2088 delta_ppl=+0.0000  base_loss=3.1445 final_loss=3.1445 delta_loss=+0.0000  improved=N
+[id=460] base_ppl=8.4221 final_ppl=7.8503 delta_ppl=-0.5718  base_loss=2.1309 final_loss=2.0605 delta_loss=-0.0703  improved=Y
+[id=461] base_ppl=5.5885 final_ppl=4.1530 delta_ppl=-1.4355  base_loss=1.7207 final_loss=1.4238 delta_loss=-0.2969  improved=Y
+[id=462] base_ppl=122.0813 final_ppl=56.3313 delta_ppl=-65.7501  base_loss=4.8047 final_loss=4.0312 delta_loss=-0.7734  improved=Y
+[id=463] base_ppl=23.4824 final_ppl=7.1199 delta_ppl=-16.3625  base_loss=3.1562 final_loss=1.9629 delta_loss=-1.1934  improved=Y
+[id=464] base_ppl=1.3843 final_ppl=1.3931 delta_ppl=+0.0088  base_loss=0.3252 final_loss=0.3315 delta_loss=+0.0063  improved=N
+[id=465] base_ppl=4.7152 final_ppl=2.9449 delta_ppl=-1.7702  base_loss=1.5508 final_loss=1.0801 delta_loss=-0.4707  improved=Y
+[id=466] base_ppl=49.9067 final_ppl=6.8204 delta_ppl=-43.0863  base_loss=3.9102 final_loss=1.9199 delta_loss=-1.9902  improved=Y
+[id=467] base_ppl=1962.6115 final_ppl=187.6118 delta_ppl=-1774.9997  base_loss=7.5820 final_loss=5.2344 delta_loss=-2.3477  improved=Y
+[id=468] base_ppl=29.3387 final_ppl=29.3387 delta_ppl=+0.0000  base_loss=3.3789 final_loss=3.3789 delta_loss=+0.0000  improved=N
+[id=469] base_ppl=6511.0109 final_ppl=1067.0533 delta_ppl=-5443.9575  base_loss=8.7812 final_loss=6.9727 delta_loss=-1.8086  improved=Y
+[id=470] base_ppl=4.2515 final_ppl=4.2515 delta_ppl=+0.0000  base_loss=1.4473 final_loss=1.4473 delta_loss=+0.0000  improved=N
+[id=471] base_ppl=13.5112 final_ppl=10.6882 delta_ppl=-2.8230  base_loss=2.6035 final_loss=2.3691 delta_loss=-0.2344  improved=Y
+[id=472] base_ppl=19.0910 final_ppl=12.7422 delta_ppl=-6.3488  base_loss=2.9492 final_loss=2.5449 delta_loss=-0.4043  improved=Y
+[id=473] base_ppl=56.1117 final_ppl=56.1117 delta_ppl=+0.0000  base_loss=4.0273 final_loss=4.0273 delta_loss=+0.0000  improved=N
+[id=474] base_ppl=7.3531 final_ppl=1.1153 delta_ppl=-6.2378  base_loss=1.9951 final_loss=0.1091 delta_loss=-1.8860  improved=Y
+[id=475] base_ppl=9.8464 final_ppl=4.8696 delta_ppl=-4.9769  base_loss=2.2871 final_loss=1.5830 delta_loss=-0.7041  improved=Y
+[id=476] base_ppl=32.8577 final_ppl=20.0072 delta_ppl=-12.8505  base_loss=3.4922 final_loss=2.9961 delta_loss=-0.4961  improved=Y
+[id=477] base_ppl=84.2336 final_ppl=92.8746 delta_ppl=+8.6410  base_loss=4.4336 final_loss=4.5312 delta_loss=+0.0977  improved=N
+[id=478] base_ppl=3539.9752 final_ppl=259.4577 delta_ppl=-3280.5175  base_loss=8.1719 final_loss=5.5586 delta_loss=-2.6133  improved=Y
+[id=479] base_ppl=36.5839 final_ppl=16.1707 delta_ppl=-20.4132  base_loss=3.5996 final_loss=2.7832 delta_loss=-0.8164  improved=Y
+[id=480] base_ppl=8.7576 final_ppl=7.4325 delta_ppl=-1.3251  base_loss=2.1699 final_loss=2.0059 delta_loss=-0.1641  improved=Y
+[id=481] base_ppl=16.9799 final_ppl=5.3378 delta_ppl=-11.6422  base_loss=2.8320 final_loss=1.6748 delta_loss=-1.1572  improved=Y
+[id=482] base_ppl=8.4386 final_ppl=1.7705 delta_ppl=-6.6680  base_loss=2.1328 final_loss=0.5713 delta_loss=-1.5615  improved=Y
+[id=483] base_ppl=12.8171 final_ppl=11.1357 delta_ppl=-1.6814  base_loss=2.5508 final_loss=2.4102 delta_loss=-0.1406  improved=Y
+[id=484] base_ppl=986.8630 final_ppl=780.6729 delta_ppl=-206.1901  base_loss=6.8945 final_loss=6.6602 delta_loss=-0.2344  improved=Y
+[id=485] base_ppl=4.8791 final_ppl=4.6739 delta_ppl=-0.2052  base_loss=1.5850 final_loss=1.5420 delta_loss=-0.0430  improved=Y
+[id=486] base_ppl=10.2387 final_ppl=2.1242 delta_ppl=-8.1144  base_loss=2.3262 final_loss=0.7534 delta_loss=-1.5728  improved=Y
+[id=487] base_ppl=36.7989 final_ppl=5.3118 delta_ppl=-31.4872  base_loss=3.6055 final_loss=1.6699 delta_loss=-1.9355  improved=Y
+[id=488] base_ppl=6.4827 final_ppl=5.6987 delta_ppl=-0.7840  base_loss=1.8691 final_loss=1.7402 delta_loss=-0.1289  improved=Y
+[id=489] base_ppl=23.3908 final_ppl=1.4289 delta_ppl=-21.9619  base_loss=3.1523 final_loss=0.3569 delta_loss=-2.7954  improved=Y
+[id=490] base_ppl=11.0490 final_ppl=11.0490 delta_ppl=+0.0000  base_loss=2.4023 final_loss=2.4023 delta_loss=+0.0000  improved=N
+[id=491] base_ppl=96.5743 final_ppl=69.5598 delta_ppl=-27.0144  base_loss=4.5703 final_loss=4.2422 delta_loss=-0.3281  improved=Y
+[id=492] base_ppl=9039.6433 final_ppl=3051.6494 delta_ppl=-5987.9940  base_loss=9.1094 final_loss=8.0234 delta_loss=-1.0859  improved=Y
+[id=493] base_ppl=2.0539 final_ppl=1.4557 delta_ppl=-0.5982  base_loss=0.7197 final_loss=0.3755 delta_loss=-0.3442  improved=Y
+[id=494] base_ppl=3.4869 final_ppl=3.1226 delta_ppl=-0.3643  base_loss=1.2490 final_loss=1.1387 delta_loss=-0.1104  improved=Y
+[id=495] base_ppl=7.1408 final_ppl=6.2956 delta_ppl=-0.8452  base_loss=1.9658 final_loss=1.8398 delta_loss=-0.1260  improved=Y
+[id=496] base_ppl=4.1530 final_ppl=3.3111 delta_ppl=-0.8419  base_loss=1.4238 final_loss=1.1973 delta_loss=-0.2266  improved=Y
+[id=497] base_ppl=32.2852 final_ppl=23.4366 delta_ppl=-8.8487  base_loss=3.4746 final_loss=3.1543 delta_loss=-0.3203  improved=Y
+[id=498] base_ppl=4.1611 final_ppl=4.6104 delta_ppl=+0.4493  base_loss=1.4258 final_loss=1.5283 delta_loss=+0.1025  improved=N
+[id=499] base_ppl=343.7256 final_ppl=40.0230 delta_ppl=-303.7027  base_loss=5.8398 final_loss=3.6895 delta_loss=-2.1504  improved=Y
+
+===== Summary (gapaware) =====
+{
+  "method": "gapaware",
+  "n_examples": 500,
+  "improved_cnt_by_ppl": 426,
+  "improved_rate_by_ppl": 0.852,
+  "improved_cnt_by_final_score": 467,
+  "improved_rate_by_final_score": 0.934,
+  "avg_base_loss": 3.075697937011719,
+  "avg_final_loss": 2.3547588958740233,
+  "avg_delta_loss": -0.7209390411376954,
+  "avg_base_ppl": 16743.84225577687,
+  "avg_final_ppl": 1508.960969427275,
+  "avg_delta_ppl": -15234.881286349597,
+  "avg_base_final_score": 3.0203349407626785,
+  "avg_final_final_score": 2.0319568443529743,
+  "avg_delta_final_score": -0.9883780964097041,
+  "median_delta_ppl": -2.9565562889631147,
+  "std_delta_ppl": 285692.04831287905,
+  "median_delta_final_score": -0.6805333090432226,
+  "std_delta_final_score": 1.0063944533664195,
+  "n_inf_ppl": 0
+}
+Saved metrics to: ./out/gapaware_deepmath_train_qwen25_general_7b.final500.fastv1.jsonl.metrics.json

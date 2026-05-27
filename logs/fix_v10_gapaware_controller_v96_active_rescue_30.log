@@ -1,0 +1,47 @@
+nohup: ignoring input
+[INFO] Loaded rows: 30
+[INFO] Already done: 0
+[INFO] Pending: 30
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v96_active_rescue.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 active-rescue:   0%|          | 0/30 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=True type=bridge_insert reason=best_main_candidate tcand=8 main=1 backup=0 Q=0.6948413192543941
+v10 active-rescue:   3%|▎         | 1/30 [00:40<19:32, 40.44s/it][ONE] sid=fixed5000_00001_orig_3591 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:   7%|▋         | 2/30 [01:13<16:50, 36.07s/it][ONE] sid=fixed5000_00002_orig_29325 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:  10%|█         | 3/30 [01:43<15:05, 33.53s/it][ONE] sid=fixed5000_00003_orig_15918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 active-rescue:  13%|█▎        | 4/30 [02:06<12:43, 29.38s/it][ONE] sid=fixed5000_00004_orig_38942 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue:  17%|█▋        | 5/30 [02:31<11:30, 27.61s/it][ONE] sid=fixed5000_00005_orig_6599 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 active-rescue:  20%|██        | 6/30 [03:08<12:22, 30.95s/it][ONE] sid=fixed5000_00006_orig_11738 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:  23%|██▎       | 7/30 [03:41<12:06, 31.61s/it][ONE] sid=fixed5000_00007_orig_31620 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 active-rescue:  27%|██▋       | 8/30 [04:11<11:24, 31.09s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=20 main=5 backup=0 Q=0.86303125
+v10 active-rescue:  30%|███       | 9/30 [04:47<11:25, 32.62s/it][ONE] sid=fixed5000_00009_orig_2369 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue:  33%|███▎      | 10/30 [05:22<11:02, 33.15s/it][ONE] sid=fixed5000_00010_orig_37478 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 active-rescue:  37%|███▋      | 11/30 [05:48<09:52, 31.18s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:  40%|████      | 12/30 [06:21<09:30, 31.67s/it][ONE] sid=fixed5000_00012_orig_34780 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 active-rescue:  43%|████▎     | 13/30 [06:49<08:40, 30.61s/it][ONE] sid=fixed5000_00013_orig_3257 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 active-rescue:  47%|████▋     | 14/30 [07:32<09:09, 34.35s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue:  50%|█████     | 15/30 [08:01<08:08, 32.58s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=16 main=5 backup=0 Q=0.8310114737807722
+v10 active-rescue:  53%|█████▎    | 16/30 [08:39<08:01, 34.36s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=local_clarification reason=best_main_candidate tcand=8 main=2 backup=0 Q=0.6764371519483559
+v10 active-rescue:  57%|█████▋    | 17/30 [09:20<07:52, 36.36s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:  60%|██████    | 18/30 [09:52<06:59, 34.92s/it][ONE] sid=fixed5000_00018_orig_30572 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 active-rescue:  63%|██████▎   | 19/30 [10:24<06:14, 34.04s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue:  67%|██████▋   | 20/30 [10:53<05:26, 32.67s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 active-rescue:  70%|███████   | 21/30 [11:21<04:41, 31.30s/it][ONE] sid=fixed5000_00021_orig_23160 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 active-rescue:  73%|███████▎  | 22/30 [11:51<04:05, 30.63s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 active-rescue:  77%|███████▋  | 23/30 [12:22<03:36, 30.86s/it][ONE] sid=fixed5000_00023_orig_29781 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.7296835818766586
+v10 active-rescue:  80%|████████  | 24/30 [12:53<03:05, 30.97s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue:  83%|████████▎ | 25/30 [13:19<02:27, 29.57s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=3 main=0 backup=0 Q=None
+v10 active-rescue:  87%|████████▋ | 26/30 [13:53<02:03, 30.88s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 active-rescue:  90%|█████████ | 27/30 [14:24<01:32, 30.68s/it][ONE] sid=fixed5000_00027_orig_8003 changed=True type=local_clarification reason=best_main_candidate tcand=8 main=1 backup=0 Q=0.5916802164939183
+v10 active-rescue:  93%|█████████▎| 28/30 [14:52<01:00, 30.06s/it][ONE] sid=fixed5000_00028_orig_4171 changed=True type=safe_minimal_clarification reason=best_fallback_balanced_candidate tcand=16 main=0 backup=0 Q=0.762340306126638
+v10 active-rescue:  97%|█████████▋| 29/30 [15:25<00:30, 30.83s/it][ONE] sid=fixed5000_00029_orig_34333 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 active-rescue: 100%|██████████| 30/30 [15:55<00:00, 30.52s/it]v10 active-rescue: 100%|██████████| 30/30 [15:55<00:00, 31.84s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v96_active_rescue.jsonl

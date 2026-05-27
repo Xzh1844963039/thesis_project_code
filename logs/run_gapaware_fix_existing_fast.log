@@ -1,0 +1,10 @@
+nohup: 忽略输入
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[fix-existing-fast] input_jsonl = /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_final.jsonl
+[fix-existing-fast] out_jsonl   = /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_gapfix_fast.jsonl
+[fix-existing-fast] debug_jsonl = /data1/xzh/gap_repro/out/srft_openr1_math_46k_fixed5000_gpt4omini_cot_gapfix_fast.debug.jsonl
+[fix-existing-fast] total       = 5000
+[fix-existing-fast] already_done= 0
+[fix-existing-fast] pending     = 5000
+Gap-aware fix existing FAST:   0%|          | 0/5000 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+Gap-aware fix existing FAST:   0%|          | 1/5000 [00:16<22:48:16, 16.42s/it]Gap-aware fix existing FAST:   0%|          | 2/5000 [00:32<22:32:09, 16.23s/it]Gap-aware fix existing FAST:   0%|          | 3/5000 [00:44<19:34:27, 14.10s/it]Gap-aware fix existing FAST:   0%|          | 4/5000 [00:56<18:54:02, 13.62s/it]Gap-aware fix existing FAST:   0%|          | 5/5000 [01:09<18:11:18, 13.11s/it]Gap-aware fix existing FAST:   0%|          | 6/5000 [01:23<18:51:47, 13.60s/it]Gap-aware fix existing FAST:   0%|          | 7/5000 [01:39<19:37:24, 14.15s/it]Gap-aware fix existing FAST:   0%|          | 8/5000 [02:09<26:45:10, 19.29s/it]Gap-aware fix existing FAST:   0%|          | 9/5000 [02:19<22:39:20, 16.34s/it]Gap-aware fix existing FAST:   0%|          | 10/5000 [02:30<20:31:59, 14.81s/it]Gap-aware fix existing FAST:   0%|          | 11/5000 [02:44<20:05:22, 14.50s/it]Gap-aware fix existing FAST:   0%|          | 12/5000 [02:59<20:26:48, 14.76s/it]Gap-aware fix existing FAST:   0%|          | 13/5000 [03:14<20:16:06, 14.63s/it]

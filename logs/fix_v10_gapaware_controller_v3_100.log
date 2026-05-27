@@ -1,0 +1,131 @@
+nohup: ignoring input
+[INFO] Loaded rows: 100
+[INFO] Already done: 0
+[INFO] Pending: 100
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed100_gpt4omini_cot_v10_gapaware_controller_v3.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 gapaware controller v3:   0%|          | 0/100 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:   1%|          | 1/100 [00:27<44:57, 27.25s/it][ONE] sid=fixed5000_00001_orig_3591 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=15 main=13 backup=0 Q=0.8103787878787879
+v10 gapaware controller v3:   2%|▏         | 2/100 [00:55<45:49, 28.05s/it][ONE] sid=fixed5000_00002_orig_29325 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=4 backup=1 Q=0.798235294117647
+v10 gapaware controller v3:   3%|▎         | 3/100 [01:15<39:20, 24.34s/it][ONE] sid=fixed5000_00003_orig_15918 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.7160766101595036
+v10 gapaware controller v3:   4%|▍         | 4/100 [01:41<39:53, 24.94s/it][ONE] sid=fixed5000_00004_orig_38942 changed=True type=step_split reason=best_main_candidate tcand=5 main=2 backup=0 Q=0.7840714285714285
+[INFO] flushed 5 rows
+v10 gapaware controller v3:   5%|▌         | 5/100 [02:07<40:07, 25.34s/it][ONE] sid=fixed5000_00005_orig_6599 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=4 backup=0 Q=0.8126422764227642
+v10 gapaware controller v3:   6%|▌         | 6/100 [02:30<38:26, 24.54s/it][ONE] sid=fixed5000_00006_orig_11738 changed=True type=local_correction reason=best_main_candidate tcand=15 main=8 backup=4 Q=0.7944729865145216
+v10 gapaware controller v3:   7%|▋         | 7/100 [03:03<42:06, 27.16s/it][ONE] sid=fixed5000_00007_orig_31620 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:   8%|▊         | 8/100 [03:30<41:32, 27.09s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=local_clarification reason=best_main_candidate tcand=15 main=9 backup=2 Q=0.7995390070921986
+v10 gapaware controller v3:   9%|▉         | 9/100 [04:02<43:38, 28.78s/it][ONE] sid=fixed5000_00009_orig_2369 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=3 backup=0 Q=0.8109887005649717
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  10%|█         | 10/100 [04:31<43:02, 28.70s/it][ONE] sid=fixed5000_00010_orig_37478 changed=True type=local_correction reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.8215853658536585
+v10 gapaware controller v3:  11%|█         | 11/100 [04:53<39:45, 26.80s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  12%|█▏        | 12/100 [05:13<36:10, 24.66s/it][ONE] sid=fixed5000_00012_orig_34780 changed=True type=local_correction reason=best_main_candidate tcand=10 main=7 backup=1 Q=0.8143103448275862
+v10 gapaware controller v3:  13%|█▎        | 13/100 [05:35<34:33, 23.84s/it][ONE] sid=fixed5000_00013_orig_3257 changed=True type=step_split reason=best_main_candidate tcand=5 main=3 backup=2 Q=0.5739011482094881
+v10 gapaware controller v3:  14%|█▍        | 14/100 [06:02<35:28, 24.76s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  15%|█▌        | 15/100 [06:30<36:21, 25.66s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=local_correction reason=best_main_candidate tcand=5 main=4 backup=1 Q=0.830198256327368
+v10 gapaware controller v3:  16%|█▌        | 16/100 [06:57<36:48, 26.29s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=local_correction reason=best_main_candidate tcand=10 main=7 backup=3 Q=0.8079044182144978
+v10 gapaware controller v3:  17%|█▋        | 17/100 [07:36<41:21, 29.89s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  18%|█▊        | 18/100 [08:11<42:59, 31.46s/it][ONE] sid=fixed5000_00018_orig_30572 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.7829424349261672
+v10 gapaware controller v3:  19%|█▉        | 19/100 [08:47<44:22, 32.88s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  20%|██        | 20/100 [09:15<41:46, 31.33s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  21%|██        | 21/100 [09:36<37:21, 28.37s/it][ONE] sid=fixed5000_00021_orig_23160 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=3 backup=0 Q=0.8190425531914893
+v10 gapaware controller v3:  22%|██▏       | 22/100 [09:57<33:54, 26.09s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  23%|██▎       | 23/100 [10:18<31:34, 24.60s/it][ONE] sid=fixed5000_00023_orig_29781 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  24%|██▍       | 24/100 [10:38<29:22, 23.19s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  25%|██▌       | 25/100 [10:57<27:38, 22.11s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  26%|██▌       | 26/100 [11:16<25:56, 21.04s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  27%|██▋       | 27/100 [11:39<26:23, 21.69s/it][ONE] sid=fixed5000_00027_orig_8003 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  28%|██▊       | 28/100 [12:00<25:40, 21.40s/it][ONE] sid=fixed5000_00028_orig_4171 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  29%|██▉       | 29/100 [12:21<25:05, 21.21s/it][ONE] sid=fixed5000_00029_orig_34333 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  30%|███       | 30/100 [12:41<24:16, 20.80s/it][ONE] sid=fixed5000_00030_orig_43918 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  31%|███       | 31/100 [12:59<23:14, 20.21s/it][ONE] sid=fixed5000_00031_orig_40257 changed=True type=local_correction reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.8253881953923401
+v10 gapaware controller v3:  32%|███▏      | 32/100 [13:21<23:16, 20.53s/it][ONE] sid=fixed5000_00032_orig_2795 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  33%|███▎      | 33/100 [13:42<23:03, 20.65s/it][ONE] sid=fixed5000_00033_orig_4107 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  34%|███▍      | 34/100 [14:07<24:11, 22.00s/it][ONE] sid=fixed5000_00034_orig_18124 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=10 backup=0 Q=0.8132608695652174
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  35%|███▌      | 35/100 [14:31<24:29, 22.61s/it][ONE] sid=fixed5000_00035_orig_30312 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  36%|███▌      | 36/100 [14:51<23:20, 21.89s/it][ONE] sid=fixed5000_00036_orig_40328 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  37%|███▋      | 37/100 [15:09<21:52, 20.83s/it][ONE] sid=fixed5000_00037_orig_3050 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  38%|███▊      | 38/100 [15:28<21:00, 20.32s/it][ONE] sid=fixed5000_00038_orig_39747 changed=True type=bridge_insert reason=best_main_candidate tcand=5 main=2 backup=0 Q=0.5957971176793322
+v10 gapaware controller v3:  39%|███▉      | 39/100 [15:48<20:26, 20.10s/it][ONE] sid=fixed5000_00039_orig_25018 changed=True type=bridge_insert reason=best_main_candidate tcand=10 main=2 backup=3 Q=0.6323571428571427
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  40%|████      | 40/100 [16:16<22:21, 22.35s/it][ONE] sid=fixed5000_00040_orig_17505 changed=True type=local_correction reason=best_main_candidate tcand=5 main=4 backup=0 Q=0.7992857142857143
+v10 gapaware controller v3:  41%|████      | 41/100 [16:38<22:00, 22.38s/it][ONE] sid=fixed5000_00041_orig_7859 changed=True type=local_clarification reason=best_main_candidate tcand=10 main=8 backup=0 Q=0.8118145161290322
+v10 gapaware controller v3:  42%|████▏     | 42/100 [17:01<21:45, 22.51s/it][ONE] sid=fixed5000_00042_orig_19911 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=10 backup=0 Q=0.8117932489451477
+v10 gapaware controller v3:  43%|████▎     | 43/100 [17:27<22:32, 23.73s/it][ONE] sid=fixed5000_00043_orig_8329 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  44%|████▍     | 44/100 [17:46<20:37, 22.09s/it][ONE] sid=fixed5000_00044_orig_37297 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  45%|████▌     | 45/100 [18:04<19:16, 21.03s/it][ONE] sid=fixed5000_00045_orig_14981 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  46%|████▌     | 46/100 [18:27<19:24, 21.56s/it][ONE] sid=fixed5000_00046_orig_3706 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  47%|████▋     | 47/100 [18:45<17:58, 20.35s/it][ONE] sid=fixed5000_00047_orig_20020 changed=True type=local_correction reason=best_main_candidate tcand=5 main=4 backup=0 Q=0.6802286918081406
+v10 gapaware controller v3:  48%|████▊     | 48/100 [19:07<18:17, 21.11s/it][ONE] sid=fixed5000_00048_orig_14165 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  49%|████▉     | 49/100 [19:31<18:27, 21.71s/it][ONE] sid=fixed5000_00049_orig_16638 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  50%|█████     | 50/100 [19:48<16:59, 20.39s/it][ONE] sid=fixed5000_00050_orig_11239 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  51%|█████     | 51/100 [20:04<15:33, 19.05s/it][ONE] sid=fixed5000_00051_orig_31738 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=4 backup=0 Q=0.8082142857142857
+v10 gapaware controller v3:  52%|█████▏    | 52/100 [20:36<18:25, 23.04s/it][ONE] sid=fixed5000_00052_orig_632 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  53%|█████▎    | 53/100 [20:56<17:12, 21.96s/it][ONE] sid=fixed5000_00053_orig_10943 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  54%|█████▍    | 54/100 [21:16<16:22, 21.36s/it][ONE] sid=fixed5000_00054_orig_10817 changed=True type=bridge_insert reason=best_main_candidate tcand=10 main=10 backup=0 Q=0.6460934065934065
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  55%|█████▌    | 55/100 [21:39<16:34, 22.10s/it][ONE] sid=fixed5000_00055_orig_18668 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  56%|█████▌    | 56/100 [21:55<14:43, 20.07s/it][ONE] sid=fixed5000_00056_orig_8784 changed=True type=local_clarification reason=best_main_candidate tcand=5 main=3 backup=1 Q=0.796038961038961
+v10 gapaware controller v3:  57%|█████▋    | 57/100 [22:24<16:25, 22.92s/it][ONE] sid=fixed5000_00057_orig_3347 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=8 backup=1 Q=0.8158917197452229
+v10 gapaware controller v3:  58%|█████▊    | 58/100 [22:50<16:36, 23.73s/it][ONE] sid=fixed5000_00058_orig_5152 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  59%|█████▉    | 59/100 [23:19<17:15, 25.25s/it][ONE] sid=fixed5000_00059_orig_37972 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  60%|██████    | 60/100 [23:40<15:57, 23.94s/it][ONE] sid=fixed5000_00060_orig_15610 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  61%|██████    | 61/100 [23:56<14:02, 21.61s/it][ONE] sid=fixed5000_00061_orig_21454 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  62%|██████▏   | 62/100 [24:15<13:13, 20.88s/it][ONE] sid=fixed5000_00062_orig_41038 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=2 backup=1 Q=0.4898461538461539
+v10 gapaware controller v3:  63%|██████▎   | 63/100 [24:39<13:24, 21.74s/it][ONE] sid=fixed5000_00063_orig_14566 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=15 main=15 backup=0 Q=0.808542413381123
+v10 gapaware controller v3:  64%|██████▍   | 64/100 [25:02<13:14, 22.06s/it][ONE] sid=fixed5000_00064_orig_18911 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  65%|██████▌   | 65/100 [25:18<11:50, 20.31s/it][ONE] sid=fixed5000_00065_orig_35183 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  66%|██████▌   | 66/100 [25:56<14:34, 25.72s/it][ONE] sid=fixed5000_00066_orig_30963 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  67%|██████▋   | 67/100 [26:13<12:44, 23.17s/it][ONE] sid=fixed5000_00067_orig_25542 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  68%|██████▊   | 68/100 [26:36<12:18, 23.08s/it][ONE] sid=fixed5000_00068_orig_19001 changed=True type=step_split reason=best_main_candidate tcand=5 main=2 backup=1 Q=0.8025
+v10 gapaware controller v3:  69%|██████▉   | 69/100 [27:00<12:04, 23.38s/it][ONE] sid=fixed5000_00069_orig_17514 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  70%|███████   | 70/100 [27:22<11:24, 22.81s/it][ONE] sid=fixed5000_00070_orig_37379 changed=True type=bridge_insert reason=best_main_candidate tcand=10 main=2 backup=1 Q=0.5885355943260853
+v10 gapaware controller v3:  71%|███████   | 71/100 [27:50<11:45, 24.32s/it][ONE] sid=fixed5000_00071_orig_39447 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  72%|███████▏  | 72/100 [28:12<11:08, 23.88s/it][ONE] sid=fixed5000_00072_orig_24661 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  73%|███████▎  | 73/100 [28:37<10:50, 24.09s/it][ONE] sid=fixed5000_00073_orig_16788 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  74%|███████▍  | 74/100 [29:00<10:21, 23.89s/it][ONE] sid=fixed5000_00074_orig_8727 changed=False type=keep reason=no_valid_candidate tcand=5 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  75%|███████▌  | 75/100 [29:22<09:41, 23.26s/it][ONE] sid=fixed5000_00075_orig_23937 changed=True type=local_clarification reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.8187662337662338
+v10 gapaware controller v3:  76%|███████▌  | 76/100 [29:44<09:04, 22.67s/it][ONE] sid=fixed5000_00076_orig_385 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=15 main=13 backup=2 Q=0.8508768822174939
+v10 gapaware controller v3:  77%|███████▋  | 77/100 [30:09<08:58, 23.41s/it][ONE] sid=fixed5000_00077_orig_5671 changed=True type=local_clarification reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.8555701754385964
+v10 gapaware controller v3:  78%|███████▊  | 78/100 [30:31<08:30, 23.18s/it][ONE] sid=fixed5000_00078_orig_39790 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  79%|███████▉  | 79/100 [30:51<07:43, 22.07s/it][ONE] sid=fixed5000_00079_orig_35159 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  80%|████████  | 80/100 [31:14<07:27, 22.37s/it][ONE] sid=fixed5000_00080_orig_24359 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  81%|████████  | 81/100 [31:36<07:01, 22.17s/it][ONE] sid=fixed5000_00081_orig_32929 changed=True type=local_clarification reason=best_main_candidate tcand=10 main=7 backup=3 Q=0.8034090909090909
+v10 gapaware controller v3:  82%|████████▏ | 82/100 [32:01<06:57, 23.21s/it][ONE] sid=fixed5000_00082_orig_9063 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.8261347517730496
+v10 gapaware controller v3:  83%|████████▎ | 83/100 [32:23<06:28, 22.88s/it][ONE] sid=fixed5000_00083_orig_35921 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  84%|████████▍ | 84/100 [32:46<06:06, 22.89s/it][ONE] sid=fixed5000_00084_orig_14444 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=3 backup=1 Q=0.8083009708737864
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  85%|████████▌ | 85/100 [33:06<05:30, 22.05s/it][ONE] sid=fixed5000_00085_orig_29488 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  86%|████████▌ | 86/100 [33:24<04:50, 20.77s/it][ONE] sid=fixed5000_00086_orig_28674 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.6557916410404154
+v10 gapaware controller v3:  87%|████████▋ | 87/100 [33:46<04:33, 21.01s/it][ONE] sid=fixed5000_00087_orig_23251 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  88%|████████▊ | 88/100 [34:08<04:15, 21.31s/it][ONE] sid=fixed5000_00088_orig_32350 changed=True type=bridge_insert reason=best_main_candidate tcand=5 main=2 backup=1 Q=0.5570631371582307
+v10 gapaware controller v3:  89%|████████▉ | 89/100 [34:30<03:57, 21.56s/it][ONE] sid=fixed5000_00089_orig_10456 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  90%|█████████ | 90/100 [34:53<03:39, 21.97s/it][ONE] sid=fixed5000_00090_orig_38361 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  91%|█████████ | 91/100 [35:10<03:06, 20.68s/it][ONE] sid=fixed5000_00091_orig_34032 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=5 main=4 backup=0 Q=0.811923076923077
+v10 gapaware controller v3:  92%|█████████▏| 92/100 [35:27<02:35, 19.47s/it][ONE] sid=fixed5000_00092_orig_16090 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  93%|█████████▎| 93/100 [35:46<02:14, 19.26s/it][ONE] sid=fixed5000_00093_orig_8901 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  94%|█████████▍| 94/100 [36:05<01:55, 19.30s/it][ONE] sid=fixed5000_00094_orig_32559 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=15 main=14 backup=0 Q=0.697378343729409
+[INFO] flushed 5 rows
+v10 gapaware controller v3:  95%|█████████▌| 95/100 [36:39<01:58, 23.69s/it][ONE] sid=fixed5000_00095_orig_43060 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=9 backup=0 Q=0.8066494845360824
+v10 gapaware controller v3:  96%|█████████▌| 96/100 [37:12<01:45, 26.31s/it][ONE] sid=fixed5000_00096_orig_6971 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=10 main=5 backup=1 Q=0.6896451754180276
+v10 gapaware controller v3:  97%|█████████▋| 97/100 [37:43<01:23, 27.76s/it][ONE] sid=fixed5000_00097_orig_27742 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 gapaware controller v3:  98%|█████████▊| 98/100 [38:07<00:53, 26.58s/it][ONE] sid=fixed5000_00098_orig_26402 changed=True type=local_correction reason=best_main_candidate tcand=5 main=5 backup=0 Q=0.6486101322510516
+v10 gapaware controller v3:  99%|█████████▉| 99/100 [38:35<00:27, 27.11s/it][ONE] sid=fixed5000_00099_orig_1729 changed=True type=local_clarification reason=best_main_candidate tcand=15 main=11 backup=1 Q=0.8177586206896552
+[INFO] flushed 5 rows
+v10 gapaware controller v3: 100%|██████████| 100/100 [39:09<00:00, 29.16s/it]v10 gapaware controller v3: 100%|██████████| 100/100 [39:09<00:00, 23.49s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_fixed100_gpt4omini_cot_v10_gapaware_controller_v3.jsonl

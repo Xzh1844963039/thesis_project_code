@@ -1,0 +1,131 @@
+nohup: ignoring input
+[INFO] Loaded rows: 100
+[INFO] Already done: 0
+[INFO] Pending: 100
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_random100_seed20260428_fixed_v10_gapaware_controller_v99_final_quality.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 final-quality:   0%|          | 0/100 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_04025_orig_30420 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:   1%|          | 1/100 [00:39<1:04:25, 39.04s/it][ONE] sid=fixed5000_01604_orig_868 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:   2%|▏         | 2/100 [01:24<1:09:58, 42.84s/it][ONE] sid=fixed5000_00961_orig_38473 changed=True type=local_clarification reason=best_backup_candidate tcand=12 main=0 backup=1 Q=0.48845555555555553
+v10 final-quality:   3%|▎         | 3/100 [02:08<1:10:10, 43.41s/it][ONE] sid=fixed5000_01149_orig_17348 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:   4%|▍         | 4/100 [02:40<1:01:53, 38.68s/it][ONE] sid=fixed5000_01647_orig_12900 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=4 main=2 backup=0 Q=0.5477533110349622
+[INFO] flushed 5 rows
+v10 final-quality:   5%|▌         | 5/100 [03:20<1:02:03, 39.19s/it][ONE] sid=fixed5000_03166_orig_25659 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:   6%|▌         | 6/100 [03:56<59:58, 38.28s/it]  [ONE] sid=fixed5000_01576_orig_7464 changed=True type=step_split reason=best_main_candidate tcand=8 main=2 backup=1 Q=0.8183982443694073
+v10 final-quality:   7%|▋         | 7/100 [04:27<55:43, 35.95s/it][ONE] sid=fixed5000_00111_orig_13655 changed=True type=local_clarification reason=best_main_candidate tcand=20 main=1 backup=0 Q=0.5044463362068965
+v10 final-quality:   8%|▊         | 8/100 [05:00<53:38, 34.99s/it][ONE] sid=fixed5000_02993_orig_31658 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:   9%|▉         | 9/100 [05:32<51:21, 33.87s/it][ONE] sid=fixed5000_00671_orig_33501 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  10%|█         | 10/100 [06:06<50:53, 33.92s/it][ONE] sid=fixed5000_02022_orig_19244 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  11%|█         | 11/100 [06:40<50:29, 34.04s/it][ONE] sid=fixed5000_03975_orig_6412 changed=True type=step_split reason=best_main_candidate tcand=8 main=1 backup=1 Q=0.5425046546546546
+v10 final-quality:  12%|█▏        | 12/100 [07:15<50:13, 34.25s/it][ONE] sid=fixed5000_04578_orig_13437 changed=True type=local_clarification reason=best_main_candidate tcand=4 main=1 backup=1 Q=0.5569050369222093
+v10 final-quality:  13%|█▎        | 13/100 [07:50<50:05, 34.54s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  14%|█▍        | 14/100 [08:19<47:02, 32.82s/it][ONE] sid=fixed5000_04320_orig_41219 changed=False type=keep reason=no_valid_candidate tcand=15 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  15%|█▌        | 15/100 [08:52<46:44, 33.00s/it][ONE] sid=fixed5000_04516_orig_20306 changed=True type=bridge_insert reason=best_main_candidate tcand=4 main=2 backup=0 Q=0.6805885483184335
+v10 final-quality:  16%|█▌        | 16/100 [09:34<50:01, 35.73s/it][ONE] sid=fixed5000_02587_orig_32418 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  17%|█▋        | 17/100 [10:08<48:29, 35.05s/it][ONE] sid=fixed5000_03108_orig_36967 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  18%|█▊        | 18/100 [10:43<47:50, 35.01s/it][ONE] sid=fixed5000_01459_orig_3193 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:  19%|█▉        | 19/100 [11:15<46:01, 34.09s/it][ONE] sid=fixed5000_04254_orig_16749 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  20%|██        | 20/100 [11:49<45:37, 34.22s/it][ONE] sid=fixed5000_01667_orig_24277 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  21%|██        | 21/100 [12:24<45:20, 34.43s/it][ONE] sid=fixed5000_03924_orig_31328 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  22%|██▏       | 22/100 [13:01<45:51, 35.28s/it][ONE] sid=fixed5000_01745_orig_31825 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  23%|██▎       | 23/100 [13:36<44:58, 35.05s/it][ONE] sid=fixed5000_02445_orig_40018 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=2 backup=0 Q=0.5152481315581964
+v10 final-quality:  24%|██▍       | 24/100 [14:03<41:19, 32.63s/it][ONE] sid=fixed5000_01949_orig_7086 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  25%|██▌       | 25/100 [14:37<41:33, 33.24s/it][ONE] sid=fixed5000_00493_orig_28406 changed=False type=keep reason=no_valid_candidate tcand=16 main=0 backup=0 Q=None
+v10 final-quality:  26%|██▌       | 26/100 [15:10<40:50, 33.12s/it][ONE] sid=fixed5000_01464_orig_747 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  27%|██▋       | 27/100 [15:46<41:07, 33.80s/it][ONE] sid=fixed5000_02794_orig_32965 changed=False type=keep reason=no_valid_candidate tcand=16 main=0 backup=0 Q=None
+v10 final-quality:  28%|██▊       | 28/100 [16:18<40:05, 33.41s/it][ONE] sid=fixed5000_04199_orig_36087 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=5 backup=2 Q=0.7830915319072761
+v10 final-quality:  29%|██▉       | 29/100 [17:00<42:39, 36.04s/it][ONE] sid=fixed5000_02820_orig_32219 changed=False type=keep reason=safety_revert_latex_unbalanced tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  30%|███       | 30/100 [17:42<44:00, 37.72s/it][ONE] sid=fixed5000_01611_orig_4526 changed=True type=step_split reason=best_main_candidate tcand=8 main=1 backup=1 Q=0.49741834268790786
+v10 final-quality:  31%|███       | 31/100 [18:27<45:53, 39.90s/it][ONE] sid=fixed5000_01268_orig_42153 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  32%|███▏      | 32/100 [19:03<43:50, 38.68s/it][ONE] sid=fixed5000_04452_orig_26961 changed=True type=local_clarification reason=best_main_candidate tcand=4 main=1 backup=1 Q=0.5183620154289821
+v10 final-quality:  33%|███▎      | 33/100 [19:38<42:06, 37.70s/it][ONE] sid=fixed5000_04500_orig_11479 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:  34%|███▍      | 34/100 [20:10<39:31, 35.94s/it][ONE] sid=fixed5000_03333_orig_36608 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  35%|███▌      | 35/100 [20:43<37:50, 34.92s/it][ONE] sid=fixed5000_01684_orig_3698 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  36%|███▌      | 36/100 [21:18<37:23, 35.06s/it][ONE] sid=fixed5000_01981_orig_23681 changed=False type=keep reason=no_valid_candidate tcand=3 main=0 backup=0 Q=None
+v10 final-quality:  37%|███▋      | 37/100 [21:58<38:14, 36.42s/it][ONE] sid=fixed5000_02219_orig_16455 changed=True type=step_split reason=best_main_candidate tcand=4 main=2 backup=0 Q=0.7003528396985758
+v10 final-quality:  38%|███▊      | 38/100 [22:32<36:58, 35.78s/it][ONE] sid=fixed5000_01275_orig_9635 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  39%|███▉      | 39/100 [23:08<36:37, 36.02s/it][ONE] sid=fixed5000_00244_orig_4493 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  40%|████      | 40/100 [23:41<34:59, 34.98s/it][ONE] sid=fixed5000_01223_orig_11977 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  41%|████      | 41/100 [24:12<33:13, 33.79s/it][ONE] sid=fixed5000_04628_orig_39842 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:  42%|████▏     | 42/100 [24:49<33:33, 34.72s/it][ONE] sid=fixed5000_00091_orig_34032 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  43%|████▎     | 43/100 [25:23<32:41, 34.41s/it][ONE] sid=fixed5000_00774_orig_42509 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  44%|████▍     | 44/100 [25:44<28:24, 30.43s/it][ONE] sid=fixed5000_02203_orig_9437 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  45%|████▌     | 45/100 [26:22<29:56, 32.65s/it][ONE] sid=fixed5000_01475_orig_6755 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  46%|████▌     | 46/100 [26:55<29:32, 32.82s/it][ONE] sid=fixed5000_02981_orig_9828 changed=True type=safe_minimal_clarification reason=best_fallback_balanced_candidate tcand=8 main=0 backup=0 Q=0.6365323422021236
+v10 final-quality:  47%|████▋     | 47/100 [27:37<31:26, 35.60s/it][ONE] sid=fixed5000_04484_orig_9765 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  48%|████▊     | 48/100 [28:16<31:52, 36.78s/it][ONE] sid=fixed5000_02745_orig_34965 changed=False type=keep reason=no_valid_candidate tcand=20 main=0 backup=0 Q=None
+v10 final-quality:  49%|████▉     | 49/100 [28:46<29:29, 34.70s/it][ONE] sid=fixed5000_01439_orig_5443 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  50%|█████     | 50/100 [29:19<28:31, 34.23s/it][ONE] sid=fixed5000_00265_orig_43434 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  51%|█████     | 51/100 [29:52<27:26, 33.60s/it][ONE] sid=fixed5000_02320_orig_17983 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  52%|█████▏    | 52/100 [30:22<26:08, 32.67s/it][ONE] sid=fixed5000_04265_orig_41017 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:  53%|█████▎    | 53/100 [30:49<24:12, 30.90s/it][ONE] sid=fixed5000_03448_orig_3835 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  54%|█████▍    | 54/100 [31:25<25:00, 32.62s/it][ONE] sid=fixed5000_01935_orig_38027 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  55%|█████▌    | 55/100 [31:50<22:33, 30.07s/it][ONE] sid=fixed5000_04383_orig_25417 changed=True type=local_clarification reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.5057608433339891
+v10 final-quality:  56%|█████▌    | 56/100 [32:27<23:46, 32.41s/it][ONE] sid=fixed5000_03195_orig_11887 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  57%|█████▋    | 57/100 [32:59<23:08, 32.28s/it][ONE] sid=fixed5000_03163_orig_13210 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=8 main=2 backup=1 Q=0.684535763244114
+v10 final-quality:  58%|█████▊    | 58/100 [33:40<24:18, 34.74s/it][ONE] sid=fixed5000_04699_orig_5395 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  59%|█████▉    | 59/100 [34:10<22:53, 33.50s/it][ONE] sid=fixed5000_04611_orig_14472 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  60%|██████    | 60/100 [34:47<22:53, 34.33s/it][ONE] sid=fixed5000_00680_orig_12853 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  61%|██████    | 61/100 [35:13<20:48, 32.00s/it][ONE] sid=fixed5000_02804_orig_10477 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  62%|██████▏   | 62/100 [35:46<20:22, 32.18s/it][ONE] sid=fixed5000_03537_orig_3340 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=16 main=3 backup=0 Q=0.5878140927085969
+v10 final-quality:  63%|██████▎   | 63/100 [36:19<20:01, 32.48s/it][ONE] sid=fixed5000_01081_orig_15238 changed=True type=local_clarification reason=best_main_candidate tcand=20 main=2 backup=0 Q=0.5694282809002291
+v10 final-quality:  64%|██████▍   | 64/100 [36:50<19:13, 32.05s/it][ONE] sid=fixed5000_00503_orig_30297 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  65%|██████▌   | 65/100 [37:22<18:43, 32.10s/it][ONE] sid=fixed5000_00249_orig_38494 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  66%|██████▌   | 66/100 [37:52<17:44, 31.31s/it][ONE] sid=fixed5000_01923_orig_37389 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  67%|██████▋   | 67/100 [38:29<18:11, 33.06s/it][ONE] sid=fixed5000_01916_orig_35802 changed=False type=keep reason=no_valid_candidate tcand=3 main=0 backup=0 Q=None
+v10 final-quality:  68%|██████▊   | 68/100 [39:11<19:05, 35.81s/it][ONE] sid=fixed5000_04459_orig_39789 changed=True type=local_clarification reason=best_main_candidate tcand=4 main=1 backup=0 Q=0.4914606060606061
+v10 final-quality:  69%|██████▉   | 69/100 [39:50<18:55, 36.63s/it][ONE] sid=fixed5000_04001_orig_13506 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  70%|███████   | 70/100 [40:22<17:37, 35.26s/it][ONE] sid=fixed5000_01084_orig_41326 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=2 backup=0 Q=0.7161021376995363
+v10 final-quality:  71%|███████   | 71/100 [41:02<17:45, 36.75s/it][ONE] sid=fixed5000_00962_orig_42783 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  72%|███████▏  | 72/100 [41:39<17:09, 36.77s/it][ONE] sid=fixed5000_04984_orig_28838 changed=True type=local_clarification reason=best_main_candidate tcand=16 main=3 backup=0 Q=0.8797181818181817
+v10 final-quality:  73%|███████▎  | 73/100 [42:21<17:16, 38.37s/it][ONE] sid=fixed5000_04671_orig_35919 changed=True type=local_clarification reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.4297001821883138
+v10 final-quality:  74%|███████▍  | 74/100 [43:01<16:47, 38.74s/it][ONE] sid=fixed5000_04022_orig_11824 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  75%|███████▌  | 75/100 [43:37<15:47, 37.91s/it][ONE] sid=fixed5000_02058_orig_29851 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=1 backup=1 Q=0.3958368413365567
+v10 final-quality:  76%|███████▌  | 76/100 [44:08<14:19, 35.82s/it][ONE] sid=fixed5000_01428_orig_16687 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  77%|███████▋  | 77/100 [44:39<13:15, 34.60s/it][ONE] sid=fixed5000_00847_orig_702 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-quality:  78%|███████▊  | 78/100 [45:17<13:00, 35.46s/it][ONE] sid=fixed5000_02696_orig_5942 changed=True type=local_clarification reason=best_main_candidate tcand=8 main=1 backup=0 Q=0.6320492762315154
+v10 final-quality:  79%|███████▉  | 79/100 [45:57<12:57, 37.01s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=local_clarification reason=best_main_candidate tcand=8 main=2 backup=0 Q=0.7537865335754217
+[INFO] flushed 5 rows
+v10 final-quality:  80%|████████  | 80/100 [46:42<13:04, 39.22s/it][ONE] sid=fixed5000_01942_orig_32583 changed=True type=step_split reason=best_main_candidate tcand=19 main=1 backup=2 Q=0.6910515257395761
+v10 final-quality:  81%|████████  | 81/100 [47:11<11:27, 36.16s/it][ONE] sid=fixed5000_03798_orig_22779 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  82%|████████▏ | 82/100 [47:52<11:20, 37.79s/it][ONE] sid=fixed5000_02664_orig_313 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  83%|████████▎ | 83/100 [48:31<10:44, 37.93s/it][ONE] sid=fixed5000_04289_orig_913 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  84%|████████▍ | 84/100 [49:10<10:14, 38.42s/it][ONE] sid=fixed5000_01173_orig_37164 changed=True type=local_clarification reason=best_backup_candidate tcand=8 main=0 backup=1 Q=0.45627954360627454
+[INFO] flushed 5 rows
+v10 final-quality:  85%|████████▌ | 85/100 [49:52<09:52, 39.49s/it][ONE] sid=fixed5000_00554_orig_35502 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  86%|████████▌ | 86/100 [50:29<09:00, 38.60s/it][ONE] sid=fixed5000_04598_orig_19885 changed=False type=keep reason=no_valid_candidate tcand=20 main=0 backup=0 Q=None
+v10 final-quality:  87%|████████▋ | 87/100 [51:07<08:21, 38.60s/it][ONE] sid=fixed5000_01631_orig_13120 changed=False type=keep reason=safety_revert_latex_unbalanced tcand=4 main=0 backup=0 Q=None
+v10 final-quality:  88%|████████▊ | 88/100 [51:47<07:47, 38.94s/it][ONE] sid=fixed5000_03271_orig_19474 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  89%|████████▉ | 89/100 [52:23<06:58, 38.06s/it][ONE] sid=fixed5000_00240_orig_5533 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  90%|█████████ | 90/100 [53:04<06:28, 38.83s/it][ONE] sid=fixed5000_02736_orig_4050 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  91%|█████████ | 91/100 [53:50<06:10, 41.18s/it][ONE] sid=fixed5000_04126_orig_29685 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-quality:  92%|█████████▏| 92/100 [54:26<05:16, 39.62s/it][ONE] sid=fixed5000_03654_orig_3945 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-quality:  93%|█████████▎| 93/100 [55:04<04:32, 38.98s/it][ONE] sid=fixed5000_04243_orig_22876 changed=True type=local_clarification reason=best_main_candidate tcand=4 main=3 backup=0 Q=0.7424565097124307
+v10 final-quality:  94%|█████████▍| 94/100 [55:46<03:58, 39.82s/it][ONE] sid=fixed5000_04282_orig_727 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality:  95%|█████████▌| 95/100 [56:25<03:18, 39.61s/it][ONE] sid=fixed5000_04743_orig_2505 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=2 backup=1 Q=0.6400929278044449
+v10 final-quality:  96%|█████████▌| 96/100 [56:59<02:31, 37.96s/it][ONE] sid=fixed5000_04599_orig_27570 changed=False type=keep reason=no_valid_candidate tcand=16 main=0 backup=0 Q=None
+v10 final-quality:  97%|█████████▋| 97/100 [57:33<01:50, 36.94s/it][ONE] sid=fixed5000_03878_orig_44739 changed=True type=step_split reason=best_main_candidate tcand=20 main=1 backup=0 Q=0.40654635522633803
+v10 final-quality:  98%|█████████▊| 98/100 [58:14<01:16, 38.11s/it][ONE] sid=fixed5000_02905_orig_22711 changed=False type=keep reason=no_valid_candidate tcand=16 main=0 backup=0 Q=None
+v10 final-quality:  99%|█████████▉| 99/100 [58:48<00:36, 36.69s/it][ONE] sid=fixed5000_02645_orig_27503 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-quality: 100%|██████████| 100/100 [59:26<00:00, 37.20s/it]v10 final-quality: 100%|██████████| 100/100 [59:26<00:00, 35.66s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_random100_seed20260428_fixed_v10_gapaware_controller_v99_final_quality.jsonl

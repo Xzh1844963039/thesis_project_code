@@ -1,0 +1,273 @@
+nohup: ignoring input
+W0430 16:28:13.537000 140595452347008 torch/distributed/run.py:757] 
+W0430 16:28:13.537000 140595452347008 torch/distributed/run.py:757] *****************************************
+W0430 16:28:13.537000 140595452347008 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0430 16:28:13.537000 140595452347008 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.82s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.89s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.92s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.99s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.00s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.75s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.74s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.86s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.86s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.90s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.72s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.70s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.76s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.76s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.79s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.69s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.65s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.69s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.67s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.73s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.67s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.73s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.69s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.76s/it]
+tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 1/5000 [00:02<3:15:33,  2.35s/ examples]tokenizing (num_proc=8):   2%|▏         | 82/5000 [00:02<01:47, 45.56 examples/s] tokenizing (num_proc=8):   7%|▋         | 351/5000 [00:02<00:19, 237.03 examples/s]tokenizing (num_proc=8):  11%|█▏        | 566/5000 [00:02<00:10, 415.58 examples/s]tokenizing (num_proc=8):  17%|█▋        | 839/5000 [00:02<00:06, 687.38 examples/s]tokenizing (num_proc=8):   0%|          | 3/5000 [00:02<1:08:03,  1.22 examples/s]tokenizing (num_proc=8):  24%|██▍       | 1193/5000 [00:02<00:03, 1096.46 examples/s]tokenizing (num_proc=8):  32%|███▏      | 1601/5000 [00:03<00:02, 1600.49 examples/s]tokenizing (num_proc=8):   2%|▏         | 77/5000 [00:02<02:04, 39.69 examples/s] tokenizing (num_proc=8):  39%|███▉      | 1969/5000 [00:03<00:01, 1995.95 examples/s]tokenizing (num_proc=8):   4%|▍         | 189/5000 [00:02<00:42, 113.22 examples/s]tokenizing (num_proc=8):  47%|████▋     | 2348/5000 [00:03<00:01, 2379.11 examples/s]tokenizing (num_proc=8):  13%|█▎        | 662/5000 [00:02<00:08, 523.51 examples/s]tokenizing (num_proc=8):  55%|█████▍    | 2731/5000 [00:03<00:00, 2709.27 examples/s]tokenizing (num_proc=8):  19%|█▉        | 951/5000 [00:02<00:05, 788.58 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 3092/5000 [00:03<00:00, 2920.96 examples/s]tokenizing (num_proc=8):  26%|██▌       | 1309/5000 [00:03<00:03, 1170.84 examples/s]tokenizing (num_proc=8):  70%|██████▉   | 3482/5000 [00:03<00:00, 3172.92 examples/s]tokenizing (num_proc=8):  34%|███▎      | 1685/5000 [00:03<00:02, 1591.10 examples/s]tokenizing (num_proc=8):  78%|███████▊  | 3878/5000 [00:03<00:00, 3360.73 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2075/5000 [00:03<00:01, 2024.22 examples/s]tokenizing (num_proc=8):  85%|████████▌ | 4256/5000 [00:03<00:00, 3299.96 examples/s]tokenizing (num_proc=8):   0%|          | 7/5000 [00:02<34:50,  2.39 examples/s]tokenizing (num_proc=8):  49%|████▉     | 2443/5000 [00:03<00:01, 2371.34 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 4628/5000 [00:03<00:00, 2823.52 examples/s]tokenizing (num_proc=8):  57%|█████▋    | 2840/5000 [00:03<00:00, 2732.05 examples/s]tokenizing (num_proc=8):   1%|          | 31/5000 [00:03<06:11, 13.37 examples/s]tokenizing (num_proc=8):  65%|██████▍   | 3227/5000 [00:03<00:00, 2988.17 examples/s]tokenizing (num_proc=8):   3%|▎         | 160/5000 [00:03<00:52, 92.23 examples/s]tokenizing (num_proc=8):  73%|███████▎  | 3642/5000 [00:03<00:00, 3283.68 examples/s]tokenizing (num_proc=8):   6%|▋         | 317/5000 [00:03<00:22, 211.06 examples/s]tokenizing (num_proc=8):  81%|████████  | 4057/5000 [00:03<00:00, 3495.24 examples/s]tokenizing (num_proc=8):   0%|          | 6/5000 [00:02<37:34,  2.21 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 4959/5000 [00:04<00:00, 1898.61 examples/s]tokenizing (num_proc=8):  15%|█▍        | 747/5000 [00:03<00:06, 625.67 examples/s]tokenizing (num_proc=8):  21%|██        | 1039/5000 [00:03<00:04, 915.32 examples/s]tokenizing (num_proc=8):  89%|████████▉ | 4460/5000 [00:03<00:00, 3256.87 examples/s]tokenizing (num_proc=8):   2%|▏         | 82/5000 [00:02<02:08, 38.15 examples/s]tokenizing (num_proc=8):  27%|██▋       | 1363/5000 [00:03<00:02, 1267.35 examples/s]tokenizing (num_proc=8):   3%|▎         | 163/5000 [00:03<00:55, 86.57 examples/s]tokenizing (num_proc=8):  35%|███▍      | 1734/5000 [00:03<00:01, 1698.55 examples/s]tokenizing (num_proc=8):  96%|█████████▋| 4818/5000 [00:04<00:00, 2287.53 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2117/5000 [00:03<00:01, 2121.46 examples/s]tokenizing (num_proc=8):   7%|▋         | 340/5000 [00:03<00:20, 223.17 examples/s]tokenizing (num_proc=8):  50%|█████     | 2507/5000 [00:03<00:00, 2500.76 examples/s]tokenizing (num_proc=8):  16%|█▌        | 787/5000 [00:03<00:06, 656.71 examples/s]tokenizing (num_proc=8):  58%|█████▊    | 2902/5000 [00:03<00:00, 2830.72 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1082/5000 [00:03<00:04, 949.53 examples/s]tokenizing (num_proc=8):   0%|          | 6/5000 [00:02<40:42,  2.04 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 3253/5000 [00:04<00:00, 2991.28 examples/s]tokenizing (num_proc=8):  28%|██▊       | 1385/5000 [00:03<00:02, 1268.84 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3623/5000 [00:04<00:00, 3156.21 examples/s]tokenizing (num_proc=8):  35%|███▌      | 1750/5000 [00:03<00:01, 1696.23 examples/s]tokenizing (num_proc=8):   3%|▎         | 131/5000 [00:03<01:24, 57.94 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2116/5000 [00:03<00:01, 2087.19 examples/s]tokenizing (num_proc=8):   8%|▊         | 400/5000 [00:03<00:21, 215.10 examples/s]tokenizing (num_proc=8):  80%|███████▉  | 3989/5000 [00:04<00:00, 2935.62 examples/s]tokenizing (num_proc=8):  50%|█████     | 2504/5000 [00:03<00:01, 2480.14 examples/s]tokenizing (num_proc=8):  13%|█▎        | 658/5000 [00:03<00:10, 401.18 examples/s]tokenizing (num_proc=8):  86%|████████▋ | 4320/5000 [00:04<00:00, 2937.27 examples/s]tokenizing (num_proc=8):  58%|█████▊    | 2890/5000 [00:03<00:00, 2807.31 examples/s]tokenizing (num_proc=8):  19%|█▉        | 955/5000 [00:03<00:06, 659.70 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 921.73 examples/s] 
+tokenizing (num_proc=8):  93%|█████████▎| 4651/5000 [00:04<00:00, 2648.68 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 3256/5000 [00:03<00:00, 2999.30 examples/s]tokenizing (num_proc=8):  26%|██▌       | 1300/5000 [00:03<00:03, 1008.16 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3617/5000 [00:04<00:00, 3135.13 examples/s]tokenizing (num_proc=8):  34%|███▍      | 1708/5000 [00:03<00:02, 1469.30 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2100/5000 [00:03<00:01, 1896.29 examples/s]tokenizing (num_proc=8):  80%|███████▉  | 3990/5000 [00:04<00:00, 3031.04 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 4940/5000 [00:04<00:00, 1782.55 examples/s]tokenizing (num_proc=8):  50%|████▉     | 2484/5000 [00:03<00:01, 2278.19 examples/s]tokenizing (num_proc=8):  87%|████████▋ | 4332/5000 [00:04<00:00, 2950.95 examples/s]tokenizing (num_proc=8):  57%|█████▊    | 2875/5000 [00:03<00:00, 2626.08 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 4659/5000 [00:04<00:00, 2636.90 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 3261/5000 [00:04<00:00, 2910.33 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 892.65 examples/s] 
+tokenizing (num_proc=8):  73%|███████▎  | 3635/5000 [00:04<00:00, 3114.01 examples/s]tokenizing (num_proc=8):  80%|████████  | 4021/5000 [00:04<00:00, 3209.14 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 4947/5000 [00:04<00:00, 2063.24 examples/s]tokenizing (num_proc=8):  88%|████████▊ | 4403/5000 [00:04<00:00, 3009.41 examples/s]tokenizing (num_proc=8):  95%|█████████▌| 4750/5000 [00:04<00:00, 2592.02 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:06<00:00, 805.51 examples/s] 
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:06<00:00, 820.66 examples/s] 
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:06<00:00, 824.16 examples/s] 
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:29:26,664] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:29:27,342] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-30 16:29:27,388] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:29:28,037] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-30 16:29:28,193] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+[2026-04-30 16:29:28,843] [INFO] [comm.py:637:init_distributed] cdb=None
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:29:29,003] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-30 16:29:29,181] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:29:29,648] [INFO] [comm.py:637:init_distributed] cdb=None
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-30 16:29:29,842] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-30 16:29:29,842] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+Detected kernel version 5.4.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank4]:     main()
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank4]:     trainer.train()
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank4]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank4]:     result = self._prepare_deepspeed(*args)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank4]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank4]:     engine = DeepSpeedEngine(args=args,
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 308, in __init__
+[rank4]:     self._configure_optimizer(optimizer, model_parameters)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1293, in _configure_optimizer
+[rank4]:     self.optimizer = self._configure_zero_optimizer(basic_optimizer)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1551, in _configure_zero_optimizer
+[rank4]:     optimizer = DeepSpeedZeroOptimizer(
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 539, in __init__
+[rank4]:     self.initialize_optimizer_states()
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 678, in initialize_optimizer_states
+[rank4]:     single_grad_partition = torch.zeros(int(self.partition_size[i]),
+[rank4]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.67 GiB. GPU  has a total capacity of 23.65 GiB of which 3.17 GiB is free. Including non-PyTorch memory, this process has 20.47 GiB memory in use. Of the allocated memory 19.91 GiB is allocated by PyTorch, and 1.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank0]:     main()
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank0]:     trainer.train()
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank0]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank0]:     result = self._prepare_deepspeed(*args)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank0]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank0]:     engine = DeepSpeedEngine(args=args,
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 308, in __init__
+[rank0]:     self._configure_optimizer(optimizer, model_parameters)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1293, in _configure_optimizer
+[rank0]:     self.optimizer = self._configure_zero_optimizer(basic_optimizer)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1551, in _configure_zero_optimizer
+[rank0]:     optimizer = DeepSpeedZeroOptimizer(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 539, in __init__
+[rank0]:     self.initialize_optimizer_states()
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 678, in initialize_optimizer_states
+[rank0]:     single_grad_partition = torch.zeros(int(self.partition_size[i]),
+[rank0]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.67 GiB. GPU 
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank1]:     main()
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank1]:     trainer.train()
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank1]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank1]:     result = self._prepare_deepspeed(*args)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank1]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank1]:     engine = DeepSpeedEngine(args=args,
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 308, in __init__
+[rank1]:     self._configure_optimizer(optimizer, model_parameters)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1293, in _configure_optimizer
+[rank1]:     self.optimizer = self._configure_zero_optimizer(basic_optimizer)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1551, in _configure_zero_optimizer
+[rank1]:     optimizer = DeepSpeedZeroOptimizer(
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 539, in __init__
+[rank1]:     self.initialize_optimizer_states()
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 678, in initialize_optimizer_states
+[rank1]:     single_grad_partition = torch.zeros(int(self.partition_size[i]),
+[rank1]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.67 GiB. GPU  has a total capacity of 23.65 GiB of which 3.17 GiB is free. Including non-PyTorch memory, this process has 20.47 GiB memory in use. Of the allocated memory 19.91 GiB is allocated by PyTorch, and 1.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank3]:     trainer.train()
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank3]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank3]:     result = self._prepare_deepspeed(*args)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank3]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank3]:     engine = DeepSpeedEngine(args=args,
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 308, in __init__
+[rank3]:     self._configure_optimizer(optimizer, model_parameters)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1293, in _configure_optimizer
+[rank3]:     self.optimizer = self._configure_zero_optimizer(basic_optimizer)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1551, in _configure_zero_optimizer
+[rank3]:     optimizer = DeepSpeedZeroOptimizer(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 539, in __init__
+[rank3]:     self.initialize_optimizer_states()
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 678, in initialize_optimizer_states
+[rank3]:     single_grad_partition = torch.zeros(int(self.partition_size[i]),
+[rank3]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.67 GiB. GPU  has a total capacity of 23.65 GiB of which 3.17 GiB is free. Including non-PyTorch memory, this process has 20.47 GiB memory in use. Of the allocated memory 19.91 GiB is allocated by PyTorch, and 1.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank2]:     main()
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank2]:     trainer.train()
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank2]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank2]:     result = self._prepare_deepspeed(*args)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank2]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank2]:     engine = DeepSpeedEngine(args=args,
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 308, in __init__
+[rank2]:     self._configure_optimizer(optimizer, model_parameters)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1293, in _configure_optimizer
+[rank2]:     self.optimizer = self._configure_zero_optimizer(basic_optimizer)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1551, in _configure_zero_optimizer
+[rank2]:     optimizer = DeepSpeedZeroOptimizer(
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 539, in __init__
+[rank2]:     self.initialize_optimizer_states()
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/zero/stage_1_and_2.py", line 678, in initialize_optimizer_states
+[rank2]:     single_grad_partition = torch.zeros(int(self.partition_size[i]),
+[rank2]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.67 GiB. GPU  has a total capacity of 23.65 GiB of which 3.17 GiB is free. Including non-PyTorch memory, this process has 20.47 GiB memory in use. Of the allocated memory 19.91 GiB is allocated by PyTorch, and 1.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+W0430 16:30:13.666000 140595452347008 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 1502110 closing signal SIGTERM
+E0430 16:30:13.830000 140595452347008 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 1502108) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-30_16:30:13
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1502109)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-30_16:30:13
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 1502111)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-30_16:30:13
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 1502112)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-30_16:30:13
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1502108)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

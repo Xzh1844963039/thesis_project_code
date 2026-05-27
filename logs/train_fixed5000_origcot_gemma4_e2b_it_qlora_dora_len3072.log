@@ -1,0 +1,85 @@
+nohup: 忽略输入
+W0410 04:21:31.963000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py:852] 
+W0410 04:21:31.963000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py:852] *****************************************
+W0410 04:21:31.963000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py:852] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0410 04:21:31.963000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py:852] *****************************************
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   7%|▋         | 133/1951 [00:00<00:01, 1329.73it/s]Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_qlora_dora_completion_gemma4.py", line 184, in <module>
+    main()
+  File "/data1/xzh/gap_repro/train_qlora_dora_completion_gemma4.py", line 114, in main
+    model = AutoModelForImageTextToText.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 387, in from_pretrained
+    return model_class.from_pretrained(
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4135, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4215, in _load_pretrained_model
+    caching_allocator_warmup(model, expanded_device_map, load_config.hf_quantizer)
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4832, in caching_allocator_warmup
+    _ = torch.empty(int(byte_count // 2), dtype=torch.float16, device=device, requires_grad=False)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 4 has a total capacity of 23.53 GiB of which 3.04 GiB is free. Process 3854126 has 5.08 GiB memory in use. Process 3854130 has 5.00 GiB memory in use. Process 3854128 has 5.00 GiB memory in use. Process 3854127 has 5.00 GiB memory in use. Including non-PyTorch memory, this process has 384.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Loading weights:  21%|██▏       | 415/1951 [00:00<00:00, 2198.92it/s]Loading weights:  36%|███▌      | 707/1951 [00:00<00:00, 2527.11it/s]Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   6%|▌         | 119/1951 [00:00<00:01, 1180.20it/s]Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   6%|▌         | 111/1951 [00:00<00:01, 1106.25it/s]Loading weights:  19%|█▉        | 375/1951 [00:00<00:00, 1971.50it/s]Loading weights:   4%|▍         | 82/1951 [00:00<00:02, 816.63it/s]Loading weights:  18%|█▊        | 359/1951 [00:00<00:00, 1904.68it/s]Loading weights:  32%|███▏      | 623/1951 [00:00<00:00, 2196.18it/s]Loading weights:  16%|█▌        | 316/1951 [00:00<00:00, 1709.33it/s]Loading weights:  30%|███       | 592/1951 [00:00<00:00, 2083.99it/s]Loading weights:  29%|██▉       | 561/1951 [00:00<00:00, 2045.52it/s]W0410 04:21:44.834000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3854126 closing signal SIGTERM
+W0410 04:21:44.835000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3854127 closing signal SIGTERM
+W0410 04:21:44.836000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3854128 closing signal SIGTERM
+W0410 04:21:44.838000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 3854130 closing signal SIGTERM
+E0410 04:21:47.223000 3854039 miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 3 (pid: 3854129) of binary: /data1/xzh/miniconda3/envs/gemma4_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/envs/gemma4_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_qlora_dora_completion_gemma4.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-10_04:21:47
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : -15 (pid: 3854126)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3854126
+[2]:
+  time      : 2026-04-10_04:21:47
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 3854127)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3854127
+[3]:
+  time      : 2026-04-10_04:21:47
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : -15 (pid: 3854128)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3854128
+[4]:
+  time      : 2026-04-10_04:21:47
+  host      : user
+  rank      : 4 (local_rank: 4)
+  exitcode  : -15 (pid: 3854130)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3854130
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-10_04:21:44
+  host      : user
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3854129)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

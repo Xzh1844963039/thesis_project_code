@@ -1,0 +1,274 @@
+nohup: ignoring input
+W0429 13:46:35.321000 140619820016256 torch/distributed/run.py:757] 
+W0429 13:46:35.321000 140619820016256 torch/distributed/run.py:757] *****************************************
+W0429 13:46:35.321000 140619820016256 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0429 13:46:35.321000 140619820016256 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 674 examples [00:00, 1920.66 examples/s]Generating train split: 1348 examples [00:00, 2463.39 examples/s]Generating train split: 2017 examples [00:00, 2694.84 examples/s]Generating train split: 2702 examples [00:01, 2866.62 examples/s]Generating train split: 3377 examples [00:01, 2933.24 examples/s]Generating train split: 4053 examples [00:01, 3002.11 examples/s]Generating train split: 4723 examples [00:01, 3023.31 examples/s]Generating train split: 5000 examples [00:01, 2634.76 examples/s]
+tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:00<09:05,  9.15 examples/s]tokenizing (num_proc=8):   0%|          | 6/5000 [00:00<12:44,  6.53 examples/s]tokenizing (num_proc=8):   0%|          | 9/5000 [00:00<08:49,  9.43 examples/s]tokenizing (num_proc=8):   0%|          | 4/5000 [00:00<19:08,  4.35 examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:01<10:25,  7.98 examples/s]tokenizing (num_proc=8):   1%|          | 31/5000 [00:01<02:04, 40.02 examples/s]tokenizing (num_proc=8):   2%|▏         | 87/5000 [00:01<00:45, 107.24 examples/s]tokenizing (num_proc=8):   2%|▏         | 85/5000 [00:01<00:47, 102.97 examples/s]tokenizing (num_proc=8):   4%|▎         | 178/5000 [00:01<00:22, 214.46 examples/s]tokenizing (num_proc=8):   3%|▎         | 157/5000 [00:01<00:27, 177.26 examples/s]tokenizing (num_proc=8):   3%|▎         | 135/5000 [00:01<00:24, 200.31 examples/s]tokenizing (num_proc=8):   3%|▎         | 144/5000 [00:01<00:27, 176.53 examples/s]tokenizing (num_proc=8):   6%|▌         | 280/5000 [00:01<00:14, 331.42 examples/s]tokenizing (num_proc=8):   6%|▌         | 297/5000 [00:01<00:13, 345.11 examples/s]tokenizing (num_proc=8):   6%|▌         | 300/5000 [00:01<00:10, 463.60 examples/s]tokenizing (num_proc=8):   5%|▌         | 252/5000 [00:01<00:16, 294.91 examples/s]tokenizing (num_proc=8):   5%|▌         | 255/5000 [00:01<00:14, 338.73 examples/s]tokenizing (num_proc=8):  14%|█▍        | 699/5000 [00:01<00:04, 995.01 examples/s]tokenizing (num_proc=8):  15%|█▌        | 772/5000 [00:01<00:03, 1064.87 examples/s]tokenizing (num_proc=8):  13%|█▎        | 663/5000 [00:01<00:04, 895.99 examples/s]tokenizing (num_proc=8):  13%|█▎        | 666/5000 [00:01<00:03, 1094.14 examples/s]tokenizing (num_proc=8):  15%|█▌        | 750/5000 [00:01<00:03, 1262.03 examples/s]tokenizing (num_proc=8):  20%|█▉        | 981/5000 [00:01<00:02, 1354.52 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1094/5000 [00:01<00:02, 1472.13 examples/s]tokenizing (num_proc=8):  19%|█▉        | 965/5000 [00:01<00:03, 1282.59 examples/s]tokenizing (num_proc=8):  20%|█▉        | 980/5000 [00:01<00:02, 1545.40 examples/s]tokenizing (num_proc=8):  21%|██▏       | 1073/5000 [00:01<00:02, 1700.54 examples/s]tokenizing (num_proc=8):  27%|██▋       | 1326/5000 [00:01<00:02, 1812.42 examples/s]tokenizing (num_proc=8):  29%|██▉       | 1444/5000 [00:01<00:01, 1890.97 examples/s]tokenizing (num_proc=8):  26%|██▌       | 1295/5000 [00:01<00:02, 1694.41 examples/s]tokenizing (num_proc=8):  26%|██▋       | 1317/5000 [00:01<00:01, 1976.82 examples/s]tokenizing (num_proc=8):  29%|██▉       | 1448/5000 [00:01<00:01, 2179.34 examples/s]tokenizing (num_proc=8):  34%|███▍      | 1724/5000 [00:01<00:01, 2311.33 examples/s]tokenizing (num_proc=8):  37%|███▋      | 1839/5000 [00:01<00:01, 2351.62 examples/s]tokenizing (num_proc=8):  34%|███▎      | 1681/5000 [00:01<00:01, 2182.14 examples/s]tokenizing (num_proc=8):  34%|███▎      | 1682/5000 [00:01<00:01, 2391.50 examples/s]tokenizing (num_proc=8):  37%|███▋      | 1858/5000 [00:01<00:01, 2659.81 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2124/5000 [00:01<00:01, 2726.84 examples/s]tokenizing (num_proc=8):  45%|████▌     | 2263/5000 [00:01<00:00, 2808.47 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2115/5000 [00:01<00:01, 2674.07 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2106/5000 [00:01<00:01, 2875.04 examples/s]tokenizing (num_proc=8):  46%|████▌     | 2283/5000 [00:01<00:00, 3068.39 examples/s]tokenizing (num_proc=8):  51%|█████     | 2532/5000 [00:01<00:00, 3069.13 examples/s]tokenizing (num_proc=8):  54%|█████▎    | 2686/5000 [00:01<00:00, 3158.07 examples/s]tokenizing (num_proc=8):  51%|█████     | 2540/5000 [00:01<00:00, 3065.55 examples/s]tokenizing (num_proc=8):  50%|█████     | 2520/5000 [00:01<00:00, 3198.94 examples/s]tokenizing (num_proc=8):  54%|█████▍    | 2704/5000 [00:01<00:00, 3350.06 examples/s]tokenizing (num_proc=8):  59%|█████▉    | 2955/5000 [00:01<00:00, 3377.01 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 3116/5000 [00:01<00:00, 3441.46 examples/s]tokenizing (num_proc=8):  59%|█████▉    | 2961/5000 [00:01<00:00, 3370.12 examples/s]tokenizing (num_proc=8):  59%|█████▉    | 2946/5000 [00:02<00:00, 3485.36 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 3118/5000 [00:01<00:00, 3548.92 examples/s]tokenizing (num_proc=8):  67%|██████▋   | 3366/5000 [00:02<00:00, 3571.58 examples/s]tokenizing (num_proc=8):  70%|███████   | 3508/5000 [00:02<00:00, 3550.72 examples/s]tokenizing (num_proc=8):  68%|██████▊   | 3380/5000 [00:02<00:00, 3549.63 examples/s]tokenizing (num_proc=8):  67%|██████▋   | 3341/5000 [00:02<00:00, 3592.45 examples/s]tokenizing (num_proc=8):  71%|███████   | 3530/5000 [00:02<00:00, 3677.19 examples/s]tokenizing (num_proc=8):  76%|███████▌  | 3775/5000 [00:02<00:00, 3601.76 examples/s]tokenizing (num_proc=8):  78%|███████▊  | 3905/5000 [00:02<00:00, 3635.05 examples/s]tokenizing (num_proc=8):  75%|███████▍  | 3740/5000 [00:02<00:00, 3701.52 examples/s]tokenizing (num_proc=8):  76%|███████▌  | 3787/5000 [00:02<00:00, 3635.12 examples/s]tokenizing (num_proc=8):  79%|███████▉  | 3939/5000 [00:02<00:00, 3567.34 examples/s]tokenizing (num_proc=8):  83%|████████▎ | 4165/5000 [00:02<00:00, 3546.56 examples/s]tokenizing (num_proc=8):  83%|████████▎ | 4132/5000 [00:02<00:00, 3458.90 examples/s]tokenizing (num_proc=8):  84%|████████▍ | 4195/5000 [00:02<00:00, 3440.35 examples/s]tokenizing (num_proc=8):  87%|████████▋ | 4335/5000 [00:02<00:00, 3501.54 examples/s]tokenizing (num_proc=8):  86%|████████▌ | 4308/5000 [00:02<00:00, 3254.73 examples/s]tokenizing (num_proc=8):  91%|█████████ | 4550/5000 [00:02<00:00, 3037.41 examples/s]tokenizing (num_proc=8):  90%|█████████ | 4501/5000 [00:02<00:00, 3039.51 examples/s]tokenizing (num_proc=8):  94%|█████████▎| 4678/5000 [00:02<00:00, 2948.58 examples/s]tokenizing (num_proc=8):  92%|█████████▏| 4576/5000 [00:02<00:00, 2970.91 examples/s]tokenizing (num_proc=8):  94%|█████████▍| 4708/5000 [00:02<00:00, 2794.62 examples/s]tokenizing (num_proc=8):  97%|█████████▋| 4831/5000 [00:02<00:00, 2603.29 examples/s]tokenizing (num_proc=8):  98%|█████████▊| 4892/5000 [00:02<00:00, 2166.43 examples/s]tokenizing (num_proc=8):  98%|█████████▊| 4902/5000 [00:02<00:00, 2241.80 examples/s]tokenizing (num_proc=8): 100%|█████████▉| 4994/5000 [00:03<00:00, 1440.80 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:03<00:00, 1481.88 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:03<00:00, 1465.53 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:03<00:00, 1471.70 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:03<00:00, 1453.84 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:03<00:00, 1432.24 examples/s]
+================================================================================
+orig examples      : 5000
+packed examples    : 3073
+total orig tokens  : 4681849
+total packed tokens: 4681849
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 5000
+packed examples    : 3073
+total orig tokens  : 4681849
+total packed tokens: 4681849
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 13:47:08,215] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-29 13:47:08,215] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3073
+total orig tokens  : 4681849
+total packed tokens: 4681849
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 5000
+packed examples    : 3073
+total orig tokens  : 4681849
+total packed tokens: 4681849
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 13:47:08,406] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3073
+total orig tokens  : 4681849
+total packed tokens: 4681849
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 13:47:08,501] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-29 13:47:08,553] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-29 13:47:09,151] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 13:47:09,152] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 13:47:09,152] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2026-04-29 13:47:09,152] [INFO] [comm.py:637:init_distributed] cdb=None
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-29 13:47:09,304] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 51, in __init__
+[rank0]:     config_decoded = base64.urlsafe_b64decode(config_file_or_dict).decode("utf-8")
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 133, in urlsafe_b64decode
+[rank0]:     return b64decode(s)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 87, in b64decode
+[rank0]:     return binascii.a2b_base64(s)
+[rank0]: binascii.Error: Invalid base64-encoded string: number of data characters (29) cannot be 1 more than a multiple of 4
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank0]:     main()
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank0]:     training_args = TrainingArguments(
+[rank0]:   File "<string>", line 129, in __init__
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1930, in __post_init__
+[rank0]:     self.hf_deepspeed_config = HfTrainerDeepSpeedConfig(self.deepspeed)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 91, in __init__
+[rank0]:     super().__init__(config_file_or_dict)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 81, in __init__
+[rank0]:     super().__init__(config_file_or_dict)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 54, in __init__
+[rank0]:     raise ValueError(
+[rank0]: ValueError: Expected a string path to an existing deepspeed config, or a dictionary, or a base64 encoded string. Received: /data/xzh/gap_repro/ds_z2.json
+[2026-04-29 13:47:09,431] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 51, in __init__
+[rank4]:     config_decoded = base64.urlsafe_b64decode(config_file_or_dict).decode("utf-8")
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 133, in urlsafe_b64decode
+[rank4]:     return b64decode(s)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 87, in b64decode
+[rank4]:     return binascii.a2b_base64(s)
+[rank4]: binascii.Error: Invalid base64-encoded string: number of data characters (29) cannot be 1 more than a multiple of 4
+
+[rank4]: During handling of the above exception, another exception occurred:
+
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank4]:     main()
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank4]:     training_args = TrainingArguments(
+[rank4]:   File "<string>", line 129, in __init__
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1930, in __post_init__
+[rank4]:     self.hf_deepspeed_config = HfTrainerDeepSpeedConfig(self.deepspeed)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 91, in __init__
+[rank4]:     super().__init__(config_file_or_dict)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 81, in __init__
+[rank4]:     super().__init__(config_file_or_dict)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 54, in __init__
+[rank4]:     raise ValueError(
+[rank4]: ValueError: Expected a string path to an existing deepspeed config, or a dictionary, or a base64 encoded string. Received: /data/xzh/gap_repro/ds_z2.json
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 51, in __init__
+[rank2]:     config_decoded = base64.urlsafe_b64decode(config_file_or_dict).decode("utf-8")
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 133, in urlsafe_b64decode
+[rank2]:     return b64decode(s)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 87, in b64decode
+[rank2]:     return binascii.a2b_base64(s)
+[rank2]: binascii.Error: Invalid base64-encoded string: number of data characters (29) cannot be 1 more than a multiple of 4
+
+[rank2]: During handling of the above exception, another exception occurred:
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank2]:     main()
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank2]:     training_args = TrainingArguments(
+[rank2]:   File "<string>", line 129, in __init__
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1930, in __post_init__
+[rank2]:     self.hf_deepspeed_config = HfTrainerDeepSpeedConfig(self.deepspeed)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 91, in __init__
+[rank2]:     super().__init__(config_file_or_dict)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 81, in __init__
+[rank2]:     super().__init__(config_file_or_dict)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 54, in __init__
+[rank2]:     raise ValueError(
+[rank2]: ValueError: Expected a string path to an existing deepspeed config, or a dictionary, or a base64 encoded string. Received: /data/xzh/gap_repro/ds_z2.json
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 51, in __init__
+[rank1]:     config_decoded = base64.urlsafe_b64decode(config_file_or_dict).decode("utf-8")
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 133, in urlsafe_b64decode
+[rank1]:     return b64decode(s)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 87, in b64decode
+[rank1]:     return binascii.a2b_base64(s)
+[rank1]: binascii.Error: Invalid base64-encoded string: number of data characters (29) cannot be 1 more than a multiple of 4
+
+[rank1]: During handling of the above exception, another exception occurred:
+
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank1]:     main()
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank1]:     training_args = TrainingArguments(
+[rank1]:   File "<string>", line 129, in __init__
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1930, in __post_init__
+[rank1]:     self.hf_deepspeed_config = HfTrainerDeepSpeedConfig(self.deepspeed)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 91, in __init__
+[rank1]:     super().__init__(config_file_or_dict)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 81, in __init__
+[rank1]:     super().__init__(config_file_or_dict)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 54, in __init__
+[rank1]:     raise ValueError(
+[rank1]: ValueError: Expected a string path to an existing deepspeed config, or a dictionary, or a base64 encoded string. Received: /data/xzh/gap_repro/ds_z2.json
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 51, in __init__
+[rank3]:     config_decoded = base64.urlsafe_b64decode(config_file_or_dict).decode("utf-8")
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 133, in urlsafe_b64decode
+[rank3]:     return b64decode(s)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/base64.py", line 87, in b64decode
+[rank3]:     return binascii.a2b_base64(s)
+[rank3]: binascii.Error: Invalid base64-encoded string: number of data characters (29) cannot be 1 more than a multiple of 4
+
+[rank3]: During handling of the above exception, another exception occurred:
+
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank3]:     training_args = TrainingArguments(
+[rank3]:   File "<string>", line 129, in __init__
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1930, in __post_init__
+[rank3]:     self.hf_deepspeed_config = HfTrainerDeepSpeedConfig(self.deepspeed)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 91, in __init__
+[rank3]:     super().__init__(config_file_or_dict)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/integrations/deepspeed.py", line 81, in __init__
+[rank3]:     super().__init__(config_file_or_dict)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/utils/deepspeed.py", line 54, in __init__
+[rank3]:     raise ValueError(
+[rank3]: ValueError: Expected a string path to an existing deepspeed config, or a dictionary, or a base64 encoded string. Received: /data/xzh/gap_repro/ds_z2.json
+E0429 13:47:15.367000 140619820016256 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 3088078) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-29_13:47:15
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 3088079)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-29_13:47:15
+  host      : ubuntu49
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3088080)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-29_13:47:15
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3088081)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-04-29_13:47:15
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 3088082)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-29_13:47:15
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3088078)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,11 @@
+nohup: 忽略输入
+Loaded rows: 100
+Already done: 0
+Pending: 100
+num_workers=1
+teacher_model=gpt-4o-mini
+fallback_model=gpt-4.1-mini
+student_model_path=/data1/xzh/models/Qwen2.5-Math-1.5B
+Local step fix v7 rich student:   0%|          | 0/100 [00:00<?, ?it/s]Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+Local step fix v7 rich student:   1%|          | 1/100 [00:25<41:15, 25.00s/it]Local step fix v7 rich student:   2%|▏         | 2/100 [00:49<40:13, 24.63s/it]Local step fix v7 rich student:   3%|▎         | 3/100 [01:14<40:20, 24.95s/it]Local step fix v7 rich student:   4%|▍         | 4/100 [01:38<39:21, 24.60s/it]Local step fix v7 rich student:   5%|▌         | 5/100 [02:00<37:07, 23.44s/it]Local step fix v7 rich student:   6%|▌         | 6/100 [02:16<32:54, 21.00s/it]Local step fix v7 rich student:   7%|▋         | 7/100 [02:42<34:55, 22.53s/it]Local step fix v7 rich student:   8%|▊         | 8/100 [03:11<38:08, 24.87s/it]Local step fix v7 rich student:   9%|▉         | 9/100 [03:34<36:23, 24.00s/it]Local step fix v7 rich student:  10%|█         | 10/100 [04:02<38:09, 25.44s/it]Local step fix v7 rich student:  11%|█         | 11/100 [04:20<34:17, 23.12s/it]Local step fix v7 rich student:  12%|█▏        | 12/100 [04:46<35:22, 24.11s/it]Local step fix v7 rich student:  13%|█▎        | 13/100 [05:07<33:19, 22.98s/it]Local step fix v7 rich student:  14%|█▍        | 14/100 [05:35<35:02, 24.45s/it]Local step fix v7 rich student:  15%|█▌        | 15/100 [05:55<33:03, 23.33s/it]Local step fix v7 rich student:  16%|█▌        | 16/100 [06:20<33:04, 23.63s/it]

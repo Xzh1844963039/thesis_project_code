@@ -1,0 +1,206 @@
+nohup: 忽略输入
+W0331 01:48:56.932000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] 
+W0331 01:48:56.932000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+W0331 01:48:56.932000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0331 01:48:56.932000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 122.60it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 122.84it/s]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 127.53it/s]
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/data1/xzh/gap_repro/train_srft_sft_lora.py:131: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_lora.py:131: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_lora.py:131: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data1/xzh/gap_repro/train_srft_sft_lora.py", line 145, in <module>
+[rank1]:     main()
+[rank1]:     ~~~~^^
+[rank1]:   File "/data1/xzh/gap_repro/train_srft_sft_lora.py", line 131, in main
+[rank1]:     trainer = Trainer(
+[rank1]:         model=model,
+[rank1]:     ...<3 lines>...
+[rank1]:         data_collator=data_collator,
+[rank1]:     )
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 612, in __init__
+[rank1]:     self._move_model_to_device(model, args.device)
+[rank1]:     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 910, in _move_model_to_device
+[rank1]:     model = model.to(device)
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1381, in to
+[rank1]:     return self._apply(convert)
+[rank1]:            ~~~~~~~~~~~^^^^^^^^^
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank1]:     module._apply(fn)
+[rank1]:     ~~~~~~~~~~~~~^^^^
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank1]:     module._apply(fn)
+[rank1]:     ~~~~~~~~~~~~~^^^^
+[rank1]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank1]:     module._apply(fn)
+[rank1]:  0%|          | 4/1065 [02:36<11:30:39, 39.06s/it]  0%|          | 5/1065 [03:15<11:27:50, 38.93s/it]                                                   {'loss': 0.8767, 'grad_norm': 0.1534627079963684, 'learning_rate': 1.8691588785046729e-07, 'epoch': 0.01}
+  0%|          | 5/1065 [03:15<11:27:50, 38.93s/it]  1%|          | 6/1065 [03:54<11:25:52, 38.86s/it]  1%|          | 7/1065 [04:32<11:25:25, 38.87s/it]  1%|          | 8/1065 [05:12<11:26:46, 38.98s/it]  1%|          | 9/1065 [05:50<11:25:14, 38.93s/it]  1%|          | 10/1065 [06:30<11:25:23, 38.98s/it]                                                    {'loss': 0.8689, 'grad_norm': 0.15527023375034332, 'learning_rate': 4.2056074766355143e-07, 'epoch': 0.03}
+  1%|          | 10/1065 [06:30<11:25:23, 38.98s/it]  1%|          | 11/1065 [07:08<11:23:29, 38.91s/it]  1%|          | 12/1065 [07:47<11:23:40, 38.96s/it]  1%|          | 13/1065 [08:27<11:25:28, 39.10s/it]  1%|▏         | 14/1065 [09:06<11:24:36, 39.08s/it]  1%|▏         | 15/1065 [09:45<11:22:28, 39.00s/it]                                                    {'loss': 0.8766, 'grad_norm': 0.15395165979862213, 'learning_rate': 6.542056074766355e-07, 'epoch': 0.04}
+  1%|▏         | 15/1065 [09:45<11:22:28, 39.00s/it]  2%|▏         | 16/1065 [10:24<11:21:38, 38.99s/it]  2%|▏         | 17/1065 [11:03<11:21:19, 39.01s/it]  2%|▏         | 18/1065 [11:41<11:19:15, 38.93s/it]  2%|▏         | 19/1065 [12:21<11:20:36, 39.04s/it]  2%|▏         | 20/1065 [13:00<11:20:07, 39.05s/it]                                                    {'loss': 0.8758, 'grad_norm': 0.1524304896593094, 'learning_rate': 8.878504672897197e-07, 'epoch': 0.06}
+  2%|▏         | 20/1065 [13:00<11:20:07, 39.05s/it]  2%|▏         | 21/1065 [13:39<11:18:15, 38.98s/it]  2%|▏         | 22/1065 [14:18<11:18:31, 39.03s/it]W0331 02:00:52.720000 790813 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 790910 closing signal SIGTERM
+W0331 02:00:52.723000 790813 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 790911 closing signal SIGTERM
+E0331 02:00:53.089000 790813 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: -9) local_rank: 2 (pid: 790912) of binary: /data1/xzh/miniconda3/bin/python
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+    ~~~^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+=======================================================
+train_srft_sft_lora.py FAILED
+-------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-03-31_02:00:53
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : -9 (pid: 790910)
+  error_file: <N/A>
+  traceback : Signal 9 (SIGKILL) received by PID 790910
+[2]:
+  time      : 2026-03-31_02:00:53
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : -9 (pid: 790911)
+  error_file: <N/A>
+  traceback : Signal 9 (SIGKILL) received by PID 790911
+-------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-31_02:00:52
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : -9 (pid: 790912)
+  error_file: <N/A>
+  traceback : Signal 9 (SIGKILL) received by PID 790912
+=======================================================
+    ~~~~^^
+[rank0]:   File "/data1/xzh/gap_repro/train_srft_sft_lora.py", line 131, in main
+[rank0]:     trainer = Trainer(
+[rank0]:         model=model,
+[rank0]:     ...<3 lines>...
+[rank0]:         data_collator=data_collator,
+[rank0]:     )
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 612, in __init__
+[rank0]:     self._move_model_to_device(model, args.device)
+[rank0]:     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 910, in _move_model_to_device
+[rank0]:     model = model.to(device)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1381, in to
+[rank0]:     return self._apply(convert)
+[rank0]:            ~~~~~~~~~~~^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank0]:     module._apply(fn)
+[rank0]:     ~~~~~~~~~~~~~^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank0]:     module._apply(fn)
+[rank0]:     ~~~~~~~~~~~~~^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 933, in _apply
+[rank0]:     module._apply(fn)
+[rank0]:     ~~~~~~~~~~~~~^^^^
+[rank0]:   [Previous line repeated 5 more times]
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 964, in _apply
+[rank0]:     param_applied = fn(param)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1367, in convert
+[rank0]:     return t.to(
+[rank0]:            ~~~~^
+[rank0]:         device,
+[rank0]:         ^^^^^^^
+[rank0]:         dtype if t.is_floating_point() or t.is_complex() else None,
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:         non_blocking,
+[rank0]:         ^^^^^^^^^^^^^
+[rank0]:     )
+[rank0]:     ^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 130.00 MiB. GPU 0 has a total capacity of 23.53 GiB of which 74.31 MiB is free. Process 790910 has 20.22 GiB memory in use. Including non-PyTorch memory, this process has 3.22 GiB memory in use. Of the allocated memory 2.83 GiB is allocated by PyTorch, and 13.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]:[W331 01:49:06.771900994 ProcessGroupNCCL.cpp:1553] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0331 01:49:07.353000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 791513 closing signal SIGTERM
+W0331 01:49:07.354000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 791514 closing signal SIGTERM
+E0331 01:49:07.920000 791447 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 2 (pid: 791515) of binary: /data1/xzh/miniconda3/bin/python
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+    ~~~^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_lora.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-03-31_01:49:07
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 791513)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-03-31_01:49:07
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 791514)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-31_01:49:07
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 791515)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

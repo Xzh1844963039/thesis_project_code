@@ -1,0 +1,224 @@
+nohup: 忽略输入
+W0331 22:24:59.705000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] 
+W0331 22:24:59.705000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+W0331 22:24:59.705000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0331 22:24:59.705000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py:123: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+  0%|          | 0/1092 [00:00<?, ?it/s]You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 137, in <module>
+[rank4]:     main()
+[rank4]:     ~~~~^^
+[rank4]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 131, in main
+[rank4]:     trainer.train()
+[rank4]:     ~~~~~~~~~~~~~^^
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 2325, in train
+[rank4]:     return inner_training_loop(
+[rank4]:         args=args,
+[rank4]:     ...<2 lines>...
+[rank4]:         ignore_keys_for_eval=ignore_keys_for_eval,
+[rank4]:     )
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank4]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 4071, in training_step
+[rank4]:     self.accelerator.backward(loss, **kwargs)
+[rank4]:     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/accelerate/accelerator.py", line 2838, in backward
+[rank4]:     loss.backward(**kwargs)
+[rank4]:     ~~~~~~~~~~~~~^^^^^^^^^^
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/_tensor.py", line 630, in backward
+[rank4]:     torch.autograd.backward(
+[rank4]:     ~~~~~~~~~~~~~~~~~~~~~~~^
+[rank4]:         self, gradient, retain_graph, create_graph, inputs=inputs
+[rank4]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:     )
+[rank4]:     ^
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/autograd/__init__.py", line 364, in backward
+[rank4]:     _engine_run_backward(
+[rank4]:     ~~~~~~~~~~~~~~~~~~~~^
+[rank4]:         tensors,
+[rank4]:         ^^^^^^^^
+[rank4]:     ...<5 lines>...
+[rank4]:         accumulate_grad=True,
+[rank4]:         ^^^^^^^^^^^^^^^^^^^^^
+[rank4]:     )
+[rank4]:     ^
+[rank4]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+[rank4]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank4]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:         t_outputs, *args, **kwargs
+[rank4]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:     )  # Calls into the C++ engine to run the backward pass
+[rank4]:     ^
+[rank4]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.21 GiB. GPU 4 has a total capacity of 23.53 GiB of which 4.02 GiB is free. Including non-PyTorch memory, this process has 19.50 GiB memory in use. Of the allocated memory 17.76 GiB is allocated by PyTorch, and 1.15 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 137, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/data1/xzh/gap_repro/train_srft_sft_full_ddp.py", line 131, in main
+[rank0]:     trainer.train()
+[rank0]:     ~~~~~~~~~~~~~^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:         args=args,
+[rank0]:     ...<2 lines>...
+[rank0]:         ignore_keys_for_eval=ignore_keys_for_eval,
+[rank0]:     )
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 4020, in training_step
+[rank0]:     loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/trainer.py", line 4110, in compute_loss
+[rank0]:     outputs = model(**inputs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1666, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:          ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/parallel/distributed.py", line 1492, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/accelerate/utils/operations.py", line 823, in forward
+[rank0]:     return model_forward(*args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/accelerate/utils/operations.py", line 811, in __call__
+[rank0]:     return convert_to_fp32(self.model_forward(*args, **kwargs))
+[rank0]:                            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/amp/autocast_mode.py", line 44, in decorate_autocast
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 918, in wrapper
+[rank0]:     output = func(self, *args, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 467, in forward
+[rank0]:     loss = self.loss_function(logits=logits, labels=labels, vocab_size=self.config.vocab_size, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/loss/loss_utils.py", line 67, in ForCausalLMLoss
+[rank0]:     loss = fixed_cross_entropy(logits, shift_labels, num_items_in_batch, ignore_index, **kwargs)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/transformers/loss/loss_utils.py", line 36, in fixed_cross_entropy
+[rank0]:     loss = nn.functional.cross_entropy(source, target, ignore_index=ignore_index, reduction=reduction)
+[rank0]:   File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/nn/functional.py", line 3504, in cross_entropy
+[rank0]:     return torch._C._nn.cross_entropy_loss(
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank0]:         input,
+[rank0]:         ^^^^^^
+[rank0]:     ...<5 lines>...
+[rank0]:         label_smoothing,
+[rank0]:         ^^^^^^^^^^^^^^^^
+[rank0]:     )
+[rank0]:     ^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.51 GiB. GPU 0 has a total capacity of 23.53 GiB of which 3.61 GiB is free. Including non-PyTorch memory, this process has 19.90 GiB memory in use. Of the allocated memory 16.17 GiB is allocated by PyTorch, and 3.15 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+  0%|          | 0/1092 [00:02<?, ?it/s]
+[rank0]:[W331 22:25:14.448218349 ProcessGroupNCCL.cpp:1553] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W0331 22:25:15.280000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1219324 closing signal SIGTERM
+W0331 22:25:15.281000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1219325 closing signal SIGTERM
+W0331 22:25:15.282000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1219326 closing signal SIGTERM
+W0331 22:25:15.284000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1219327 closing signal SIGTERM
+W0331 22:25:15.287000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 1219329 closing signal SIGTERM
+E0331 22:25:16.284000 1219240 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 4 (pid: 1219328) of binary: /data1/xzh/miniconda3/bin/python
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+    ~~~^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/data1/xzh/gap_repro/train_srft_sft_full_ddp.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-03-31_22:25:16
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1219324)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-03-31_22:25:16
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 1219325)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 1219325
+[3]:
+  time      : 2026-03-31_22:25:16
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : -15 (pid: 1219326)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 1219326
+[4]:
+  time      : 2026-03-31_22:25:16
+  host      : user
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 1219327)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 1219327
+[5]:
+  time      : 2026-03-31_22:25:16
+  host      : user
+  rank      : 5 (local_rank: 5)
+  exitcode  : -15 (pid: 1219329)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 1219329
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-31_22:25:15
+  host      : user
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 1219328)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

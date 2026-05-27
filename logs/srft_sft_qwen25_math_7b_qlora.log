@@ -1,0 +1,88 @@
+nohup: 忽略输入
+W0331 02:02:27.040000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] 
+W0331 02:02:27.040000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+W0331 02:02:27.040000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0331 02:02:27.040000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/run.py:852] *****************************************
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.27s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:10,  3.42s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.74s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.78s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.84s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.88s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.89s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.95s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.50s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.58s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.58s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.62s/it]
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_7b_qlora.py", line 170, in <module>
+    main()
+    ~~~~^^
+  File "/data1/xzh/gap_repro/train_srft_sft_7b_qlora.py", line 105, in main
+    model = prepare_model_for_kbit_training(model)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/peft/utils/other.py", line 175, in prepare_model_for_kbit_training
+    param.data = param.data.to(torch.float32)
+                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.03 GiB. GPU 0 has a total capacity of 23.53 GiB of which 1.29 GiB is free. Process 791871 has 7.80 GiB memory in use. Including non-PyTorch memory, this process has 6.71 GiB memory in use. Process 791872 has 7.71 GiB memory in use. Of the allocated memory 6.18 GiB is allocated by PyTorch, and 95.54 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/train_srft_sft_7b_qlora.py", line 170, in <module>
+    main()
+    ~~~~^^
+  File "/data1/xzh/gap_repro/train_srft_sft_7b_qlora.py", line 105, in main
+    model = prepare_model_for_kbit_training(model)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/peft/utils/other.py", line 175, in prepare_model_for_kbit_training
+    param.data = param.data.to(torch.float32)
+                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.03 GiB. GPU 0 has a total capacity of 23.53 GiB of which 1.34 GiB is free. Process 791871 has 8.74 GiB memory in use. Process 791870 has 6.71 GiB memory in use. Including non-PyTorch memory, this process has 6.71 GiB memory in use. Of the allocated memory 6.18 GiB is allocated by PyTorch, and 95.54 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+W0331 02:02:50.067000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 791871 closing signal SIGTERM
+W0331 02:02:50.069000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:1010] Sending process 791872 closing signal SIGTERM
+E0331 02:02:50.635000 791795 miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:984] failed (exitcode: 1) local_rank: 0 (pid: 791870) of binary: /data1/xzh/miniconda3/bin/python
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 991, in main
+    run(args)
+    ~~~^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/run.py", line 982, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_7b_qlora.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-03-31_02:02:50
+  host      : user
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 791871)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 791871
+[2]:
+  time      : 2026-03-31_02:02:50
+  host      : user
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 791872)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-31_02:02:50
+  host      : user
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 791870)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

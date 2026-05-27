@@ -1,0 +1,203 @@
+nohup: ignoring input
+W0503 04:07:43.561000 140339110843008 torch/distributed/run.py:757] 
+W0503 04:07:43.561000 140339110843008 torch/distributed/run.py:757] *****************************************
+W0503 04:07:43.561000 140339110843008 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0503 04:07:43.561000 140339110843008 torch/distributed/run.py:757] *****************************************
+[2026-05-03 04:07:45,123] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,134] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,165] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,167] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,174] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,174] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,175] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 04:07:45,179] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-05-03 04:07:46,905] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:46,928] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-05-03 04:07:46,928] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:46,936] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-05-03 04:07:46,937] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:46,939] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:46,948] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:47,016] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 04:07:47,106] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188617
+total packed tokens: 7333888
+eos_token_id       : 151643
+================================================================================
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank0]:     main()
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank0]:     model = AutoModelForCausalLM.from_pretrained(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank0]:     return model_class.from_pretrained(
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank0]:     raise ValueError(
+[rank0]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank6]:     main()
+[rank6]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank6]:     model = AutoModelForCausalLM.from_pretrained(
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank6]:     return model_class.from_pretrained(
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank6]:     raise ValueError(
+[rank6]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank4]:     main()
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank4]:     model = AutoModelForCausalLM.from_pretrained(
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank4]:     return model_class.from_pretrained(
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank4]:     raise ValueError(
+[rank4]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank1]:     main()
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank1]:     model = AutoModelForCausalLM.from_pretrained(
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank1]:     return model_class.from_pretrained(
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank1]:     raise ValueError(
+[rank1]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank7]:     main()
+[rank7]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank7]:     model = AutoModelForCausalLM.from_pretrained(
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank7]:     return model_class.from_pretrained(
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank7]:     raise ValueError(
+[rank7]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank5]:     main()
+[rank5]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank5]:     model = AutoModelForCausalLM.from_pretrained(
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank5]:     return model_class.from_pretrained(
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank5]:     raise ValueError(
+[rank5]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank3]:     model = AutoModelForCausalLM.from_pretrained(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank3]:     return model_class.from_pretrained(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank3]:     raise ValueError(
+[rank3]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 422, in <module>
+[rank2]:     main()
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos_zero3_init_7b.py", line 287, in main
+[rank2]:     model = AutoModelForCausalLM.from_pretrained(
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+[rank2]:     return model_class.from_pretrained(
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3195, in from_pretrained
+[rank2]:     raise ValueError(
+[rank2]: ValueError: DeepSpeed Zero-3 is not compatible with `low_cpu_mem_usage=True` or with passing a `device_map`.
+W0503 04:07:58.584000 140339110843008 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 633609 closing signal SIGTERM
+W0503 04:07:58.585000 140339110843008 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 633610 closing signal SIGTERM
+W0503 04:07:58.587000 140339110843008 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 633612 closing signal SIGTERM
+W0503 04:07:58.588000 140339110843008 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 633614 closing signal SIGTERM
+E0503 04:07:58.882000 140339110843008 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 633606) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos_zero3_init_7b.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-05-03_04:07:58
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 633608)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-05-03_04:07:58
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 633611)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-05-03_04:07:58
+  host      : ubuntu49
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 633613)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-05-03_04:07:58
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 633606)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

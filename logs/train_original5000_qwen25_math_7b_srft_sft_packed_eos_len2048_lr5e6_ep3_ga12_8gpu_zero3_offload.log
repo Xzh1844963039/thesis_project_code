@@ -1,0 +1,251 @@
+nohup: ignoring input
+W0503 03:56:07.445000 140705713062528 torch/distributed/run.py:757] 
+W0503 03:56:07.445000 140705713062528 torch/distributed/run.py:757] *****************************************
+W0503 03:56:07.445000 140705713062528 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0503 03:56:07.445000 140705713062528 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.89s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.90s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.91s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.93s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.94s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.00s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.99s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.04s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.74s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.73s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.74s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.75s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.75s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.75s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.80s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.88s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.67s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.68s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.67s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.69s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.69s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.69s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.70s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.78s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.57s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.64s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.59s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.65s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.66s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.66s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.66s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.67s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.61s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.68s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.68s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.75s/it]
+tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:01<17:01,  4.89 examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:01<16:02,  5.19 examples/s]tokenizing (num_proc=8):   0%|          | 7/5000 [00:01<18:34,  4.48 examples/s]tokenizing (num_proc=8):   2%|▏         | 81/5000 [00:01<01:18, 62.60 examples/s]tokenizing (num_proc=8):   1%|          | 55/5000 [00:01<01:52, 44.11 examples/s]tokenizing (num_proc=8):   1%|          | 61/5000 [00:01<01:40, 49.00 examples/s]tokenizing (num_proc=8):   5%|▍         | 244/5000 [00:01<00:21, 220.32 examples/s]tokenizing (num_proc=8):   3%|▎         | 137/5000 [00:01<00:38, 125.48 examples/s]tokenizing (num_proc=8):   3%|▎         | 160/5000 [00:01<00:32, 147.98 examples/s]tokenizing (num_proc=8):  14%|█▍        | 701/5000 [00:01<00:05, 765.09 examples/s]tokenizing (num_proc=8):   7%|▋         | 343/5000 [00:01<00:12, 374.97 examples/s]tokenizing (num_proc=8):   6%|▋         | 319/5000 [00:01<00:14, 331.96 examples/s]tokenizing (num_proc=8):   0%|          | 8/5000 [00:01<20:40,  4.02 examples/s]tokenizing (num_proc=8):  20%|██        | 1000/5000 [00:02<00:03, 1085.82 examples/s]tokenizing (num_proc=8):  16%|█▌        | 794/5000 [00:01<00:04, 996.33 examples/s]tokenizing (num_proc=8):  15%|█▍        | 744/5000 [00:01<00:04, 933.22 examples/s]tokenizing (num_proc=8):  27%|██▋       | 1338/5000 [00:02<00:02, 1488.08 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1100/5000 [00:02<00:02, 1358.18 examples/s]tokenizing (num_proc=8):  20%|██        | 1011/5000 [00:02<00:03, 1241.38 examples/s]tokenizing (num_proc=8):   3%|▎         | 144/5000 [00:02<00:54, 89.46 examples/s]tokenizing (num_proc=8):  35%|███▍      | 1729/5000 [00:02<00:01, 1964.60 examples/s]tokenizing (num_proc=8):  29%|██▉       | 1447/5000 [00:02<00:01, 1777.18 examples/s]tokenizing (num_proc=8):  27%|██▋       | 1345/5000 [00:02<00:02, 1657.25 examples/s]tokenizing (num_proc=8):   7%|▋         | 351/5000 [00:02<00:18, 253.42 examples/s]tokenizing (num_proc=8):  43%|████▎     | 2126/5000 [00:02<00:01, 2390.34 examples/s]tokenizing (num_proc=8):  37%|███▋      | 1838/5000 [00:02<00:01, 2253.06 examples/s]tokenizing (num_proc=8):  34%|███▍      | 1714/5000 [00:02<00:01, 2110.16 examples/s]tokenizing (num_proc=8):  14%|█▍        | 689/5000 [00:02<00:07, 579.98 examples/s]tokenizing (num_proc=8):   0%|          | 0/5000 [00:00<?, ? examples/s]tokenizing (num_proc=8):  50%|████▉     | 2499/5000 [00:02<00:00, 2694.09 examples/s]tokenizing (num_proc=8):  45%|████▍     | 2227/5000 [00:02<00:01, 2643.07 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2097/5000 [00:02<00:01, 2507.18 examples/s]tokenizing (num_proc=8):  20%|█▉        | 993/5000 [00:02<00:04, 897.97 examples/s]tokenizing (num_proc=8):  58%|█████▊    | 2884/5000 [00:02<00:00, 2976.20 examples/s]tokenizing (num_proc=8):  52%|█████▏    | 2601/5000 [00:02<00:00, 2897.32 examples/s]tokenizing (num_proc=8):  50%|████▉     | 2479/5000 [00:02<00:00, 2819.41 examples/s]tokenizing (num_proc=8):  26%|██▋       | 1324/5000 [00:02<00:02, 1270.44 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 3270/5000 [00:02<00:00, 3185.32 examples/s]tokenizing (num_proc=8):  60%|█████▉    | 2987/5000 [00:02<00:00, 3125.54 examples/s]tokenizing (num_proc=8):  57%|█████▋    | 2850/5000 [00:02<00:00, 3038.66 examples/s]tokenizing (num_proc=8):  34%|███▍      | 1712/5000 [00:02<00:01, 1740.58 examples/s]tokenizing (num_proc=8):  73%|███████▎  | 3664/5000 [00:02<00:00, 3386.12 examples/s]tokenizing (num_proc=8):  67%|██████▋   | 3371/5000 [00:02<00:00, 3292.48 examples/s]tokenizing (num_proc=8):  65%|██████▍   | 3232/5000 [00:02<00:00, 3197.16 examples/s]tokenizing (num_proc=8):  42%|████▏     | 2091/5000 [00:02<00:01, 2153.69 examples/s]tokenizing (num_proc=8):  75%|███████▌  | 3752/5000 [00:02<00:00, 3300.15 examples/s]tokenizing (num_proc=8):  81%|████████  | 4052/5000 [00:02<00:00, 3206.03 examples/s]tokenizing (num_proc=8):   0%|          | 7/5000 [00:02<24:49,  3.35 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3607/5000 [00:02<00:00, 3244.20 examples/s]tokenizing (num_proc=8):   0%|          | 6/5000 [00:01<22:47,  3.65 examples/s]tokenizing (num_proc=8):  50%|████▉     | 2477/5000 [00:02<00:00, 2524.29 examples/s]tokenizing (num_proc=8):  82%|████████▏ | 4102/5000 [00:02<00:00, 3282.78 examples/s]tokenizing (num_proc=8):  57%|█████▋    | 2844/5000 [00:02<00:00, 2797.38 examples/s]tokenizing (num_proc=8):  79%|███████▉  | 3963/5000 [00:02<00:00, 3279.90 examples/s]tokenizing (num_proc=8):   0%|          | 16/5000 [00:01<07:20, 11.32 examples/s]tokenizing (num_proc=8):  88%|████████▊ | 4400/5000 [00:03<00:00, 2939.26 examples/s]tokenizing (num_proc=8):   0%|          | 5/5000 [00:01<28:56,  2.88 examples/s]tokenizing (num_proc=8):   2%|▏         | 106/5000 [00:02<01:18, 62.63 examples/s]tokenizing (num_proc=8):  64%|██████▍   | 3223/5000 [00:03<00:00, 3031.29 examples/s]tokenizing (num_proc=8):   1%|▏         | 71/5000 [00:01<01:14, 66.17 examples/s]tokenizing (num_proc=8):  89%|████████▉ | 4460/5000 [00:03<00:00, 2939.94 examples/s]tokenizing (num_proc=8):   0%|          | 19/5000 [00:01<06:18, 13.16 examples/s]tokenizing (num_proc=8):  86%|████████▋ | 4323/5000 [00:03<00:00, 2929.61 examples/s]tokenizing (num_proc=8):   5%|▌         | 254/5000 [00:02<00:27, 173.82 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3606/5000 [00:03<00:00, 3218.99 examples/s]tokenizing (num_proc=8):   3%|▎         | 173/5000 [00:01<00:26, 184.45 examples/s]tokenizing (num_proc=8):  95%|█████████▍| 4738/5000 [00:03<00:00, 2337.66 examples/s]tokenizing (num_proc=8):   1%|▏         | 72/5000 [00:01<01:18, 62.39 examples/s]tokenizing (num_proc=8):  12%|█▏        | 579/5000 [00:02<00:09, 484.43 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 4643/5000 [00:03<00:00, 2587.45 examples/s]tokenizing (num_proc=8):  79%|███████▉  | 3973/5000 [00:03<00:00, 3221.20 examples/s]tokenizing (num_proc=8):   6%|▌         | 292/5000 [00:02<00:14, 325.84 examples/s]tokenizing (num_proc=8):  96%|█████████▌| 4777/5000 [00:03<00:00, 2296.25 examples/s]tokenizing (num_proc=8):   3%|▎         | 169/5000 [00:02<00:28, 167.30 examples/s]tokenizing (num_proc=8):  17%|█▋        | 850/5000 [00:02<00:05, 764.01 examples/s]tokenizing (num_proc=8):  87%|████████▋ | 4335/5000 [00:03<00:00, 3017.89 examples/s]tokenizing (num_proc=8):  14%|█▍        | 724/5000 [00:02<00:04, 984.30 examples/s]tokenizing (num_proc=8):  24%|██▎       | 1186/5000 [00:02<00:03, 1157.03 examples/s]tokenizing (num_proc=8):   7%|▋         | 364/5000 [00:02<00:11, 408.09 examples/s]tokenizing (num_proc=8):  99%|█████████▊| 4936/5000 [00:03<00:00, 2022.91 examples/s]tokenizing (num_proc=8):  19%|█▉        | 964/5000 [00:02<00:03, 1245.67 examples/s]tokenizing (num_proc=8):  31%|███       | 1551/5000 [00:02<00:02, 1591.93 examples/s]tokenizing (num_proc=8):  16%|█▌        | 806/5000 [00:02<00:03, 1049.42 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 4659/5000 [00:03<00:00, 2597.52 examples/s]tokenizing (num_proc=8):  26%|██▌       | 1289/5000 [00:02<00:02, 1667.46 examples/s]tokenizing (num_proc=8):  39%|███▉      | 1938/5000 [00:02<00:01, 2048.15 examples/s]tokenizing (num_proc=8):  22%|██▏       | 1099/5000 [00:02<00:02, 1397.56 examples/s]tokenizing (num_proc=8):  33%|███▎      | 1669/5000 [00:02<00:01, 2159.15 examples/s]tokenizing (num_proc=8):  46%|████▋     | 2319/5000 [00:03<00:01, 2438.30 examples/s]tokenizing (num_proc=8):  28%|██▊       | 1413/5000 [00:02<00:02, 1757.03 examples/s]tokenizing (num_proc=8):  41%|████      | 2035/5000 [00:02<00:01, 2522.32 examples/s]tokenizing (num_proc=8):  54%|█████▍    | 2705/5000 [00:03<00:00, 2771.54 examples/s]tokenizing (num_proc=8):  36%|███▌      | 1792/5000 [00:02<00:01, 2217.48 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 4954/5000 [00:03<00:00, 1806.78 examples/s]tokenizing (num_proc=8):  48%|████▊     | 2424/5000 [00:02<00:00, 2860.88 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 3090/5000 [00:03<00:00, 3037.76 examples/s]tokenizing (num_proc=8):  44%|████▎     | 2186/5000 [00:02<00:01, 2633.91 examples/s]tokenizing (num_proc=8):  56%|█████▌    | 2801/5000 [00:02<00:00, 3090.28 examples/s]tokenizing (num_proc=8):  69%|██████▉   | 3454/5000 [00:03<00:00, 3141.07 examples/s]tokenizing (num_proc=8):  50%|█████     | 2522/5000 [00:02<00:00, 2798.07 examples/s]tokenizing (num_proc=8):  63%|██████▎   | 3166/5000 [00:02<00:00, 3222.25 examples/s]tokenizing (num_proc=8):  76%|███████▋  | 3817/5000 [00:03<00:00, 3262.14 examples/s]tokenizing (num_proc=8):  58%|█████▊    | 2877/5000 [00:02<00:00, 2988.12 examples/s]tokenizing (num_proc=8):  70%|███████   | 3522/5000 [00:03<00:00, 3300.45 examples/s]tokenizing (num_proc=8):  84%|████████▍ | 4191/5000 [00:03<00:00, 3197.46 examples/s]tokenizing (num_proc=8):  65%|██████▍   | 3232/5000 [00:03<00:00, 3109.11 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:04<00:00, 1137.26 examples/s]
+tokenizing (num_proc=8):  77%|███████▋  | 3868/5000 [00:03<00:00, 3257.21 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3592/5000 [00:03<00:00, 3221.83 examples/s]tokenizing (num_proc=8):  91%|█████████ | 4538/5000 [00:03<00:00, 2963.35 examples/s]tokenizing (num_proc=8):   0%|          | 3/5000 [00:02<57:21,  1.45 examples/s]tokenizing (num_proc=8):  84%|████████▍ | 4210/5000 [00:03<00:00, 3070.68 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:04<00:00, 1117.14 examples/s]
+tokenizing (num_proc=8):  79%|███████▉  | 3945/5000 [00:03<00:00, 3275.46 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:04<00:00, 1114.72 examples/s]
+tokenizing (num_proc=8):  97%|█████████▋| 4858/5000 [00:03<00:00, 2394.56 examples/s]tokenizing (num_proc=8):   1%|          | 53/5000 [00:02<02:35, 31.90 examples/s]tokenizing (num_proc=8):  91%|█████████ | 4545/5000 [00:03<00:00, 2619.91 examples/s]tokenizing (num_proc=8):  86%|████████▌ | 4286/5000 [00:03<00:00, 2924.95 examples/s]tokenizing (num_proc=8):   2%|▏         | 103/5000 [00:02<01:11, 68.44 examples/s]tokenizing (num_proc=8):  92%|█████████▏| 4603/5000 [00:03<00:00, 2584.39 examples/s]tokenizing (num_proc=8):  97%|█████████▋| 4832/5000 [00:03<00:00, 2093.68 examples/s]tokenizing (num_proc=8):   6%|▋         | 313/5000 [00:02<00:17, 270.34 examples/s]tokenizing (num_proc=8):  15%|█▍        | 749/5000 [00:02<00:05, 761.99 examples/s]tokenizing (num_proc=8):  98%|█████████▊| 4878/5000 [00:03<00:00, 1976.38 examples/s]tokenizing (num_proc=8):  21%|██        | 1044/5000 [00:02<00:03, 1085.00 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 972.61 examples/s] 
+tokenizing (num_proc=8):  28%|██▊       | 1378/5000 [00:02<00:02, 1475.96 examples/s]tokenizing (num_proc=8):  35%|███▌      | 1766/5000 [00:02<00:01, 1943.36 examples/s]tokenizing (num_proc=8):  43%|████▎     | 2144/5000 [00:03<00:01, 2342.10 examples/s]tokenizing (num_proc=8):  51%|█████     | 2539/5000 [00:03<00:00, 2701.56 examples/s]tokenizing (num_proc=8):  58%|█████▊    | 2903/5000 [00:03<00:00, 2903.80 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 3264/5000 [00:03<00:00, 3030.44 examples/s]tokenizing (num_proc=8):  72%|███████▏  | 3619/5000 [00:03<00:00, 3154.60 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 984.08 examples/s] 
+tokenizing (num_proc=8):  80%|███████▉  | 3982/5000 [00:03<00:00, 3159.68 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:04<00:00, 1052.65 examples/s]
+tokenizing (num_proc=8):  87%|████████▋ | 4334/5000 [00:03<00:00, 3146.40 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:04<00:00, 1020.34 examples/s]
+tokenizing (num_proc=8):  93%|█████████▎| 4669/5000 [00:03<00:00, 2723.39 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 4966/5000 [00:04<00:00, 1581.25 examples/s]tokenizing (num_proc=8): 100%|██████████| 5000/5000 [00:05<00:00, 958.89 examples/s] 
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:17,549] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:17,789] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 03:57:17,816] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:18,238] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[2026-05-03 03:57:18,329] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-05-03 03:57:18,488] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-05-03 03:57:18,488] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 03:57:18,520] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+Detected kernel version 5.4.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:19,010] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-05-03 03:57:19,013] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:19,184] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-05-03 03:57:19,591] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[2026-05-03 03:57:19,702] [INFO] [comm.py:637:init_distributed] cdb=None
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[2026-05-03 03:57:19,857] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-05-03 03:57:20,280] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+================================================================================
+orig examples      : 5000
+packed examples    : 3581
+total orig tokens  : 5188619
+total packed tokens: 5188619
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-05-03 03:57:20,845] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-05-03 03:57:21,537] [INFO] [comm.py:637:init_distributed] cdb=None
+[W CUDAAllocatorConfig.h:28] Warning: expandable_segments not supported on this platform (function operator())
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Creating extension directory /home/xzh/.cache/torch_extensions/py310_cu121/cpu_adam...
+Emitting ninja build file /home/xzh/.cache/torch_extensions/py310_cu121/cpu_adam/build.ninja...
+Building extension module cpu_adam...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+Using /home/xzh/.cache/torch_extensions/py310_cu121 as PyTorch extensions root...
+[1/3] c++ -MMD -MF cpu_adam.o.d -DTORCH_EXTENSION_NAME=cpu_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/TH -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/THC -isystem /data/xzh/miniconda3/envs/rlvr_eval/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -g -Wno-reorder -L/usr/local/cuda/lib64 -lcudart -lcublas -g -march=native -fopenmp -D__AVX256__ -D__ENABLE_CUDA__ -DBF16_AVAILABLE -c /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/cpu_adam.cpp -o cpu_adam.o 
+[2/3] c++ -MMD -MF cpu_adam_impl.o.d -DTORCH_EXTENSION_NAME=cpu_adam -DTORCH_API_INCLUDE_EXTENSION_H -DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\" -I/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/csrc/includes -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/TH -isystem /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/include/THC -isystem /data/xzh/miniconda3/envs/rlvr_eval/include/python3.10 -D_GLIBCXX_USE_CXX11_ABI=0 -fPIC -std=c++17 -O3 -std=c++17 -g -Wno-reorder -L/usr/local/cuda/lib64 -lcudart -lcublas -g -march=native -fopenmp -D__AVX256__ -D__ENABLE_CUDA__ -DBF16_AVAILABLE -c /data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/ops/csrc/adam/cpu_adam_impl.cpp -o cpu_adam_impl.o 
+[3/3] c++ cpu_adam.o cpu_adam_impl.o -shared -lcurand -L/usr/local/cuda/lib64 -L/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/lib -lc10 -ltorch_cpu -ltorch -ltorch_python -o cpu_adam.so
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 30.007543325424194 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 28.372298002243042 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 27.97580647468567 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 29.867147207260132 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 29.279792547225952 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 29.7711238861084 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 26.47039771080017 seconds
+Loading extension module cpu_adam...
+Time to load cpu_adam op: 28.569584131240845 seconds
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 279, in main
+[rank3]:     trainer.train()
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 1932, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/trainer.py", line 2089, in _inner_training_loop
+[rank3]:     model, self.optimizer = self.accelerator.prepare(self.model, self.optimizer)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1296, in prepare
+[rank3]:     result = self._prepare_deepspeed(*args)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/accelerator.py", line 1771, in _prepare_deepspeed
+[rank3]:     engine, optimizer, _, lr_scheduler = deepspeed.initialize(**kwargs)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/__init__.py", line 181, in initialize
+[rank3]:     engine = DeepSpeedEngine(args=args,
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 264, in __init__
+[rank3]:     self._configure_distributed_model(model)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 1147, in _configure_distributed_model
+[rank3]:     self.module.to(self.device)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2796, in to
+[rank3]:     return super().to(*args, **kwargs)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1173, in to
+[rank3]:     return self._apply(convert)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 779, in _apply
+[rank3]:     module._apply(fn)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 779, in _apply
+[rank3]:     module._apply(fn)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 804, in _apply
+[rank3]:     param_applied = fn(param)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1159, in convert
+[rank3]:     return t.to(
+[rank3]: torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.01 GiB. GPU  has a total capacity of 23.65 GiB of which 944.50 MiB is free. Process 612266 has 22.33 GiB memory in use. Including non-PyTorch memory, this process has 384.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+W0503 03:57:52.562000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619833 closing signal SIGTERM
+W0503 03:57:52.562000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619834 closing signal SIGTERM
+W0503 03:57:52.563000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619835 closing signal SIGTERM
+W0503 03:57:52.563000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619837 closing signal SIGTERM
+W0503 03:57:52.563000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619838 closing signal SIGTERM
+W0503 03:57:52.563000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619839 closing signal SIGTERM
+W0503 03:57:52.564000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:851] Sending process 619840 closing signal SIGTERM
+E0503 03:57:53.709000 140705713062528 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 3 (pid: 619836) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-05-03_03:57:52
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 619836)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

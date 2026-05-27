@@ -1,0 +1,47 @@
+nohup: ignoring input
+[INFO] Loaded rows: 30
+[INFO] Already done: 0
+[INFO] Pending: 30
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v87_final_strict_bridge.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 final-strict-bridge:   0%|          | 0/30 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-strict-bridge:   3%|▎         | 1/30 [00:43<21:02, 43.52s/it][ONE] sid=fixed5000_00001_orig_3591 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:   7%|▋         | 2/30 [01:27<20:21, 43.61s/it][ONE] sid=fixed5000_00002_orig_29325 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:  10%|█         | 3/30 [02:10<19:32, 43.44s/it][ONE] sid=fixed5000_00003_orig_15918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-strict-bridge:  13%|█▎        | 4/30 [02:39<16:17, 37.61s/it][ONE] sid=fixed5000_00004_orig_38942 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-strict-bridge:  17%|█▋        | 5/30 [03:14<15:22, 36.91s/it][ONE] sid=fixed5000_00005_orig_6599 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-strict-bridge:  20%|██        | 6/30 [04:01<16:03, 40.14s/it][ONE] sid=fixed5000_00006_orig_11738 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:  23%|██▎       | 7/30 [04:38<15:05, 39.37s/it][ONE] sid=fixed5000_00007_orig_31620 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-strict-bridge:  27%|██▋       | 8/30 [05:18<14:24, 39.32s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=20 main=6 backup=0 Q=0.84703125
+v10 final-strict-bridge:  30%|███       | 9/30 [06:00<14:02, 40.12s/it][ONE] sid=fixed5000_00009_orig_2369 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-strict-bridge:  33%|███▎      | 10/30 [06:52<14:38, 43.93s/it][ONE] sid=fixed5000_00010_orig_37478 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-strict-bridge:  37%|███▋      | 11/30 [07:35<13:49, 43.64s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:  40%|████      | 12/30 [08:20<13:15, 44.20s/it][ONE] sid=fixed5000_00012_orig_34780 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-strict-bridge:  43%|████▎     | 13/30 [09:08<12:50, 45.29s/it][ONE] sid=fixed5000_00013_orig_3257 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-strict-bridge:  47%|████▋     | 14/30 [09:49<11:43, 43.97s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-strict-bridge:  50%|█████     | 15/30 [10:44<11:50, 47.33s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=local_clarification reason=best_main_candidate tcand=16 main=11 backup=0 Q=0.7562092112799018
+v10 final-strict-bridge:  53%|█████▎    | 16/30 [11:34<11:13, 48.08s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=step_split reason=best_main_candidate tcand=8 main=3 backup=0 Q=0.7328030438474363
+v10 final-strict-bridge:  57%|█████▋    | 17/30 [12:16<10:01, 46.23s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:  60%|██████    | 18/30 [12:58<08:59, 44.96s/it][ONE] sid=fixed5000_00018_orig_30572 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 final-strict-bridge:  63%|██████▎   | 19/30 [13:30<07:32, 41.11s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-strict-bridge:  67%|██████▋   | 20/30 [14:09<06:44, 40.40s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-strict-bridge:  70%|███████   | 21/30 [14:46<05:54, 39.39s/it][ONE] sid=fixed5000_00021_orig_23160 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-strict-bridge:  73%|███████▎  | 22/30 [15:29<05:23, 40.41s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 final-strict-bridge:  77%|███████▋  | 23/30 [16:17<04:58, 42.63s/it][ONE] sid=fixed5000_00023_orig_29781 changed=True type=step_split reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.5263475050961945
+v10 final-strict-bridge:  80%|████████  | 24/30 [17:06<04:28, 44.79s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 final-strict-bridge:  83%|████████▎ | 25/30 [18:06<04:06, 49.22s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 final-strict-bridge:  87%|████████▋ | 26/30 [19:11<03:35, 54.00s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 final-strict-bridge:  90%|█████████ | 27/30 [20:10<02:46, 55.45s/it][ONE] sid=fixed5000_00027_orig_8003 changed=True type=step_split reason=best_main_candidate tcand=12 main=2 backup=0 Q=0.5789681008426039
+v10 final-strict-bridge:  93%|█████████▎| 28/30 [21:09<01:53, 56.53s/it][ONE] sid=fixed5000_00028_orig_4171 changed=True type=step_split reason=best_main_candidate tcand=16 main=2 backup=0 Q=0.7136367661309071
+v10 final-strict-bridge:  97%|█████████▋| 29/30 [21:58<00:54, 54.17s/it][ONE] sid=fixed5000_00029_orig_34333 changed=True type=step_split reason=best_main_candidate tcand=8 main=3 backup=0 Q=0.6851852380896842
+[INFO] flushed 5 rows
+v10 final-strict-bridge: 100%|██████████| 30/30 [22:50<00:00, 53.63s/it]v10 final-strict-bridge: 100%|██████████| 30/30 [22:50<00:00, 45.68s/it]
+[DONE] Saved to: /data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v10_gapaware_controller_v87_final_strict_bridge.jsonl

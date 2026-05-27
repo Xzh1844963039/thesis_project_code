@@ -1,0 +1,435 @@
+nohup: ignoring input
+loaded=30 done=0 todo=30 output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed30_gpt4omini_cot_v16_api_fixed.jsonl
+row=0 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "10 + x + 0 \equiv 0 \mod{9} \\Rightarrow x \equiv 8 \\mod{9}",
+ "brief_reason": "This shows
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "We need to find \( x \) such that \( 10 + x \equiv 0 \mod{9} \). This simplifies to \( x \eq
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "We need \( 10 + x \equiv 0 \mod{9} \), which simplifies to \( x \equiv -1 \mod{9} \). Sinc
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=1 ok_calls=3 teacher_candidate_count=2 chosen=local_clarification
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "From ac = b^2, we can express c as c = \\frac{b^2}{a}.",
+ "brief_reason": "This relation co
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "From the equation \( a^2 + b^2 = \frac{a^2 b^2}{a^2 - b^2} \), we can isolate \( a^2 \) and 
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "From \\( a^2 + b^2 = \\frac{a^2 b^2}{a^2 - b^2} \\), we can isolate \\( b^2 \\) to express
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=ok
+row=2 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "2x + 2 = 2(x + 1)",
+ "brief_reason": "This shows that the expression is positive when \( x 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Thus, \( |x+2| - |x| = (x + 2) - (-x) = 2x + 2 \).",
+ "split_step_2": "(which is positive if
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "- Thus, \( |x+2| - |x| = (x + 2) - (-x) = 2x + 2 \) (which is positive if \( x > -1 \), ze
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=3 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "5^{\frac{x - 4}{\sqrt{x}+2}} = 5^{x - 8}",
+ "brief_reason": "This shows the equality of the
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "The left-hand side becomes: 5^{\frac{x}{\sqrt{x}+2}} \cdot (5^{-1})^{\frac{4}{\sqrt{x}+2}}."
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "5^{\frac{x}{\sqrt{x}+2}} \cdot (5^{-1})^{\frac{4}{\sqrt{x}+2}} = 5^{\frac{x}{\sqrt{x}+2}} 
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=4 ok_calls=3 teacher_candidate_count=1 chosen=bridge_insert
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "F(-x) = f(-x) - f(x) = -F(x)",
+ "brief_reason": "This shows that F(-x) equals -F(x), confir
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "A function \( g(x) \) is **even** if \( g(-x) = g(x) \) for all \( x \).",
+ "split_step_2": 
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "A function \( g(x) \) is **odd** if for all \( x \), it holds that \( g(-x) = -g(x) \).",
+
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+progress=5/30
+row=5 ok_calls=3 teacher_candidate_count=1 chosen=local_clarification
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "|\overrightarrow{CB}| = \sqrt{(3 - 3x)^2 + \left(\frac{x\sqrt{3}}{2}\right)^2} = \sqrt{(3(1
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Calculate the vector \(\overrightarrow{BA}\) as follows: \(\overrightarrow{BA} = A - B = \le
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "- \\(\\overrightarrow{BA} = A - B = \\left(-\\frac{x}{2} - 3, \\frac{x\\sqrt{3}}{2} - \\fr
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=ok
+row=6 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "D = \left( \frac{20 \cdot x_C + 220}{31}, \frac{20 \cdot y_C}{31} \right) = \left( \frac{20
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "The coordinates of point D can be found using the section formula, since D divides BC in the
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "D = \left( \frac{20 \cdot x_C + 220}{31}, \frac{20 \cdot y_C}{31} \right)",
+ "brief_reason
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=split_too_long
+  build task=local_clarification build_status=parse_failed
+row=7 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "Using the relationship for the chord length, we have: 2 = 2r_A \sin(60^\circ) \implies r_A 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "1. **Identify the Geometry**: We have two circles with centers \( A \) and \( B \), which in
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "1. **Identify the Geometry**: We have two circles with centers \( A \) and \( B \), which 
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=8 ok_calls=3 teacher_candidate_count=2 chosen=local_clarification
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "The absolute values can be represented as 7, 6, 5, 4, 3, 2, 1, 0, where each value correspo
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "To satisfy the condition that the absolute values are nonincreasing, we can think of the arr
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "7, 6, 5, 4, 3, 2, 1, 0",
+ "brief_reason": "This step lists the absolute values in nonincre
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=split_too_long
+  build task=local_clarification build_status=ok
+row=9 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "h' = h = 2\sqrt{3} \cdot \frac{8}{4} = 4\sqrt{3}",
+ "brief_reason": "This relates the heigh
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Calculate the height from point B to line AC using the sine function in triangle A B C: h = 
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "h = A B \cdot \sin(\angle A B C) = 4 \cdot \sin(60^\circ) = 4 \cdot \frac{\sqrt{3}}{2} = 2
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+progress=10/30
+row=10 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "(c, d) = (-b, a)",
+ "brief_reason": "This transformation represents the 90-degree rotation 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "To proceed, we can express \( c \) and \( d \) in terms of \( a \) and \( b \) using the ort
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "To proceed, we can express \( c \) and \( d \) in terms of \( a \) and \( b \) using the o
+  build task=bridge_insert build_status=bridge_too_short
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=11 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "b^2 - 4ac = 100 - 36 = 64",
+ "brief_reason": "This step calculates the discriminant of the 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Using the quadratic formula, we find the roots of the equation \(x^2 - 10x + 9 = 0\) as foll
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \frac{10 \pm \sqrt{(-10)^2 - 4 \cdot 1 \cdot 9}}{
+  build task=bridge_insert build_status=bridge_not_local_enough
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=12 ok_calls=3 teacher_candidate_count=3 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "4 \text{ minutes} = 2 \text{ minutes (fast)} + 2 \text{ minutes (slow)}",
+ "brief_reason": 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "In one hour, the fast clock is 2 minutes ahead. In one hour, the slow clock is 2 minutes beh
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "\text{Net gain} = 2 \text{ minutes (gained by fast clock)} + 2 \text{ minutes (lost by slo
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=ok
+row=13 ok_calls=3 teacher_candidate_count=2 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "Since y_2 = 1, we have y_1 \\leq 1.",
+ "brief_reason": "This establishes a concrete relatio
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "From \\( \\max(y_1, y_2) = 1 \\), we know that \\( y_2 \\) must be at least 1. Therefore, \\
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "- \( \max(y_1, y_2) = 1 \) implies \( y_1 \) can be \( 0 \) or \( 1 \) while \( y_2 \) mus
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=parse_failed
+row=14 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "8x - \frac{11}{2}x = \left(8 - \frac{11}{2}\right)x",
+ "brief_reason": "This step shows the
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Using the property of logarithms, we have: \\ln\\left(\\frac{1 + 8x}{2 + 11x}\\right) = \\ln
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "\ln\left(\frac{1 + 8x}{2 + 11x}\right) \approx 8x - \left(\ln(2) + \frac{11x}{2}\right) = 
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=split_too_long
+  build task=local_clarification build_status=parse_failed
+progress=15/30
+row=15 ok_calls=3 teacher_candidate_count=2 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "n = 4, \quad k = 3 \implies \text{Number of ways} = \binom{4+3-1}{3-1} = \binom{6}{2} = 15"
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "For the white balls, we have: n = 3, k = 3. The number of ways to distribute them is given b
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "n = 3, \\quad k = 3 \\implies \\text{Number of ways} = \\binom{3+3-1}{3-1} = \\binom{5}{2}
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=ok
+row=16 ok_calls=3 teacher_candidate_count=1 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "2(\log_{10} 2 - 1) = \log_{10} 4 - 2",
+ "brief_reason": "This relation connects the logarit
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "For \\(\\sqrt{\\log_{0.04} x + 1}\\): \\sqrt{\\frac{y}{2(\\log_{10} 2 - 1)} + 1} = \\sqrt{\\
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "\sqrt{\frac{y}{2(\log_{10} 2 - 1)} + 1} = \sqrt{\frac{y + 2(\log_{10} 2 - 1)}{2(\log_{10} 
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=parse_failed
+row=17 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "x_2^2 = \frac{(-1 - \sqrt{13})^2}{4} = \frac{1 + 2\sqrt{13} + 13}{4} = \frac{14 + 2\sqrt{13
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "x_2^2 = \left(\frac{-1 - \sqrt{13}}{2}\right)^2 = \frac{(-1 - \sqrt{13})^2}{4}",
+ "split_ste
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "x_2^2 = \left(\frac{-1 - \sqrt{13}}{2}\right)^2 = \frac{(-1 - \sqrt{13})^2}{4} = \frac{1 +
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=18 ok_calls=3 teacher_candidate_count=3 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "y = \frac{x}{2} + 13 = \frac{8}{2} + 13 = 4 + 13 = 17",
+ "brief_reason": "This step applies
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "y = \frac{x}{2} + 13 = \frac{8}{2} + 13",
+ "split_step_2": "y = 4 + 13 = 17",
+ "brief_reason
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "y = \frac{x}{2} + 13 = \frac{8}{2} + 13 = 4 + 13 = 17 \\text{ (since } x = 8 \\text{ is ev
+  build task=bridge_insert build_status=ok
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=ok
+row=19 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "dx = 1.016 - 1 = 0.016.",
+ "brief_reason": "This step calculates the change in x, which is 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "f(1) = \frac{1}{\sqrt{2(1)^2 + (1) + 1}} = \frac{1}{\sqrt{2 + 1 + 1}}.",
+ "split_step_2": "f
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "f(1) = \frac{1}{\sqrt{2(1)^2 + (1) + 1}} = \frac{1}{\sqrt{2 \cdot 1 + 1 + 1}} = \frac{1}{\
+  build task=bridge_insert build_status=bridge_not_local_enough
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+progress=20/30
+row=20 ok_calls=3 teacher_candidate_count=2 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "16 = 3 + 4 + \text{Area of } D E F",
+ "brief_reason": "This equation relates the area of tr
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Calculate the area of triangle D E F using the area of the rectangle: \text{Area of } D E F 
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "\\text{Area of } D E F = 16 - 3 - 4",
+ "brief_reason": "This simplifies the equation by di
+  build task=bridge_insert build_status=bridge_not_local_enough
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=ok
+row=21 ok_calls=3 teacher_candidate_count=2 chosen=step_split
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "|A| = |A \setminus (B \cup C)| + x + y + 1",
+ "brief_reason": "This step clarifies the expr
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "|A| = |A \\setminus (B \\cup C)| + |A \\cap B| + |A \\cap C| - |A \\cap B \\cap C|",
+ "split
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "|A| = |A \\setminus (B \\cup C)| + |A \\cap B| + |A \\cap C| + |A \\cap B \\cap C|",
+ "bri
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=ok
+  build task=local_clarification build_status=ok
+row=22 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "r' = 4\varphi^3 + 3\ln(2) \cdot 2^{\sin(3\varphi)} \cos(3\varphi)",
+ "brief_reason": "This 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "r' = \frac{d}{d\varphi}(\varphi^4) + \frac{d}{d\varphi}(2^{\sin(3\varphi)})",
+ "split_step_2
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "r' = \frac{d}{d\varphi}(\varphi^4) + \frac{d}{d\varphi}(2^{\sin(3\varphi)}) = 4\varphi^3 +
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=23 ok_calls=3 teacher_candidate_count=1 chosen=local_clarification
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "1^2 - 4 \cdot 1 \cdot (-130) = 1 + 520 = 521",
+ "brief_reason": "This step calculates the d
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "n = \frac{-1 \pm \sqrt{1^2 - 4 \cdot 1 \cdot (-130)}}{2 \cdot 1} = \frac{-1 \pm \sqrt{1 + 52
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "n = \\frac{-1 \\pm \\sqrt{1^2 - 4 \\cdot 1 \\cdot (-130)}}{2 \\cdot 1} = \\frac{-1 \\pm \\
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=ok
+row=24 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "720! = 720 \times 719!",
+ "brief_reason": "This relation allows us to express \\frac{720!}{
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "To find \(k\) and \(n\), we can express \(\frac{720!}{6}\) as a multiple of \(719!\):",
+ "sp
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "where \(n\) is as large as possible. To find \(k\) and \(n\), we can express \(\frac{720!}
+  build task=bridge_insert build_status=bridge_too_short
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+progress=25/30
+row=25 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "The area of triangle \( ABC \) can also be expressed as \( K = \frac{1}{2} \times AC \times
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "Next, we denote the lengths \( AM = x \) and \( CM = y \).",
+ "split_step_2": "Since \( AC =
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "Next, we denote the lengths \( AM = x \) and \( CM = y \), so \( AC = AM + CM = x + y = 15
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=26 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "Since 89 is prime, the possible orders of a modulo p are 1 or 89, and for ord_p(a) = 89, we
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "We know that \(p\) divides \(\frac{a^{89}-1}{a-1}\) if and only if \(a^{89} \equiv 1 \pmod{p
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "We know that \(p\) divides \(\frac{a^{89}-1}{a-1}\) if and only if \(a^{89} \equiv 1 \pmod
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=27 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "1 - \cos^2(\theta/2) = \sin^2(\theta/2)",
+ "brief_reason": "This relates the sine and cosin
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "8. **Using the Pythagorean Identity**: Recall that \( \sin^2(x) + \cos^2(x) = 1 \). We can e
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "8. **Using the Pythagorean Identity**: Recall that \( \sin^2(x) + \cos^2(x) = 1 \). We can
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=28 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "Calculating the difference and sum of votes gives us: \( b - a = 66 - 63 = 3 \) and \( b + 
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "To find the number of valid sequences where Toner Drum's votes never exceed Celery Hilton's 
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "To find the number of valid sequences where Toner Drum's votes never exceed Celery Hilton'
+  build task=bridge_insert build_status=parse_failed
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+row=29 ok_calls=3 teacher_candidate_count=0 chosen=keep
+  task=bridge_insert status=ok preview=```json
+{
+ "inserted_step": "E = xy(x - y)",
+ "brief_reason": "This reformulation shows how the expression depends on bo
+  task=step_split status=ok preview=```json
+{
+ "split_step_1": "To find the maximum possible value of the expression \( E = x^2 y - y^2 x \) where \( x \) a
+  task=local_clarification status=ok preview=```json
+{
+ "clarified_step": "To find the maximum possible value of the expression \( E = x^2 y - y^2 x \) where \( x \)
+  build task=bridge_insert build_status=bridge_too_short
+  build task=step_split build_status=parse_failed
+  build task=local_clarification build_status=parse_failed
+progress=30/30
+rows=30 changed=12 types={'keep': 18, 'local_clarification': 4, 'bridge_insert': 1, 'step_split': 7} teacher_ok_calls=90/90

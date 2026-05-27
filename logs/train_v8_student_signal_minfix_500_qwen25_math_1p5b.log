@@ -1,0 +1,349 @@
+nohup: ignoring input
+W0426 02:35:53.669000 140600028762752 torch/distributed/run.py:757] 
+W0426 02:35:53.669000 140600028762752 torch/distributed/run.py:757] *****************************************
+W0426 02:35:53.669000 140600028762752 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0426 02:35:53.669000 140600028762752 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 500 examples [00:00, 4985.04 examples/s]Generating train split: 500 examples [00:00, 4790.42 examples/s]
+tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/500 [00:00<?, ? examples/s]tokenizing (num_proc=8):   1%|▏         | 7/500 [00:00<00:57,  8.57 examples/s]tokenizing (num_proc=8):   1%|          | 4/500 [00:00<01:36,  5.13 examples/s]tokenizing (num_proc=8):   1%|          | 5/500 [00:00<01:24,  5.85 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/500 [00:00<00:57,  8.60 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/500 [00:00<00:55,  8.94 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/500 [00:00<00:55,  8.94 examples/s]tokenizing (num_proc=8):   1%|          | 4/500 [00:00<01:42,  4.83 examples/s]tokenizing (num_proc=8):  11%|█         | 55/500 [00:00<00:05, 77.39 examples/s]tokenizing (num_proc=8):   5%|▍         | 24/500 [00:00<00:13, 34.94 examples/s]tokenizing (num_proc=8):  10%|█         | 52/500 [00:00<00:06, 73.69 examples/s]tokenizing (num_proc=8):   6%|▋         | 32/500 [00:00<00:10, 42.92 examples/s]tokenizing (num_proc=8):   1%|          | 4/500 [00:00<01:45,  4.71 examples/s]tokenizing (num_proc=8):   5%|▌         | 26/500 [00:00<00:13, 35.60 examples/s]tokenizing (num_proc=8):   6%|▌         | 28/500 [00:00<00:11, 39.38 examples/s]tokenizing (num_proc=8):   5%|▌         | 25/500 [00:00<00:14, 33.82 examples/s]tokenizing (num_proc=8):  20%|█▉        | 98/500 [00:01<00:02, 137.30 examples/s]tokenizing (num_proc=8):  11%|█▏        | 57/500 [00:00<00:05, 86.05 examples/s]tokenizing (num_proc=8):  20%|█▉        | 98/500 [00:01<00:02, 139.37 examples/s]tokenizing (num_proc=8):  16%|█▌        | 81/500 [00:01<00:03, 123.72 examples/s]tokenizing (num_proc=8):  24%|██▍       | 121/500 [00:01<00:02, 174.72 examples/s]tokenizing (num_proc=8):  16%|█▌        | 79/500 [00:01<00:03, 121.58 examples/s]tokenizing (num_proc=8):   6%|▌         | 28/500 [00:00<00:12, 37.29 examples/s]tokenizing (num_proc=8):  15%|█▍        | 74/500 [00:01<00:04, 105.48 examples/s]tokenizing (num_proc=8):  48%|████▊     | 240/500 [00:01<00:00, 391.51 examples/s]tokenizing (num_proc=8):  24%|██▍       | 121/500 [00:01<00:02, 183.68 examples/s]tokenizing (num_proc=8):  27%|██▋       | 133/500 [00:01<00:01, 199.79 examples/s]tokenizing (num_proc=8):  24%|██▎       | 118/500 [00:01<00:02, 172.39 examples/s]tokenizing (num_proc=8):  50%|█████     | 252/500 [00:01<00:00, 359.73 examples/s]tokenizing (num_proc=8):  17%|█▋        | 86/500 [00:01<00:03, 121.70 examples/s]tokenizing (num_proc=8):  42%|████▏     | 210/500 [00:01<00:01, 288.93 examples/s]tokenizing (num_proc=8):  27%|██▋       | 133/500 [00:01<00:01, 188.11 examples/s]tokenizing (num_proc=8):  37%|███▋      | 183/500 [00:01<00:01, 259.88 examples/s]tokenizing (num_proc=8):  41%|████      | 203/500 [00:01<00:00, 308.47 examples/s]tokenizing (num_proc=8):  61%|██████▏   | 307/500 [00:01<00:00, 391.63 examples/s]tokenizing (num_proc=8):  38%|███▊      | 189/500 [00:01<00:01, 282.57 examples/s]tokenizing (num_proc=8):  31%|███▏      | 157/500 [00:01<00:01, 221.86 examples/s]tokenizing (num_proc=8):  67%|██████▋   | 335/500 [00:01<00:00, 456.23 examples/s]tokenizing (num_proc=8):  66%|██████▋   | 332/500 [00:01<00:00, 398.54 examples/s]tokenizing (num_proc=8):  39%|███▊      | 193/500 [00:01<00:01, 263.52 examples/s]tokenizing (num_proc=8):  52%|█████▏    | 259/500 [00:01<00:00, 376.23 examples/s]tokenizing (num_proc=8):  74%|███████▎  | 368/500 [00:01<00:00, 433.82 examples/s]tokenizing (num_proc=8):  49%|████▊     | 243/500 [00:01<00:00, 333.41 examples/s]tokenizing (num_proc=8):  64%|██████▍   | 320/500 [00:01<00:00, 460.43 examples/s]tokenizing (num_proc=8):  43%|████▎     | 215/500 [00:01<00:00, 291.75 examples/s]tokenizing (num_proc=8):  81%|████████  | 403/500 [00:01<00:00, 467.62 examples/s]tokenizing (num_proc=8):  62%|██████▏   | 308/500 [00:01<00:00, 457.30 examples/s]tokenizing (num_proc=8):  82%|████████▏ | 412/500 [00:01<00:00, 466.07 examples/s]tokenizing (num_proc=8):  63%|██████▎   | 317/500 [00:01<00:00, 412.74 examples/s]tokenizing (num_proc=8):  86%|████████▋ | 432/500 [00:01<00:00, 471.85 examples/s]tokenizing (num_proc=8):  77%|███████▋  | 383/500 [00:01<00:00, 491.09 examples/s]tokenizing (num_proc=8):  74%|███████▎  | 368/500 [00:01<00:00, 524.44 examples/s]tokenizing (num_proc=8):  63%|██████▎   | 313/500 [00:01<00:00, 428.22 examples/s]tokenizing (num_proc=8):  76%|███████▌  | 378/500 [00:01<00:00, 512.70 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 467/500 [00:01<00:00, 480.67 examples/s]tokenizing (num_proc=8):  99%|█████████▉| 494/500 [00:01<00:00, 521.23 examples/s]tokenizing (num_proc=8):  86%|████████▌ | 428/500 [00:01<00:00, 589.92 examples/s]tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 511.64 examples/s]tokenizing (num_proc=8):  75%|███████▌  | 375/500 [00:01<00:00, 461.02 examples/s]tokenizing (num_proc=8):  94%|█████████▍| 469/500 [00:01<00:00, 599.69 examples/s]tokenizing (num_proc=8):  94%|█████████▍| 471/500 [00:01<00:00, 536.36 examples/s]tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 576.20 examples/s]tokenizing (num_proc=8):  89%|████████▉ | 447/500 [00:01<00:00, 480.51 examples/s]tokenizing (num_proc=8):  87%|████████▋ | 436/500 [00:01<00:00, 497.59 examples/s]tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 278.43 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 272.74 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 517.53 examples/s]tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 254.78 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 268.00 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 264.48 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 257.12 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:02<00:00, 246.43 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 500/500 [00:01<00:00, 250.19 examples/s]
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-26 02:36:20,383] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-26 02:36:20,425] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-26 02:36:20,488] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-26 02:36:20,523] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-26 02:36:20,543] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 500
+packed examples    : 335
+total orig tokens  : 498696
+total packed tokens: 498696
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-26 02:36:20,576] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-26 02:36:20,642] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-26 02:36:20,680] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-26 02:36:21,288] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,288] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,328] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,394] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,396] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,396] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2026-04-26 02:36:21,506] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,580] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-26 02:36:21,612] [INFO] [comm.py:637:init_distributed] cdb=None
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank0]:     main()
+[rank0]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank0]:     training_args = TrainingArguments(
+[rank0]:   File "<string>", line 129, in __init__
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank0]:     self.device
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank0]:     return self._setup_devices
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank0]:     cached = self.fget(obj)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank0]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank0]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank0]:     raise NotImplementedError(
+[rank0]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank6]:     main()
+[rank6]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank6]:     training_args = TrainingArguments(
+[rank6]:   File "<string>", line 129, in __init__
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank6]:     self.device
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank6]:     return self._setup_devices
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank6]:     cached = self.fget(obj)
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank6]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank6]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank6]:     raise NotImplementedError(
+[rank6]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank2]:     main()
+[rank2]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank2]:     training_args = TrainingArguments(
+[rank2]:   File "<string>", line 129, in __init__
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank2]:     self.device
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank2]:     return self._setup_devices
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank2]:     cached = self.fget(obj)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank2]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank2]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank2]:     raise NotImplementedError(
+[rank2]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank5]:     main()
+[rank5]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank5]:     training_args = TrainingArguments(
+[rank5]:   File "<string>", line 129, in __init__
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank5]:     self.device
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank5]:     return self._setup_devices
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank5]:     cached = self.fget(obj)
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank5]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank5]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank5]:     raise NotImplementedError(
+[rank5]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank7]:     main()
+[rank7]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank7]:     training_args = TrainingArguments(
+[rank7]:   File "<string>", line 129, in __init__
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank7]:     self.device
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank7]:     return self._setup_devices
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank7]:     cached = self.fget(obj)
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank7]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank7]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank7]:     raise NotImplementedError(
+[rank7]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank4]:     main()
+[rank4]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank4]:     training_args = TrainingArguments(
+[rank4]:   File "<string>", line 129, in __init__
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank4]:     self.device
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank4]:     return self._setup_devices
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank4]:     cached = self.fget(obj)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank4]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank4]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank4]:     raise NotImplementedError(
+[rank4]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank3]:     main()
+[rank3]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank3]:     training_args = TrainingArguments(
+[rank3]:   File "<string>", line 129, in __init__
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank3]:     self.device
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank3]:     return self._setup_devices
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank3]:     cached = self.fget(obj)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank3]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank3]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank3]:     raise NotImplementedError(
+[rank3]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 285, in <module>
+[rank1]:     main()
+[rank1]:   File "/data/xzh/gap_repro/train_srft_sft_packed_eos.py", line 243, in main
+[rank1]:     training_args = TrainingArguments(
+[rank1]:   File "<string>", line 129, in __init__
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 1693, in __post_init__
+[rank1]:     self.device
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2171, in device
+[rank1]:     return self._setup_devices
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/utils/generic.py", line 60, in __get__
+[rank1]:     cached = self.fget(obj)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py", line 2108, in _setup_devices
+[rank1]:     self.distributed_state = PartialState(**accelerator_state_kwargs)
+[rank1]:   File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/accelerate/state.py", line 292, in __init__
+[rank1]:     raise NotImplementedError(
+[rank1]: NotImplementedError: Using RTX 4000 series doesn't support faster communication broadband via P2P or IB. Please set `NCCL_P2P_DISABLE="1"` and `NCCL_IB_DISABLE="1" or use `accelerate launch` which will do this automatically.
+E0426 02:36:23.708000 140600028762752 torch/distributed/elastic/multiprocessing/api.py:826] failed (exitcode: 1) local_rank: 0 (pid: 2309379) of binary: /data/xzh/miniconda3/envs/rlvr_eval/bin/python3.10
+Traceback (most recent call last):
+  File "/data/xzh/miniconda3/envs/rlvr_eval/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 879, in main
+    run(args)
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/run.py", line 870, in run
+    elastic_launch(
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 263, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_srft_sft_packed_eos.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 2309380)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 2309381)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 2309382)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 2309383)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[5]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 5 (local_rank: 5)
+  exitcode  : 1 (pid: 2309384)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 2309385)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[7]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 7 (local_rank: 7)
+  exitcode  : 1 (pid: 2309386)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-04-26_02:36:23
+  host      : ubuntu49
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 2309379)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

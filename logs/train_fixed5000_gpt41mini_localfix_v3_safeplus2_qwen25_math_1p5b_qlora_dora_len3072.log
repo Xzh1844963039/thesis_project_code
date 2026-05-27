@@ -1,0 +1,127 @@
+nohup: 忽略输入
+W0409 03:46:40.454000 140268981379712 torch/distributed/run.py:757] 
+W0409 03:46:40.454000 140268981379712 torch/distributed/run.py:757] *****************************************
+W0409 03:46:40.454000 140268981379712 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0409 03:46:40.454000 140268981379712 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 3458 examples [00:00, 27175.37 examples/s]Generating train split: 5000 examples [00:00, 27499.70 examples/s]
+[2026-04-09 03:46:53,393] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-09 03:46:53,397] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-09 03:46:53,441] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-09 03:46:53,475] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[2026-04-09 03:46:53,765] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[2026-04-09 03:46:54,154] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[2026-04-09 03:46:54,573] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+[93m [WARNING] [0m On Ampere and higher architectures please use CUDA 11+
+  0%|          | 0/87 [00:00<?, ?it/s]You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+  1%|          | 1/87 [00:14<20:27, 14.28s/it]  2%|▏         | 2/87 [00:27<19:45, 13.94s/it]  3%|▎         | 3/87 [00:41<19:15, 13.75s/it]  5%|▍         | 4/87 [00:55<18:57, 13.71s/it]  6%|▌         | 5/87 [01:08<18:35, 13.61s/it]                                              {'loss': 0.3457, 'grad_norm': 0.13308672606945038, 'learning_rate': 0.00019972037971811802, 'epoch': 0.17}
+  6%|▌         | 5/87 [01:08<18:35, 13.61s/it]  7%|▋         | 6/87 [01:22<18:18, 13.57s/it]  8%|▊         | 7/87 [01:35<18:11, 13.64s/it]  9%|▉         | 8/87 [01:49<17:54, 13.60s/it] 10%|█         | 9/87 [02:03<17:48, 13.70s/it] 11%|█▏        | 10/87 [02:16<17:30, 13.64s/it]                                               {'loss': 0.2831, 'grad_norm': 0.04833098500967026, 'learning_rate': 0.00019659258262890683, 'epoch': 0.34}
+ 11%|█▏        | 10/87 [02:16<17:30, 13.64s/it] 13%|█▎        | 11/87 [02:30<17:22, 13.72s/it] 14%|█▍        | 12/87 [02:44<17:11, 13.76s/it] 15%|█▍        | 13/87 [02:58<16:56, 13.74s/it] 16%|█▌        | 14/87 [03:11<16:37, 13.67s/it] 17%|█▋        | 15/87 [03:25<16:21, 13.63s/it]                                               {'loss': 0.2627, 'grad_norm': 0.037869490683078766, 'learning_rate': 0.0001900968867902419, 'epoch': 0.5}
+ 17%|█▋        | 15/87 [03:25<16:21, 13.63s/it] 18%|█▊        | 16/87 [03:39<16:10, 13.68s/it] 20%|█▉        | 17/87 [03:52<15:56, 13.66s/it] 21%|██        | 18/87 [04:06<15:49, 13.76s/it] 22%|██▏       | 19/87 [04:20<15:34, 13.74s/it] 23%|██▎       | 20/87 [04:34<15:23, 13.79s/it]                                               {'loss': 0.2456, 'grad_norm': 0.03266104310750961, 'learning_rate': 0.00018045977797666684, 'epoch': 0.67}
+ 23%|██▎       | 20/87 [04:34<15:23, 13.79s/it] 24%|██▍       | 21/87 [04:48<15:15, 13.87s/it] 25%|██▌       | 22/87 [05:02<15:01, 13.87s/it] 26%|██▋       | 23/87 [05:16<14:46, 13.86s/it] 28%|██▊       | 24/87 [05:29<14:29, 13.81s/it] 29%|██▊       | 25/87 [05:43<14:20, 13.88s/it]                                               {'loss': 0.2372, 'grad_norm': 0.03297365829348564, 'learning_rate': 0.00016801727377709194, 'epoch': 0.84}
+ 29%|██▊       | 25/87 [05:43<14:20, 13.88s/it] 30%|██▉       | 26/87 [05:57<14:06, 13.88s/it] 31%|███       | 27/87 [06:11<13:48, 13.80s/it] 32%|███▏      | 28/87 [06:24<13:32, 13.78s/it] 33%|███▎      | 29/87 [06:38<13:14, 13.70s/it] 34%|███▍      | 30/87 [06:52<13:05, 13.78s/it]                                               {'loss': 0.2363, 'grad_norm': 0.029659979045391083, 'learning_rate': 0.00015320320765153367, 'epoch': 1.01}
+ 34%|███▍      | 30/87 [06:52<13:05, 13.78s/it] 36%|███▌      | 31/87 [07:06<12:49, 13.74s/it] 37%|███▋      | 32/87 [07:20<12:40, 13.83s/it] 38%|███▊      | 33/87 [07:34<12:31, 13.92s/it] 39%|███▉      | 34/87 [07:47<12:12, 13.81s/it] 40%|████      | 35/87 [08:01<11:53, 13.73s/it]                                               {'loss': 0.2246, 'grad_norm': 0.030518585816025734, 'learning_rate': 0.00013653410243663952, 'epoch': 1.17}
+ 40%|████      | 35/87 [08:01<11:53, 13.73s/it] 41%|████▏     | 36/87 [08:15<11:41, 13.75s/it] 43%|████▎     | 37/87 [08:29<11:30, 13.81s/it] 44%|████▎     | 38/87 [08:42<11:13, 13.75s/it] 45%|████▍     | 39/87 [08:56<11:01, 13.79s/it] 46%|████▌     | 40/87 [09:10<10:44, 13.72s/it]                                               {'loss': 0.2222, 'grad_norm': 0.031126804649829865, 'learning_rate': 0.00011859116071629149, 'epoch': 1.34}
+ 46%|████▌     | 40/87 [09:10<10:44, 13.72s/it] 47%|████▋     | 41/87 [09:24<10:32, 13.76s/it] 48%|████▊     | 42/87 [09:37<10:17, 13.71s/it] 49%|████▉     | 43/87 [09:51<10:03, 13.71s/it] 51%|█████     | 44/87 [10:05<09:49, 13.72s/it] 52%|█████▏    | 45/87 [10:18<09:35, 13.71s/it]                                               {'loss': 0.2228, 'grad_norm': 0.030308958142995834, 'learning_rate': 0.0001, 'epoch': 1.51}
+ 52%|█████▏    | 45/87 [10:18<09:35, 13.71s/it] 53%|█████▎    | 46/87 [10:32<09:20, 13.67s/it] 54%|█████▍    | 47/87 [10:46<09:06, 13.67s/it] 55%|█████▌    | 48/87 [10:59<08:50, 13.61s/it] 56%|█████▋    | 49/87 [11:13<08:39, 13.66s/it] 57%|█████▋    | 50/87 [11:27<08:28, 13.74s/it]                                               {'loss': 0.2156, 'grad_norm': 0.030235281214118004, 'learning_rate': 8.140883928370855e-05, 'epoch': 1.68}
+ 57%|█████▋    | 50/87 [11:27<08:28, 13.74s/it] 59%|█████▊    | 51/87 [11:40<08:13, 13.71s/it] 60%|█████▉    | 52/87 [11:54<07:58, 13.68s/it] 61%|██████    | 53/87 [12:08<07:44, 13.67s/it] 62%|██████▏   | 54/87 [12:21<07:33, 13.73s/it] 63%|██████▎   | 55/87 [12:35<07:20, 13.77s/it]                                               {'loss': 0.2185, 'grad_norm': 0.030148861929774284, 'learning_rate': 6.34658975633605e-05, 'epoch': 1.85}
+ 63%|██████▎   | 55/87 [12:35<07:20, 13.77s/it] 64%|██████▍   | 56/87 [12:49<07:06, 13.75s/it] 66%|██████▌   | 57/87 [13:03<06:53, 13.77s/it] 67%|██████▋   | 58/87 [13:16<06:37, 13.70s/it] 68%|██████▊   | 59/87 [13:31<06:28, 13.88s/it] 69%|██████▉   | 60/87 [13:44<06:11, 13.77s/it]                                               {'loss': 0.2149, 'grad_norm': 0.03216363489627838, 'learning_rate': 4.6796792348466356e-05, 'epoch': 2.01}
+ 69%|██████▉   | 60/87 [13:44<06:11, 13.77s/it] 70%|███████   | 61/87 [13:58<06:00, 13.88s/it] 71%|███████▏  | 62/87 [14:12<05:46, 13.87s/it] 72%|███████▏  | 63/87 [14:26<05:32, 13.84s/it] 74%|███████▎  | 64/87 [14:40<05:16, 13.77s/it] 75%|███████▍  | 65/87 [14:53<05:02, 13.74s/it]                                               {'loss': 0.2068, 'grad_norm': 0.030334146693348885, 'learning_rate': 3.198272622290804e-05, 'epoch': 2.18}
+ 75%|███████▍  | 65/87 [14:53<05:02, 13.74s/it] 76%|███████▌  | 66/87 [15:07<04:48, 13.76s/it] 77%|███████▋  | 67/87 [15:21<04:33, 13.67s/it] 78%|███████▊  | 68/87 [15:35<04:21, 13.77s/it] 79%|███████▉  | 69/87 [15:48<04:07, 13.75s/it] 80%|████████  | 70/87 [16:02<03:52, 13.68s/it]                                               {'loss': 0.2114, 'grad_norm': 0.03085130825638771, 'learning_rate': 1.9540222023333166e-05, 'epoch': 2.35}
+ 80%|████████  | 70/87 [16:02<03:52, 13.68s/it] 82%|████████▏ | 71/87 [16:16<03:39, 13.72s/it] 83%|████████▎ | 72/87 [16:29<03:25, 13.69s/it] 84%|████████▍ | 73/87 [16:43<03:11, 13.67s/it] 85%|████████▌ | 74/87 [16:57<02:58, 13.70s/it] 86%|████████▌ | 75/87 [17:10<02:44, 13.73s/it]                                               {'loss': 0.2096, 'grad_norm': 0.030329648405313492, 'learning_rate': 9.903113209758096e-06, 'epoch': 2.52}
+ 86%|████████▌ | 75/87 [17:10<02:44, 13.73s/it] 87%|████████▋ | 76/87 [17:24<02:31, 13.82s/it] 89%|████████▊ | 77/87 [17:38<02:17, 13.78s/it] 90%|████████▉ | 78/87 [17:52<02:04, 13.84s/it] 91%|█████████ | 79/87 [18:06<01:49, 13.74s/it] 92%|█████████▏| 80/87 [18:19<01:35, 13.66s/it]                                               {'loss': 0.2074, 'grad_norm': 0.030377671122550964, 'learning_rate': 3.40741737109318e-06, 'epoch': 2.69}
+ 92%|█████████▏| 80/87 [18:19<01:35, 13.66s/it] 93%|█████████▎| 81/87 [18:33<01:22, 13.70s/it] 94%|█████████▍| 82/87 [18:47<01:08, 13.75s/it] 95%|█████████▌| 83/87 [19:01<00:55, 13.82s/it] 97%|█████████▋| 84/87 [19:15<00:41, 13.90s/it] 98%|█████████▊| 85/87 [19:29<00:27, 13.90s/it]                                               {'loss': 0.2065, 'grad_norm': 0.029982879757881165, 'learning_rate': 2.7962028188198706e-07, 'epoch': 2.85}
+ 98%|█████████▊| 85/87 [19:29<00:27, 13.90s/it] 99%|█████████▉| 86/87 [19:42<00:13, 13.79s/it]100%|██████████| 87/87 [19:56<00:00, 13.77s/it]/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/peft/utils/save_and_load.py:195: UserWarning: Could not find a config file in /data1/xzh/models/Qwen2.5-Math-1.5B - will assume that the vocabulary was not modified.
+  warnings.warn(
+                                               {'train_runtime': 1197.8273, 'train_samples_per_second': 12.523, 'train_steps_per_second': 0.073, 'train_loss': 0.2328125906401667, 'epoch': 2.92}
+100%|██████████| 87/87 [19:57<00:00, 13.77s/it]100%|██████████| 87/87 [19:57<00:00, 13.76s/it]
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/peft/utils/save_and_load.py:195: UserWarning: Could not find a config file in /data1/xzh/models/Qwen2.5-Math-1.5B - will assume that the vocabulary was not modified.
+  warnings.warn(

@@ -1,0 +1,156 @@
+nohup: 忽略输入
+`torch_dtype` is deprecated! Use `dtype` instead!
+[warn] split=train but max_samples=5 looks small. If this is intentional, ignore this warning.
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:37,  2.14it/s]Loading weights:   5%|▌         | 17/339 [00:00<00:08, 39.03it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:05, 55.91it/s]Loading weights:  11%|█         | 38/339 [00:00<00:05, 52.39it/s]Loading weights:  14%|█▎        | 46/339 [00:01<00:06, 45.81it/s]Loading weights:  19%|█▉        | 64/339 [00:01<00:03, 69.02it/s]Loading weights:  22%|██▏       | 76/339 [00:01<00:03, 76.43it/s]Loading weights:  28%|██▊       | 96/339 [00:01<00:02, 101.88it/s]Loading weights:  33%|███▎      | 112/339 [00:01<00:01, 113.79it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:01, 113.40it/s]Loading weights:  42%|████▏     | 142/339 [00:01<00:01, 119.15it/s]Loading weights:  46%|████▌     | 155/339 [00:01<00:01, 114.61it/s]Loading weights:  49%|████▉     | 167/339 [00:02<00:01, 92.76it/s] Loading weights:  53%|█████▎    | 180/339 [00:02<00:01, 98.08it/s]Loading weights:  58%|█████▊    | 196/339 [00:02<00:01, 110.49it/s]Loading weights:  62%|██████▏   | 209/339 [00:02<00:01, 112.78it/s]Loading weights:  67%|██████▋   | 226/339 [00:02<00:00, 124.87it/s]Loading weights:  72%|███████▏  | 244/339 [00:02<00:00, 125.91it/s]Loading weights:  76%|███████▌  | 258/339 [00:02<00:00, 126.13it/s]Loading weights:  81%|████████▏ | 276/339 [00:02<00:00, 134.20it/s]Loading weights:  86%|████████▌ | 292/339 [00:03<00:00, 124.31it/s]Loading weights:  91%|█████████▏| 310/339 [00:03<00:00, 137.69it/s]Loading weights:  96%|█████████▌| 325/339 [00:03<00:00, 138.53it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 100.09it/s]
+[gapaware] using out_jsonl = ./out/gapaware_math_train_qwen25_math_7b.jsonl
+[gapaware] start: total=5 already_done=0 metric=ppl require_improve=True max_rounds=2 topk_gaps=2
+[gapaware] RESUME enabled. Output (append): ./out/gapaware_math_train_qwen25_math_7b.jsonl
+Gap-aware loop (resume):   0%|          | 0/5 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 42, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': '[proj]无效的令牌 (request id: 2026031323032521095528243270631)', 'type': 'shell_api_error'}}
+Gap-aware loop (resume):  20%|██        | 1/5 [00:02<00:11,  2.84s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 42, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': '[proj]无效的令牌 (request id: 2026031323032783508052033402193)', 'type': 'shell_api_error'}}
+Gap-aware loop (resume):  40%|████      | 2/5 [00:06<00:09,  3.12s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 42, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': '[proj]无效的令牌 (request id: 2026031323033014981959324975311)', 'type': 'shell_api_error'}}
+Gap-aware loop (resume):  60%|██████    | 3/5 [00:07<00:04,  2.20s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 42, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': '[proj]无效的令牌 (request id: 2026031323033413887184017250145)', 'type': 'shell_api_error'}}
+Gap-aware loop (resume):  80%|████████  | 4/5 [00:11<00:02,  2.90s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 42, in call_llm
+    resp = client.chat.completions.create(
+        model=model,
+    ...<3 lines>...
+        max_tokens=max_tokens,
+    )
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/resources/chat/completions/completions.py", line 1204, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<47 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/xzh/miniconda3/lib/python3.13/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': '[proj]无效的令牌 (request id: 2026031323033523179287103743227)', 'type': 'shell_api_error'}}
+Gap-aware loop (resume): 100%|██████████| 5/5 [00:12<00:00,  2.25s/it]Gap-aware loop (resume): 100%|██████████| 5/5 [00:12<00:00,  2.47s/it]
+[id=0] base_ppl=821.3403 final_ppl=821.3403 delta_ppl=+0.0000  base_loss=6.7109 final_loss=6.7109 delta_loss=+0.0000  improved=N
+[id=1] base_ppl=2.0083 final_ppl=2.0083 delta_ppl=+0.0000  base_loss=0.6973 final_loss=0.6973 delta_loss=+0.0000  improved=N
+[id=2] base_ppl=30.2700 final_ppl=30.2700 delta_ppl=+0.0000  base_loss=3.4102 final_loss=3.4102 delta_loss=+0.0000  improved=N
+[id=3] base_ppl=5.3066 final_ppl=5.3066 delta_ppl=+0.0000  base_loss=1.6689 final_loss=1.6689 delta_loss=+0.0000  improved=N
+[id=4] base_ppl=7.7588 final_ppl=7.7588 delta_ppl=+0.0000  base_loss=2.0488 final_loss=2.0488 delta_loss=+0.0000  improved=N
+
+===== Summary (gapaware) =====
+{
+  "method": "gapaware",
+  "n_examples": 5,
+  "improved_cnt": 0,
+  "improved_rate": 0.0,
+  "avg_base_loss": 2.9072265625,
+  "avg_final_loss": 2.9072265625,
+  "avg_delta_loss": 0.0,
+  "avg_base_ppl": 173.33677681796647,
+  "avg_final_ppl": 173.33677681796647,
+  "avg_delta_ppl": 0.0,
+  "median_delta_ppl": 0.0,
+  "std_delta_ppl": 0.0,
+  "n_inf_ppl": 0
+}
+Saved metrics to: ./out/gapaware_math_train_qwen25_math_7b.jsonl.metrics.json

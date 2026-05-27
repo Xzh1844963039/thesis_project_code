@@ -1,0 +1,23 @@
+nohup: 忽略输入
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Traceback (most recent call last):
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/peft/config.py", line 197, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/data1/xzh/gap_repro/out/fixed5000_localfix_v7_balanced_qwen25_math_1p5b_qlora_dora_len3072_retry_lr7e5_ga8'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data1/xzh/gap_repro/merge_lora_model.py", line 31, in <module>
+    main()
+  File "/data1/xzh/gap_repro/merge_lora_model.py", line 22, in main
+    model = PeftModel.from_pretrained(base, args.lora_model)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/peft/peft_model.py", line 372, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/peft/config.py", line 203, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at '/data1/xzh/gap_repro/out/fixed5000_localfix_v7_balanced_qwen25_math_1p5b_qlora_dora_len3072_retry_lr7e5_ga8'

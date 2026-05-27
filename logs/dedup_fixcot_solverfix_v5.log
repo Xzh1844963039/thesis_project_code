@@ -1,0 +1,11 @@
+nohup: 忽略输入
+{
+  "input_total": 6000,
+  "output_total": 5000,
+  "removed_total": 1000,
+  "duplicate_group_stats": {
+    "2": 1000
+  }
+}
+Saved deduped jsonl to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_solverfix_v5_dedup.jsonl
+Saved report json to:   /data1/xzh/gap_repro/out/solverfix_v5_dedup_report.json

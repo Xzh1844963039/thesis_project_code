@@ -1,0 +1,118 @@
+nohup: ignoring input
+W0429 19:57:40.702000 139751672447616 torch/distributed/run.py:757] 
+W0429 19:57:40.702000 139751672447616 torch/distributed/run.py:757] *****************************************
+W0429 19:57:40.702000 139751672447616 torch/distributed/run.py:757] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0429 19:57:40.702000 139751672447616 torch/distributed/run.py:757] *****************************************
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 522 examples [00:00, 1544.61 examples/s]Generating train split: 522 examples [00:00, 1522.03 examples/s]
+tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   0%|          | 0/522 [00:00<?, ? examples/s]tokenizing (num_proc=8):   1%|          | 6/522 [00:00<01:18,  6.57 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/522 [00:00<01:09,  7.43 examples/s]tokenizing (num_proc=8):   1%|          | 4/522 [00:00<02:00,  4.29 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/522 [00:00<01:12,  7.06 examples/s]tokenizing (num_proc=8):   1%|          | 6/522 [00:01<01:28,  5.83 examples/s]tokenizing (num_proc=8):   1%|▏         | 7/522 [00:00<01:10,  7.33 examples/s]tokenizing (num_proc=8):   8%|▊         | 41/522 [00:01<00:09, 50.40 examples/s]tokenizing (num_proc=8):   7%|▋         | 37/522 [00:01<00:11, 43.13 examples/s]tokenizing (num_proc=8):  16%|█▌        | 81/522 [00:01<00:04, 97.27 examples/s]tokenizing (num_proc=8):  12%|█▏        | 61/522 [00:01<00:06, 71.21 examples/s]tokenizing (num_proc=8):  12%|█▏        | 62/522 [00:01<00:06, 70.52 examples/s]tokenizing (num_proc=8):   6%|▋         | 33/522 [00:01<00:12, 39.42 examples/s]tokenizing (num_proc=8):  26%|██▌       | 135/522 [00:01<00:02, 189.26 examples/s]tokenizing (num_proc=8):  29%|██▉       | 151/522 [00:01<00:01, 204.85 examples/s]tokenizing (num_proc=8):  31%|███       | 161/522 [00:01<00:01, 199.15 examples/s]tokenizing (num_proc=8):  24%|██▎       | 123/522 [00:01<00:02, 149.48 examples/s]tokenizing (num_proc=8):  26%|██▌       | 135/522 [00:01<00:02, 163.57 examples/s]tokenizing (num_proc=8):  38%|███▊      | 199/522 [00:01<00:01, 267.75 examples/s]tokenizing (num_proc=8):  17%|█▋        | 90/522 [00:01<00:03, 118.81 examples/s]tokenizing (num_proc=8):  42%|████▏     | 217/522 [00:01<00:01, 282.12 examples/s]tokenizing (num_proc=8):  56%|█████▌    | 292/522 [00:01<00:00, 389.96 examples/s]tokenizing (num_proc=8):  41%|████      | 213/522 [00:01<00:01, 270.06 examples/s]tokenizing (num_proc=8):  37%|███▋      | 195/522 [00:01<00:01, 231.64 examples/s]tokenizing (num_proc=8):  65%|██████▌   | 340/522 [00:01<00:00, 480.82 examples/s]tokenizing (num_proc=8):  27%|██▋       | 140/522 [00:01<00:02, 179.15 examples/s]tokenizing (num_proc=8):  57%|█████▋    | 298/522 [00:01<00:00, 381.53 examples/s]tokenizing (num_proc=8):  74%|███████▎  | 384/522 [00:01<00:00, 492.34 examples/s]tokenizing (num_proc=8):  36%|███▌      | 187/522 [00:01<00:01, 231.33 examples/s]tokenizing (num_proc=8):  66%|██████▋   | 346/522 [00:01<00:00, 449.08 examples/s]tokenizing (num_proc=8):  81%|████████▏ | 425/522 [00:01<00:00, 536.61 examples/s]tokenizing (num_proc=8):  64%|██████▍   | 333/522 [00:01<00:00, 416.51 examples/s]tokenizing (num_proc=8):  75%|███████▍  | 390/522 [00:01<00:00, 497.42 examples/s]tokenizing (num_proc=8):  91%|█████████ | 474/522 [00:01<00:00, 545.11 examples/s]tokenizing (num_proc=8):  78%|███████▊  | 407/522 [00:01<00:00, 479.85 examples/s]tokenizing (num_proc=8):  64%|██████▍   | 335/522 [00:01<00:00, 476.77 examples/s]tokenizing (num_proc=8):  81%|████████  | 421/522 [00:01<00:00, 479.52 examples/s]tokenizing (num_proc=8):  98%|█████████▊| 514/522 [00:01<00:00, 559.06 examples/s]tokenizing (num_proc=8):  89%|████████▉ | 465/522 [00:01<00:00, 498.99 examples/s]tokenizing (num_proc=8):  91%|█████████ | 476/522 [00:01<00:00, 522.56 examples/s]tokenizing (num_proc=8):  79%|███████▉  | 413/522 [00:01<00:00, 535.74 examples/s]tokenizing (num_proc=8):  98%|█████████▊| 511/522 [00:01<00:00, 538.97 examples/s]tokenizing (num_proc=8):  93%|█████████▎| 486/522 [00:01<00:00, 560.28 examples/s]tokenizing (num_proc=8): 100%|██████████| 522/522 [00:01<00:00, 266.77 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 522/522 [00:01<00:00, 270.62 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 522/522 [00:02<00:00, 253.26 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 522/522 [00:02<00:00, 251.19 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 522/522 [00:02<00:00, 248.28 examples/s]
+tokenizing (num_proc=8): 100%|██████████| 522/522 [00:02<00:00, 239.11 examples/s]
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 19:57:52,113] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-29 19:57:52,117] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 19:57:52,233] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-29 19:57:52,265] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-04-29 19:57:52,269] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+================================================================================
+orig examples      : 522
+packed examples    : 295
+total orig tokens  : 463051
+total packed tokens: 463051
+eos_token_id       : 151643
+================================================================================
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/training_args.py:1494: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[2026-04-29 19:57:52,437] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[2026-04-29 19:57:52,937] [INFO] [comm.py:637:init_distributed] cdb=None
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[2026-04-29 19:57:52,979] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 19:57:52,979] [INFO] [comm.py:668:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2026-04-29 19:57:53,011] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 19:57:53,032] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 19:57:53,044] [INFO] [comm.py:637:init_distributed] cdb=None
+[2026-04-29 19:57:53,255] [INFO] [comm.py:637:init_distributed] cdb=None
+Detected kernel version 5.4.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+  0%|          | 0/4 [00:00<?, ?it/s]/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+/data/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/torch/utils/checkpoint.py:464: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  warnings.warn(
+ 25%|██▌       | 1/4 [00:29<01:27, 29.31s/it] 50%|█████     | 2/4 [00:57<00:57, 28.90s/it] 75%|███████▌  | 3/4 [01:26<00:28, 28.71s/it]100%|██████████| 4/4 [01:54<00:00, 28.64s/it]                                             {'train_runtime': 129.4902, 'train_samples_per_second': 2.278, 'train_steps_per_second': 0.031, 'train_loss': 0.341508150100708, 'epoch': 0.96}
+100%|██████████| 4/4 [02:09<00:00, 28.64s/it]100%|██████████| 4/4 [02:09<00:00, 32.37s/it]

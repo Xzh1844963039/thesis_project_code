@@ -1,0 +1,22 @@
+nohup: 忽略输入
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[fix-existing] input_jsonl = /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_final.jsonl
+[fix-existing] out_jsonl   = /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_gapfix_strict.jsonl
+[fix-existing] debug_jsonl = /data1/xzh/gap_repro/out/srft_openr1_math_46k_fixed5000_gpt4omini_cot_gapfix_strict.debug.jsonl
+[fix-existing] total       = 5000
+[fix-existing] already_done= 0
+[fix-existing] pending     = 5000
+Gap-aware fix existing:   0%|          | 0/5000 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:540: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:545: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:562: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:540: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:545: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:562: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Gap-aware fix existing:   0%|          | 1/5000 [00:10<14:06:17, 10.16s/it]Gap-aware fix existing:   0%|          | 2/5000 [00:52<40:16:09, 29.01s/it]Gap-aware fix existing:   0%|          | 3/5000 [00:58<25:58:06, 18.71s/it]Gap-aware fix existing:   0%|          | 4/5000 [01:38<37:13:58, 26.83s/it]Gap-aware fix existing:   0%|          | 5/5000 [02:56<62:50:11, 45.29s/it]

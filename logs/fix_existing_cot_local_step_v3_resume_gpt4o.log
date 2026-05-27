@@ -1,0 +1,787 @@
+nohup: 忽略输入
+Loaded rows: 5000
+Already done: 4640
+Pending: 360
+num_workers=2
+Local step fix v3:   0%|          | 0/360 [00:00<?, ?it/s]Local step fix v3:   0%|          | 1/360 [00:02<15:15,  2.55s/it]Local step fix v3:   1%|          | 2/360 [00:02<07:34,  1.27s/it]Local step fix v3:   1%|          | 3/360 [00:06<12:50,  2.16s/it]Local step fix v3:   1%|          | 4/360 [00:07<10:10,  1.71s/it]Local step fix v3:   1%|▏         | 5/360 [00:07<08:00,  1.35s/it]Local step fix v3:   2%|▏         | 6/360 [00:10<11:15,  1.91s/it]Local step fix v3:   2%|▏         | 7/360 [00:11<08:56,  1.52s/it]Local step fix v3:   2%|▏         | 8/360 [00:13<09:58,  1.70s/it]Local step fix v3:   2%|▎         | 9/360 [00:14<08:29,  1.45s/it]Local step fix v3:   3%|▎         | 10/360 [00:16<10:06,  1.73s/it]Local step fix v3:   3%|▎         | 11/360 [00:18<08:53,  1.53s/it]Local step fix v3:   3%|▎         | 12/360 [00:19<09:19,  1.61s/it]Local step fix v3:   4%|▎         | 13/360 [00:21<08:41,  1.50s/it]Local step fix v3:   4%|▍         | 14/360 [00:22<08:58,  1.56s/it]Local step fix v3:   4%|▍         | 15/360 [00:23<07:20,  1.28s/it]Local step fix v3:   4%|▍         | 16/360 [00:25<08:41,  1.52s/it]Local step fix v3:   5%|▍         | 17/360 [00:25<06:55,  1.21s/it]Local step fix v3:   5%|▌         | 18/360 [00:28<08:41,  1.52s/it]Local step fix v3:   5%|▌         | 19/360 [00:28<07:19,  1.29s/it]Local step fix v3:   6%|▌         | 20/360 [00:30<07:53,  1.39s/it]Local step fix v3:   6%|▌         | 21/360 [00:31<07:29,  1.33s/it]Local step fix v3:   6%|▌         | 22/360 [00:32<06:55,  1.23s/it]Local step fix v3:   6%|▋         | 23/360 [00:34<08:03,  1.44s/it]Local step fix v3:   7%|▋         | 24/360 [00:35<07:44,  1.38s/it]Local step fix v3:   7%|▋         | 25/360 [00:36<07:07,  1.28s/it]Local step fix v3:   7%|▋         | 26/360 [00:38<07:38,  1.37s/it]Local step fix v3:   8%|▊         | 27/360 [00:39<06:29,  1.17s/it]Local step fix v3:   8%|▊         | 28/360 [00:40<07:11,  1.30s/it]Local step fix v3:   8%|▊         | 29/360 [00:41<06:14,  1.13s/it]Local step fix v3:   8%|▊         | 30/360 [00:43<06:49,  1.24s/it]Local step fix v3:   9%|▊         | 31/360 [00:44<06:28,  1.18s/it]Local step fix v3:   9%|▉         | 32/360 [00:45<06:21,  1.16s/it]Local step fix v3:   9%|▉         | 33/360 [00:46<06:08,  1.13s/it]Local step fix v3:   9%|▉         | 34/360 [00:46<05:18,  1.02it/s]Local step fix v3:  10%|▉         | 35/360 [00:50<09:15,  1.71s/it]Local step fix v3:  10%|█         | 36/360 [00:52<10:14,  1.90s/it]Local step fix v3:  10%|█         | 37/360 [00:52<07:40,  1.42s/it]Local step fix v3:  11%|█         | 38/360 [01:02<19:53,  3.71s/it]Local step fix v3:  11%|█         | 39/360 [01:02<15:05,  2.82s/it]Local step fix v3:  11%|█         | 40/360 [01:04<13:03,  2.45s/it]Local step fix v3:  11%|█▏        | 41/360 [01:07<13:53,  2.61s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28905, Requested 1130. Please try again in 70ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  12%|█▏        | 42/360 [01:11<15:59,  3.02s/it]Local step fix v3:  12%|█▏        | 43/360 [01:14<17:00,  3.22s/it]Local step fix v3:  12%|█▎        | 45/360 [01:22<17:42,  3.37s/it]Local step fix v3:  13%|█▎        | 46/360 [01:22<13:24,  2.56s/it]Local step fix v3:  13%|█▎        | 47/360 [01:30<20:58,  4.02s/it]Local step fix v3:  13%|█▎        | 48/360 [01:32<18:14,  3.51s/it]Local step fix v3:  14%|█▎        | 49/360 [01:34<15:26,  2.98s/it]Local step fix v3:  14%|█▍        | 50/360 [01:36<14:56,  2.89s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29336, Requested 1109. Please try again in 890ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  14%|█▍        | 51/360 [01:42<19:49,  3.85s/it]Local step fix v3:  14%|█▍        | 52/360 [01:43<14:35,  2.84s/it]Local step fix v3:  15%|█▍        | 53/360 [01:47<15:56,  3.12s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29536, Requested 994. Please try again in 1.06s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  15%|█▌        | 54/360 [01:51<17:34,  3.44s/it]Local step fix v3:  15%|█▌        | 55/360 [01:54<16:48,  3.30s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29466, Requested 1318. Please try again in 1.568s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  16%|█▌        | 56/360 [01:56<15:41,  3.10s/it]Local step fix v3:  16%|█▌        | 57/360 [02:01<17:10,  3.40s/it]Local step fix v3:  16%|█▌        | 58/360 [02:03<16:01,  3.18s/it]Local step fix v3:  16%|█▋        | 59/360 [02:04<11:47,  2.35s/it]Local step fix v3:  17%|█▋        | 60/360 [02:09<16:42,  3.34s/it]Local step fix v3:  17%|█▋        | 61/360 [02:11<13:57,  2.80s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28881, Requested 1209. Please try again in 180ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  17%|█▋        | 62/360 [02:17<18:27,  3.72s/it]Local step fix v3:  18%|█▊        | 63/360 [02:19<16:45,  3.39s/it]Local step fix v3:  18%|█▊        | 64/360 [02:21<14:36,  2.96s/it]Local step fix v3:  18%|█▊        | 65/360 [02:25<16:00,  3.25s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29051, Requested 1519. Please try again in 1.14s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  18%|█▊        | 66/360 [02:29<17:15,  3.52s/it]Local step fix v3:  19%|█▊        | 67/360 [02:32<16:33,  3.39s/it]Local step fix v3:  19%|█▉        | 68/360 [02:34<13:36,  2.79s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29460, Requested 1268. Please try again in 1.456s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  19%|█▉        | 69/360 [02:41<19:30,  4.02s/it]Local step fix v3:  19%|█▉        | 70/360 [02:42<16:04,  3.33s/it]Local step fix v3:  20%|█▉        | 71/360 [02:45<14:49,  3.08s/it]Local step fix v3:  20%|██        | 72/360 [02:46<12:01,  2.51s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29062, Requested 1045. Please try again in 214ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  20%|██        | 73/360 [02:52<16:13,  3.39s/it]Local step fix v3:  21%|██        | 74/360 [02:54<14:59,  3.14s/it]Local step fix v3:  21%|██        | 75/360 [02:58<15:30,  3.26s/it]Local step fix v3:  21%|██        | 76/360 [02:59<12:08,  2.56s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29039, Requested 974. Please try again in 26ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  21%|██▏       | 77/360 [03:05<16:51,  3.58s/it]Local step fix v3:  22%|██▏       | 78/360 [03:08<16:50,  3.58s/it]Local step fix v3:  22%|██▏       | 79/360 [03:11<15:12,  3.25s/it]Local step fix v3:  22%|██▏       | 80/360 [03:13<13:47,  2.96s/it]Local step fix v3:  22%|██▎       | 81/360 [03:13<10:23,  2.23s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29180, Requested 1109. Please try again in 578ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  23%|██▎       | 82/360 [03:20<15:52,  3.42s/it]Local step fix v3:  23%|██▎       | 83/360 [03:22<14:48,  3.21s/it]Local step fix v3:  23%|██▎       | 84/360 [03:25<13:38,  2.96s/it]Local step fix v3:  24%|██▎       | 85/360 [03:25<10:13,  2.23s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28885, Requested 1272. Please try again in 314ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  24%|██▍       | 86/360 [03:31<14:30,  3.18s/it]Local step fix v3:  24%|██▍       | 87/360 [03:34<15:21,  3.37s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29316, Requested 1756. Please try again in 2.144s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  24%|██▍       | 88/360 [03:38<15:50,  3.49s/it]Local step fix v3:  25%|██▍       | 89/360 [03:41<14:20,  3.18s/it]Local step fix v3:  25%|██▌       | 90/360 [03:44<14:05,  3.13s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28852, Requested 1756. Please try again in 1.216s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  25%|██▌       | 91/360 [03:46<12:34,  2.81s/it]Local step fix v3:  26%|██▌       | 92/360 [03:48<11:41,  2.62s/it]Local step fix v3:  26%|██▌       | 93/360 [03:52<13:11,  2.96s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28844, Requested 1756. Please try again in 1.2s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  26%|██▌       | 94/360 [03:53<11:34,  2.61s/it]Local step fix v3:  26%|██▋       | 95/360 [04:01<18:09,  4.11s/it]Local step fix v3:  27%|██▋       | 97/360 [04:07<16:03,  3.66s/it]Local step fix v3:  27%|██▋       | 98/360 [04:08<12:56,  2.97s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28964, Requested 1286. Please try again in 500ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  28%|██▊       | 99/360 [04:13<15:18,  3.52s/it]Local step fix v3:  28%|██▊       | 100/360 [04:16<13:50,  3.20s/it]Local step fix v3:  28%|██▊       | 101/360 [04:18<12:49,  2.97s/it]Local step fix v3:  28%|██▊       | 102/360 [04:19<10:15,  2.39s/it]Local step fix v3:  29%|██▊       | 103/360 [04:24<13:27,  3.14s/it]Local step fix v3:  29%|██▉       | 104/360 [04:24<09:55,  2.33s/it]Local step fix v3:  29%|██▉       | 105/360 [04:28<11:12,  2.64s/it]Local step fix v3:  29%|██▉       | 106/360 [04:28<08:10,  1.93s/it]Local step fix v3:  30%|██▉       | 107/360 [04:34<13:05,  3.10s/it]Local step fix v3:  30%|███       | 108/360 [04:34<09:40,  2.30s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29032, Requested 1097. Please try again in 258ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  30%|███       | 109/360 [04:39<12:39,  3.03s/it]Local step fix v3:  31%|███       | 110/360 [04:43<13:57,  3.35s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29494, Requested 1097. Please try again in 1.182s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  31%|███       | 111/360 [04:47<15:00,  3.62s/it]Local step fix v3:  31%|███       | 112/360 [04:52<15:46,  3.82s/it]Local step fix v3:  31%|███▏      | 113/360 [04:52<11:32,  2.81s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28768, Requested 1270. Please try again in 76ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  32%|███▏      | 114/360 [04:58<14:51,  3.62s/it]Local step fix v3:  32%|███▏      | 115/360 [04:59<12:42,  3.11s/it]Local step fix v3:  32%|███▏      | 116/360 [05:07<17:29,  4.30s/it]Local step fix v3:  33%|███▎      | 118/360 [05:14<15:51,  3.93s/it]Local step fix v3:  33%|███▎      | 119/360 [05:14<12:14,  3.05s/it]Local step fix v3:  33%|███▎      | 120/360 [05:18<13:11,  3.30s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29211, Requested 1133. Please try again in 688ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  34%|███▎      | 121/360 [05:22<13:53,  3.49s/it]Local step fix v3:  34%|███▍      | 122/360 [05:26<14:59,  3.78s/it]Local step fix v3:  34%|███▍      | 123/360 [05:27<11:10,  2.83s/it]Local step fix v3:  34%|███▍      | 124/360 [05:33<14:35,  3.71s/it]Local step fix v3:  35%|███▍      | 125/360 [05:33<10:44,  2.74s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29281, Requested 1080. Please try again in 722ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  35%|███▌      | 126/360 [05:42<17:24,  4.46s/it]Local step fix v3:  35%|███▌      | 127/360 [05:49<20:20,  5.24s/it]Local step fix v3:  36%|███▌      | 128/360 [05:50<15:32,  4.02s/it]Local step fix v3:  36%|███▌      | 129/360 [05:51<11:55,  3.10s/it]Local step fix v3:  36%|███▌      | 130/360 [05:53<11:03,  2.89s/it]Local step fix v3:  36%|███▋      | 131/360 [05:55<09:40,  2.53s/it]Local step fix v3:  37%|███▋      | 132/360 [05:58<09:45,  2.57s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29671, Requested 1016. Please try again in 1.374s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  37%|███▋      | 133/360 [06:02<11:18,  2.99s/it]Local step fix v3:  37%|███▋      | 134/360 [06:05<12:01,  3.19s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29278, Requested 1426. Please try again in 1.408s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  38%|███▊      | 135/360 [06:09<12:45,  3.40s/it]Local step fix v3:  38%|███▊      | 136/360 [06:11<11:13,  3.01s/it]Local step fix v3:  38%|███▊      | 137/360 [06:14<10:18,  2.77s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28991, Requested 1426. Please try again in 834ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  38%|███▊      | 138/360 [06:17<11:22,  3.07s/it]Local step fix v3:  39%|███▊      | 139/360 [06:22<13:02,  3.54s/it]Local step fix v3:  39%|███▉      | 140/360 [06:24<11:34,  3.16s/it]Local step fix v3:  39%|███▉      | 141/360 [06:25<08:46,  2.41s/it]Local step fix v3:  39%|███▉      | 142/360 [06:30<11:49,  3.25s/it]Local step fix v3:  40%|███▉      | 143/360 [06:31<08:58,  2.48s/it]Local step fix v3:  40%|████      | 144/360 [06:36<12:21,  3.43s/it]Local step fix v3:  40%|████      | 145/360 [06:37<09:15,  2.58s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29371, Requested 925. Please try again in 592ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  41%|████      | 146/360 [06:42<12:02,  3.37s/it]Local step fix v3:  41%|████      | 147/360 [06:44<10:27,  2.95s/it]Local step fix v3:  41%|████      | 148/360 [06:48<11:14,  3.18s/it]Local step fix v3:  41%|████▏     | 149/360 [06:48<08:03,  2.29s/it]Local step fix v3:  42%|████▏     | 150/360 [06:54<12:10,  3.48s/it]Local step fix v3:  42%|████▏     | 151/360 [06:55<09:33,  2.74s/it]Local step fix v3:  42%|████▏     | 152/360 [07:00<11:29,  3.32s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29357, Requested 1271. Please try again in 1.256s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  42%|████▎     | 153/360 [07:04<11:50,  3.43s/it]Local step fix v3:  43%|████▎     | 154/360 [07:07<11:55,  3.47s/it]Local step fix v3:  43%|████▎     | 155/360 [07:10<10:39,  3.12s/it]Local step fix v3:  43%|████▎     | 156/360 [07:13<10:36,  3.12s/it]Local step fix v3:  44%|████▎     | 157/360 [07:15<09:44,  2.88s/it]Local step fix v3:  44%|████▍     | 158/360 [07:15<07:12,  2.14s/it]Local step fix v3:  44%|████▍     | 159/360 [07:21<10:21,  3.09s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28898, Requested 1164. Please try again in 124ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  44%|████▍     | 160/360 [07:23<09:39,  2.90s/it]Local step fix v3:  45%|████▍     | 161/360 [07:26<09:50,  2.97s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29161, Requested 1108. Please try again in 538ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  45%|████▌     | 162/360 [07:30<10:44,  3.26s/it]Local step fix v3:  45%|████▌     | 163/360 [07:34<10:47,  3.29s/it]Local step fix v3:  46%|████▌     | 164/360 [07:35<08:54,  2.73s/it]Local step fix v3:  46%|████▌     | 165/360 [07:36<06:46,  2.08s/it]Local step fix v3:  46%|████▌     | 166/360 [07:45<13:26,  4.16s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28925, Requested 1488. Please try again in 826ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  46%|████▋     | 167/360 [07:47<11:19,  3.52s/it]Local step fix v3:  47%|████▋     | 168/360 [07:49<09:50,  3.07s/it]Local step fix v3:  47%|████▋     | 169/360 [07:52<09:34,  3.01s/it]Local step fix v3:  47%|████▋     | 170/360 [08:16<29:31,  9.32s/it]Local step fix v3:  48%|████▊     | 171/360 [08:20<24:35,  7.81s/it]Local step fix v3:  48%|████▊     | 172/360 [08:22<18:40,  5.96s/it]Local step fix v3:  48%|████▊     | 173/360 [08:24<15:07,  4.85s/it]Local step fix v3:  48%|████▊     | 174/360 [08:25<11:13,  3.62s/it]Local step fix v3:  49%|████▊     | 175/360 [08:26<09:17,  3.02s/it]Local step fix v3:  49%|████▉     | 176/360 [08:27<07:33,  2.47s/it]Local step fix v3:  49%|████▉     | 177/360 [08:29<07:02,  2.31s/it]Local step fix v3:  49%|████▉     | 178/360 [08:31<06:36,  2.18s/it]Local step fix v3:  50%|████▉     | 179/360 [08:32<05:41,  1.89s/it]Local step fix v3:  50%|█████     | 180/360 [08:33<04:34,  1.52s/it]Local step fix v3:  50%|█████     | 181/360 [08:35<04:59,  1.68s/it]Local step fix v3:  51%|█████     | 182/360 [08:39<06:46,  2.29s/it]Local step fix v3:  51%|█████     | 183/360 [08:40<05:34,  1.89s/it]Local step fix v3:  51%|█████     | 184/360 [08:42<05:38,  1.92s/it]Local step fix v3:  51%|█████▏    | 185/360 [08:42<04:09,  1.43s/it]Local step fix v3:  52%|█████▏    | 186/360 [08:44<04:34,  1.58s/it]Local step fix v3:  52%|█████▏    | 187/360 [08:44<03:36,  1.25s/it]Local step fix v3:  52%|█████▏    | 188/360 [08:48<05:39,  1.97s/it]Local step fix v3:  52%|█████▎    | 189/360 [08:52<06:59,  2.45s/it]Local step fix v3:  53%|█████▎    | 190/360 [08:52<05:28,  1.93s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29122, Requested 979. Please try again in 202ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  53%|█████▎    | 191/360 [08:59<09:40,  3.43s/it]Local step fix v3:  53%|█████▎    | 192/360 [09:02<08:40,  3.10s/it]Local step fix v3:  54%|█████▎    | 193/360 [09:02<06:07,  2.20s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29190, Requested 1101. Please try again in 582ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  54%|█████▍    | 194/360 [09:08<09:35,  3.46s/it]Local step fix v3:  54%|█████▍    | 195/360 [09:11<09:22,  3.41s/it]Local step fix v3:  54%|█████▍    | 196/360 [09:13<07:29,  2.74s/it]Local step fix v3:  55%|█████▍    | 197/360 [09:17<09:09,  3.37s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29118, Requested 1129. Please try again in 494ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  55%|█████▌    | 198/360 [09:22<09:57,  3.69s/it]Local step fix v3:  55%|█████▌    | 199/360 [09:25<09:04,  3.38s/it]Local step fix v3:  56%|█████▌    | 200/360 [09:28<09:01,  3.38s/it]Local step fix v3:  56%|█████▌    | 201/360 [09:31<08:24,  3.17s/it]Local step fix v3:  56%|█████▌    | 202/360 [09:34<08:41,  3.30s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29077, Requested 1095. Please try again in 344ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  56%|█████▋    | 203/360 [09:37<08:11,  3.13s/it]Local step fix v3:  57%|█████▋    | 204/360 [09:41<09:12,  3.54s/it]Local step fix v3:  57%|█████▋    | 205/360 [09:43<07:57,  3.08s/it]Local step fix v3:  57%|█████▋    | 206/360 [09:51<11:23,  4.44s/it]Local step fix v3:  57%|█████▊    | 207/360 [09:51<08:12,  3.22s/it]Local step fix v3:  58%|█████▊    | 208/360 [09:59<11:20,  4.48s/it]Local step fix v3:  58%|█████▊    | 209/360 [09:59<08:04,  3.21s/it]Local step fix v3:  58%|█████▊    | 210/360 [10:01<07:02,  2.82s/it]Local step fix v3:  59%|█████▊    | 211/360 [10:04<06:48,  2.74s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29224, Requested 1307. Please try again in 1.062s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  59%|█████▉    | 212/360 [10:06<06:23,  2.59s/it]Local step fix v3:  59%|█████▉    | 213/360 [10:10<07:16,  2.97s/it]Local step fix v3:  60%|█████▉    | 215/360 [10:16<07:24,  3.07s/it]Local step fix v3:  60%|██████    | 217/360 [10:22<07:28,  3.13s/it]Local step fix v3:  61%|██████    | 218/360 [10:23<06:04,  2.56s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29246, Requested 1198. Please try again in 888ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  61%|██████    | 219/360 [10:29<07:47,  3.32s/it]Local step fix v3:  61%|██████    | 220/360 [10:32<07:58,  3.42s/it]Local step fix v3:  61%|██████▏   | 221/360 [10:33<05:58,  2.58s/it]Local step fix v3:  62%|██████▏   | 222/360 [10:39<08:15,  3.59s/it]Local step fix v3:  62%|██████▏   | 223/360 [10:39<06:11,  2.71s/it]Local step fix v3:  62%|██████▏   | 224/360 [10:43<06:48,  3.00s/it]Local step fix v3:  62%|██████▎   | 225/360 [10:44<05:00,  2.22s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29614, Requested 1194. Please try again in 1.616s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  63%|██████▎   | 226/360 [10:52<08:57,  4.01s/it]Local step fix v3:  63%|██████▎   | 227/360 [10:53<07:18,  3.30s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28872, Requested 1405. Please try again in 554ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  63%|██████▎   | 228/360 [10:58<07:48,  3.55s/it]Local step fix v3:  64%|██████▎   | 229/360 [11:00<06:55,  3.17s/it]Local step fix v3:  64%|██████▍   | 230/360 [11:03<07:03,  3.25s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29209, Requested 1275. Please try again in 968ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  64%|██████▍   | 231/360 [11:07<07:20,  3.42s/it]Local step fix v3:  64%|██████▍   | 232/360 [11:09<06:36,  3.10s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29069, Requested 1275. Please try again in 688ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  65%|██████▍   | 233/360 [11:13<07:04,  3.34s/it]Local step fix v3:  65%|██████▌   | 234/360 [11:17<07:21,  3.51s/it]Local step fix v3:  65%|██████▌   | 235/360 [11:18<05:49,  2.80s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28815, Requested 1407. Please try again in 444ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  66%|██████▌   | 236/360 [11:24<07:43,  3.74s/it]Local step fix v3:  66%|██████▌   | 237/360 [11:26<06:33,  3.20s/it]Local step fix v3:  66%|██████▌   | 238/360 [11:29<06:21,  3.13s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28891, Requested 1407. Please try again in 596ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  66%|██████▋   | 239/360 [11:33<06:31,  3.23s/it]Local step fix v3:  67%|██████▋   | 240/360 [11:38<07:46,  3.89s/it]Local step fix v3:  67%|██████▋   | 241/360 [11:39<05:57,  3.01s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29195, Requested 1166. Please try again in 722ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  67%|██████▋   | 242/360 [11:45<07:22,  3.75s/it]Local step fix v3:  68%|██████▊   | 243/360 [11:47<06:27,  3.32s/it]Local step fix v3:  68%|██████▊   | 244/360 [11:51<06:52,  3.56s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29014, Requested 1166. Please try again in 360ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  68%|██████▊   | 245/360 [11:55<07:11,  3.75s/it]Local step fix v3:  68%|██████▊   | 246/360 [11:58<06:19,  3.33s/it]Local step fix v3:  69%|██████▊   | 247/360 [11:58<04:35,  2.44s/it]Local step fix v3:  69%|██████▉   | 248/360 [12:06<07:39,  4.10s/it]Local step fix v3:  69%|██████▉   | 249/360 [12:06<05:36,  3.03s/it]Local step fix v3:  69%|██████▉   | 250/360 [12:14<08:05,  4.41s/it]Local step fix v3:  70%|███████   | 252/360 [12:17<05:21,  2.98s/it]Local step fix v3:  70%|███████   | 253/360 [12:17<04:09,  2.33s/it]Local step fix v3:  71%|███████   | 254/360 [12:19<03:59,  2.26s/it]Local step fix v3:  71%|███████   | 255/360 [12:25<05:38,  3.22s/it]Local step fix v3:  71%|███████   | 256/360 [12:25<04:10,  2.41s/it]Local step fix v3:  71%|███████▏  | 257/360 [12:29<04:54,  2.86s/it]Local step fix v3:  72%|███████▏  | 258/360 [12:30<03:40,  2.17s/it]Local step fix v3:  72%|███████▏  | 259/360 [12:39<06:58,  4.14s/it]Local step fix v3:  72%|███████▏  | 260/360 [12:39<05:12,  3.13s/it]Local step fix v3:  72%|███████▎  | 261/360 [12:45<06:12,  3.77s/it]Local step fix v3:  73%|███████▎  | 262/360 [12:46<05:06,  3.13s/it]Local step fix v3:  73%|███████▎  | 263/360 [12:50<05:19,  3.29s/it]Local step fix v3:  73%|███████▎  | 264/360 [12:50<03:56,  2.46s/it]Local step fix v3:  74%|███████▎  | 265/360 [12:54<04:20,  2.74s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29067, Requested 1204. Please try again in 542ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  74%|███████▍  | 266/360 [12:56<04:02,  2.58s/it]Local step fix v3:  74%|███████▍  | 267/360 [13:00<04:40,  3.02s/it]Local step fix v3:  74%|███████▍  | 268/360 [13:02<04:11,  2.73s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29754, Requested 1204. Please try again in 1.916s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  75%|███████▍  | 269/360 [13:06<04:31,  2.98s/it]Local step fix v3:  75%|███████▌  | 270/360 [13:08<04:18,  2.88s/it]Local step fix v3:  75%|███████▌  | 271/360 [13:11<04:13,  2.85s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29537, Requested 1204. Please try again in 1.482s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  76%|███████▌  | 272/360 [13:15<04:42,  3.21s/it]Local step fix v3:  76%|███████▌  | 273/360 [13:15<03:25,  2.36s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29087, Requested 1095. Please try again in 364ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  76%|███████▌  | 274/360 [13:24<05:58,  4.17s/it]Local step fix v3:  76%|███████▋  | 275/360 [13:26<04:59,  3.52s/it]Local step fix v3:  77%|███████▋  | 276/360 [13:26<03:39,  2.61s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29472, Requested 1242. Please try again in 1.428s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  77%|███████▋  | 277/360 [13:32<04:44,  3.43s/it]Local step fix v3:  77%|███████▋  | 278/360 [13:36<04:57,  3.63s/it]Local step fix v3:  78%|███████▊  | 279/360 [13:38<04:28,  3.31s/it]Local step fix v3:  78%|███████▊  | 280/360 [13:39<03:12,  2.41s/it]Local step fix v3:  78%|███████▊  | 281/360 [13:45<04:32,  3.45s/it]Local step fix v3:  78%|███████▊  | 282/360 [13:45<03:19,  2.55s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29150, Requested 1260. Please try again in 820ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29018, Requested 1070. Please try again in 176ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  79%|███████▊  | 283/360 [13:55<06:16,  4.89s/it]Local step fix v3:  79%|███████▉  | 284/360 [13:56<04:27,  3.52s/it]Local step fix v3:  79%|███████▉  | 285/360 [13:58<03:48,  3.05s/it]Local step fix v3:  79%|███████▉  | 286/360 [13:59<03:16,  2.66s/it]Local step fix v3:  80%|███████▉  | 287/360 [14:04<03:50,  3.16s/it]Local step fix v3:  80%|████████  | 288/360 [14:04<02:55,  2.44s/it]Local step fix v3:  80%|████████  | 289/360 [14:09<03:44,  3.16s/it]Local step fix v3:  81%|████████  | 290/360 [14:10<02:46,  2.38s/it]Local step fix v3:  81%|████████  | 291/360 [14:15<03:48,  3.32s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29319, Requested 1075. Please try again in 788ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  81%|████████  | 292/360 [14:19<03:51,  3.41s/it]Local step fix v3:  81%|████████▏ | 293/360 [14:22<03:45,  3.37s/it]Local step fix v3:  82%|████████▏ | 294/360 [14:23<02:50,  2.59s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29378, Requested 1070. Please try again in 896ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  82%|████████▏ | 295/360 [14:29<03:49,  3.53s/it]Local step fix v3:  82%|████████▏ | 296/360 [14:33<03:53,  3.66s/it]Local step fix v3:  82%|████████▎ | 297/360 [14:33<02:43,  2.60s/it]Local step fix v3:  83%|████████▎ | 298/360 [14:40<03:57,  3.83s/it]Local step fix v3:  83%|████████▎ | 299/360 [14:40<02:58,  2.92s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29073, Requested 1280. Please try again in 706ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28611, Requested 1424. Please try again in 70ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  83%|████████▎ | 300/360 [14:49<04:47,  4.78s/it]Local step fix v3:  84%|████████▎ | 301/360 [14:52<03:54,  3.97s/it]Local step fix v3:  84%|████████▍ | 302/360 [14:52<02:43,  2.81s/it]Local step fix v3:  84%|████████▍ | 303/360 [14:58<03:36,  3.79s/it]Local step fix v3:  84%|████████▍ | 304/360 [14:59<02:47,  2.99s/it]Local step fix v3:  85%|████████▍ | 305/360 [15:03<02:56,  3.22s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29414, Requested 969. Please try again in 766ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  85%|████████▌ | 306/360 [15:06<03:03,  3.40s/it]Local step fix v3:  85%|████████▌ | 307/360 [15:08<02:24,  2.73s/it]Local step fix v3:  86%|████████▌ | 308/360 [15:11<02:25,  2.80s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29596, Requested 1066. Please try again in 1.324s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  86%|████████▌ | 309/360 [15:15<02:41,  3.17s/it]Local step fix v3:  86%|████████▌ | 310/360 [15:19<02:53,  3.48s/it]Local step fix v3:  86%|████████▋ | 311/360 [15:19<02:03,  2.52s/it]Local step fix v3:  87%|████████▋ | 312/360 [15:22<02:08,  2.68s/it]Local step fix v3:  87%|████████▋ | 313/360 [15:24<01:49,  2.33s/it]Local step fix v3:  87%|████████▋ | 314/360 [15:28<02:19,  3.03s/it]Local step fix v3:  88%|████████▊ | 315/360 [15:28<01:37,  2.17s/it]Local step fix v3:  88%|████████▊ | 316/360 [15:35<02:30,  3.43s/it]Local step fix v3:  88%|████████▊ | 317/360 [15:35<01:50,  2.58s/it]Local step fix v3:  88%|████████▊ | 318/360 [15:39<02:05,  2.99s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29166, Requested 1479. Please try again in 1.29s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  89%|████████▊ | 319/360 [15:42<01:56,  2.85s/it]Local step fix v3:  89%|████████▉ | 320/360 [15:44<01:45,  2.64s/it]Local step fix v3:  89%|████████▉ | 321/360 [15:47<01:43,  2.66s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29069, Requested 1479. Please try again in 1.096s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  89%|████████▉ | 322/360 [15:52<02:05,  3.31s/it]Local step fix v3:  90%|████████▉ | 323/360 [15:54<01:48,  2.94s/it]Local step fix v3:  90%|█████████ | 324/360 [15:56<01:41,  2.81s/it]Local step fix v3:  90%|█████████ | 325/360 [15:58<01:24,  2.41s/it]Local step fix v3:  91%|█████████ | 326/360 [16:03<01:47,  3.15s/it]Local step fix v3:  91%|█████████ | 327/360 [16:04<01:22,  2.51s/it]Local step fix v3:  91%|█████████ | 328/360 [16:12<02:14,  4.22s/it]Local step fix v3:  91%|█████████▏| 329/360 [16:12<01:35,  3.08s/it]Local step fix v3:  92%|█████████▏| 330/360 [16:14<01:25,  2.84s/it]Local step fix v3:  92%|█████████▏| 332/360 [16:21<01:22,  2.94s/it]Local step fix v3:  92%|█████████▎| 333/360 [16:22<01:09,  2.56s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29229, Requested 864. Please try again in 186ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  93%|█████████▎| 334/360 [16:26<01:18,  3.00s/it]Local step fix v3:  93%|█████████▎| 335/360 [16:30<01:20,  3.21s/it]Local step fix v3:  93%|█████████▎| 336/360 [16:32<01:08,  2.85s/it]Local step fix v3:  94%|█████████▎| 337/360 [16:36<01:14,  3.25s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28846, Requested 1281. Please try again in 254ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  94%|█████████▍| 339/360 [16:43<01:10,  3.35s/it]Local step fix v3:  94%|█████████▍| 340/360 [16:47<01:07,  3.37s/it]Local step fix v3:  95%|█████████▍| 341/360 [16:49<00:59,  3.11s/it]Local step fix v3:  95%|█████████▌| 342/360 [16:50<00:44,  2.48s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29551, Requested 1327. Please try again in 1.756s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  95%|█████████▌| 343/360 [16:55<00:55,  3.27s/it]Local step fix v3:  96%|█████████▌| 344/360 [17:00<00:58,  3.65s/it]Local step fix v3:  96%|█████████▌| 345/360 [17:02<00:50,  3.37s/it]Local step fix v3:  96%|█████████▌| 346/360 [17:03<00:36,  2.62s/it]Local step fix v3:  96%|█████████▋| 347/360 [17:08<00:44,  3.41s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29459, Requested 1532. Please try again in 1.981s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  97%|█████████▋| 348/360 [17:12<00:42,  3.58s/it]Local step fix v3:  97%|█████████▋| 349/360 [17:15<00:35,  3.19s/it]Local step fix v3:  97%|█████████▋| 350/360 [17:17<00:28,  2.88s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29321, Requested 1532. Please try again in 1.706s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  98%|█████████▊| 351/360 [17:21<00:28,  3.21s/it]Local step fix v3:  98%|█████████▊| 352/360 [17:25<00:28,  3.50s/it]Local step fix v3:  98%|█████████▊| 353/360 [17:25<00:17,  2.56s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29162, Requested 1090. Please try again in 503ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 28850, Requested 1413. Please try again in 526ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3:  98%|█████████▊| 354/360 [17:35<00:28,  4.71s/it]Local step fix v3:  99%|█████████▊| 355/360 [17:36<00:18,  3.69s/it]Local step fix v3:  99%|█████████▉| 356/360 [17:41<00:16,  4.06s/it]Local step fix v3:  99%|█████████▉| 357/360 [17:41<00:08,  2.89s/it]Local step fix v3:  99%|█████████▉| 358/360 [17:47<00:07,  3.74s/it]Traceback (most recent call last):
+  File "/data1/xzh/llm_api.py", line 50, in call_llm
+    resp = client.chat.completions.create(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/data1/xzh/miniconda3/envs/rlvr_eval/lib/python3.10/site-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-qwaO2toZTdqZldgnOFt0VhNp on tokens per min (TPM): Limit 30000, Used 29331, Requested 1238. Please try again in 1.138s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}
+Local step fix v3: 100%|█████████▉| 359/360 [17:52<00:03,  3.93s/it]Local step fix v3: 100%|██████████| 360/360 [17:55<00:00,  3.76s/it]Local step fix v3: 100%|██████████| 360/360 [17:55<00:00,  2.99s/it]
+Done. Saved to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v3.jsonl

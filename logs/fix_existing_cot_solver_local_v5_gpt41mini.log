@@ -1,0 +1,6 @@
+nohup: 忽略输入
+Loaded rows: 5000
+Already done: 0
+Pending: 5000
+num_workers=2
+Solver local fix v5:   0%|          | 0/5000 [00:00<?, ?it/s]Solver local fix v5:   0%|          | 1/5000 [00:03<5:01:23,  3.62s/it]Solver local fix v5:   0%|          | 2/5000 [00:04<2:41:36,  1.94s/it]Solver local fix v5:   0%|          | 3/5000 [00:06<3:06:55,  2.24s/it]Solver local fix v5:   0%|          | 4/5000 [00:09<3:19:36,  2.40s/it]Solver local fix v5:   0%|          | 5/5000 [00:11<2:49:48,  2.04s/it]Solver local fix v5:   0%|          | 6/5000 [00:14<3:20:27,  2.41s/it]

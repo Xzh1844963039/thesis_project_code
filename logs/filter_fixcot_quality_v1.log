@@ -1,0 +1,19 @@
+nohup: 忽略输入
+{
+  "fixed_total": 5000,
+  "orig_total": 5000,
+  "clean_total": 350,
+  "bad_total": 4650,
+  "missing_in_fixed_total": 0,
+  "missing_in_fixed_sample_ids_head": [],
+  "bad_reason_counts": {
+    "repeated_tokens": 5000,
+    "fallback_bad_json": 3946,
+    "no_effective_fix": 3946,
+    "repeated_lines": 3548,
+    "dirty_generation_pattern": 7
+  }
+}
+Saved clean to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v4_clean.jsonl
+Saved bad to:   /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v4_bad.jsonl
+Saved report to:/data1/xzh/gap_repro/out/fixcot_localfix_v4_quality_report.json

@@ -1,0 +1,44 @@
+nohup: ignoring input
+[INFO] Loaded rows: 60
+[INFO] Already done: 0
+[INFO] Pending: 60
+[INFO] num_workers=1
+[INFO] output=/data/xzh/gap_repro/data/srft_openr1_math_46k_fixed60_gpt4omini_cot_v10_gapaware_controller_v9b_bridge_precision_fixed.jsonl
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO] Loaded student scorer from /data/xzh/models/Qwen2.5-Math-1.5B on cuda, dtype=float16
+v10 bridge-precision-fixed:   0%|          | 0/60 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+[ONE] sid=fixed5000_00000_orig_27419 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:   2%|▏         | 1/60 [00:37<37:21, 37.98s/it][ONE] sid=fixed5000_00001_orig_3591 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:   3%|▎         | 2/60 [01:21<40:08, 41.52s/it][ONE] sid=fixed5000_00002_orig_29325 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:   5%|▌         | 3/60 [01:55<36:09, 38.06s/it][ONE] sid=fixed5000_00003_orig_15918 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:   7%|▋         | 4/60 [02:25<32:18, 34.61s/it][ONE] sid=fixed5000_00004_orig_38942 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 bridge-precision-fixed:   8%|▊         | 5/60 [02:58<31:13, 34.07s/it][ONE] sid=fixed5000_00005_orig_6599 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.5840861061596356
+v10 bridge-precision-fixed:  10%|█         | 6/60 [03:33<31:05, 34.54s/it][ONE] sid=fixed5000_00006_orig_11738 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  12%|█▏        | 7/60 [04:16<32:43, 37.04s/it][ONE] sid=fixed5000_00007_orig_31620 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  13%|█▎        | 8/60 [05:02<34:40, 40.00s/it][ONE] sid=fixed5000_00008_orig_6936 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=20 main=16 backup=0 Q=0.8602287968441815
+v10 bridge-precision-fixed:  15%|█▌        | 9/60 [06:10<41:24, 48.71s/it][ONE] sid=fixed5000_00009_orig_2369 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 bridge-precision-fixed:  17%|█▋        | 10/60 [06:56<39:51, 47.83s/it][ONE] sid=fixed5000_00010_orig_37478 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  18%|█▊        | 11/60 [07:25<34:28, 42.22s/it][ONE] sid=fixed5000_00011_orig_42463 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  20%|██        | 12/60 [07:57<31:12, 39.02s/it][ONE] sid=fixed5000_00012_orig_34780 changed=True type=local_clarification reason=best_main_candidate tcand=4 main=1 backup=0 Q=0.5040385915639465
+v10 bridge-precision-fixed:  22%|██▏       | 13/60 [08:28<28:43, 36.68s/it][ONE] sid=fixed5000_00013_orig_3257 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  23%|██▎       | 14/60 [09:15<30:31, 39.82s/it][ONE] sid=fixed5000_00014_orig_34863 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 bridge-precision-fixed:  25%|██▌       | 15/60 [09:53<29:19, 39.09s/it][ONE] sid=fixed5000_00015_orig_36228 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=16 main=5 backup=0 Q=0.5708709939638744
+v10 bridge-precision-fixed:  27%|██▋       | 16/60 [10:37<29:52, 40.74s/it][ONE] sid=fixed5000_00016_orig_8002 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=12 main=3 backup=0 Q=0.8253584957645177
+v10 bridge-precision-fixed:  28%|██▊       | 17/60 [11:35<32:50, 45.83s/it][ONE] sid=fixed5000_00017_orig_30076 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  30%|███       | 18/60 [12:21<32:06, 45.87s/it][ONE] sid=fixed5000_00018_orig_30572 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  32%|███▏      | 19/60 [13:09<31:52, 46.64s/it][ONE] sid=fixed5000_00019_orig_3354 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 bridge-precision-fixed:  33%|███▎      | 20/60 [13:56<31:03, 46.59s/it][ONE] sid=fixed5000_00020_orig_9338 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  35%|███▌      | 21/60 [14:41<30:00, 46.17s/it][ONE] sid=fixed5000_00021_orig_23160 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  37%|███▋      | 22/60 [15:15<27:03, 42.72s/it][ONE] sid=fixed5000_00022_orig_40208 changed=False type=keep reason=no_valid_candidate tcand=4 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  38%|███▊      | 23/60 [15:49<24:42, 40.06s/it][ONE] sid=fixed5000_00023_orig_29781 changed=True type=pedagogical_rewrite reason=best_main_candidate tcand=8 main=5 backup=0 Q=0.7056835818766586
+v10 bridge-precision-fixed:  40%|████      | 24/60 [16:27<23:36, 39.34s/it][ONE] sid=fixed5000_00024_orig_12608 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+[INFO] flushed 5 rows
+v10 bridge-precision-fixed:  42%|████▏     | 25/60 [17:05<22:38, 38.81s/it][ONE] sid=fixed5000_00025_orig_7842 changed=False type=keep reason=no_valid_candidate tcand=8 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  43%|████▎     | 26/60 [17:44<22:06, 39.02s/it][ONE] sid=fixed5000_00026_orig_7755 changed=False type=keep reason=no_valid_candidate tcand=12 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  45%|████▌     | 27/60 [18:26<21:55, 39.85s/it][ONE] sid=fixed5000_00027_orig_8003 changed=False type=keep reason=no_valid_candidate tcand=0 main=0 backup=0 Q=None
+v10 bridge-precision-fixed:  47%|████▋     | 28/60 [19:00<20:15, 37.99s/it][ONE] sid=fixed5000_00028_orig_4171 changed=True type=bridge_insert reason=best_main_candidate tcand=12 main=1 backup=0 Q=0.6046726908002917
+v10 bridge-precision-fixed:  48%|████▊     | 29/60 [19:35<19:13, 37.20s/it]

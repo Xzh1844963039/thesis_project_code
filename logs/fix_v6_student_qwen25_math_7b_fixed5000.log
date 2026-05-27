@@ -1,0 +1,13 @@
+nohup: 忽略输入
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.68s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.63s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.12s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.30s/it]
+WARNING:root:Some parameters are on the meta device device because they were offloaded to the cpu.
+Loaded rows: 5000
+Already done: 5000
+Pending: 0
+num_workers=8
+teacher_model=gpt-4o-mini
+fallback_model=gpt-4.1-mini
+student_model_path=/data1/xzh/models/Qwen2.5-Math-7B
+Local step fix v6 student-lite: 0it [00:00, ?it/s]Local step fix v6 student-lite: 0it [00:00, ?it/s]
+Done. Saved to: /data1/xzh/gap_repro/data/srft_openr1_math_46k_fixed5000_gpt4omini_cot_localfix_v6_student_qwen25_math_7b.jsonl
